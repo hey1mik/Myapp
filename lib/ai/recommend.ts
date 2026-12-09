@@ -100,7 +100,8 @@ async function callGemini(label: string, system: string, user: string, schema: o
       }
       return res.json();
     },
-    { timeoutMs: 150_000, retries: 1 },
+    // The free tier sometimes answers 503 "high demand" for a short while: wait longer between tries.
+    { timeoutMs: 150_000, retries: 2, delayMs: 20_000 },
   );
 
   const data = geminiResponse.parse(json);
