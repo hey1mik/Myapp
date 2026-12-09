@@ -120,8 +120,10 @@ async function main() {
         return { etf: s.etf, sectorName: s.sectorName, ret5dPct, volumeChangePct, inflow: ret5dPct > 0 && volumeChangePct > 0 };
       }),
       picks: unique.map((p, k) => ({ ...p, rank: k + 1 })),
+      topPickReason: `(예시) ${unique[0].name}은(는) 5종목 중 연속 하락 기간이 길고 RSI가 낮아 반등 여지가 가장 크다고 봤습니다. 업종 자금 흐름도 나머지 종목보다 양호합니다.`,
     };
     if (record.aiStatus === "failed") {
+      record.topPickReason = null;
       record.picks = record.picks.map((p) => ({
         ...p,
         reasonChart: `${p.streakDays}일 연속 하락, 20일 고점 대비 ${p.drawdownPct}% 하락, RSI ${Math.round(p.rsi)}`,

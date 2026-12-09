@@ -173,9 +173,10 @@ async function pipeline(now: Date, base: string, recDate: string, log: Log): Pro
   const problems: string[] = []; // short reasons kept in job_runs.json for diagnosis
   let aiStatus: "ok" | "failed" = "ok";
   let aiPicks: AiPick[];
+  let topPickReason: string | null = null;
   try {
     log("AI 추천 생성 중");
-    aiPicks = await aiRecommend(market.regime, inputs, sectorFlows);
+    ({ picks: aiPicks, topPickReason } = await aiRecommend(market.regime, inputs, sectorFlows));
   } catch (err) {
     aiStatus = "failed";
     const reason = err instanceof Error ? err.message : String(err);
@@ -260,6 +261,7 @@ async function pipeline(now: Date, base: string, recDate: string, log: Log): Pro
       volumeChangePct: round(f.volumeChangePct),
     })),
     picks,
+    topPickReason,
   };
   await writeRecord(record, base);
 

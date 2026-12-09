@@ -88,6 +88,8 @@ export const dailyRecordSchema = z.object({
   market: marketStateSchema,
   sectorFlows: z.array(sectorFlowSchema),
   picks: z.array(pickSchema),
+  // Why rank 1 is the single best pick (F3 AI). Null when AI failed; missing in older files.
+  topPickReason: z.string().nullable().optional(),
 });
 
 // PRD table `daily_baselines`

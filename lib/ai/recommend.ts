@@ -122,7 +122,14 @@ async function callGemini(label: string, system: string, user: string, schema: o
 
 // ── 1. recommendation ───────────────────────────────────────
 
+export interface AiRecommendation {
+  picks: AiPick[];
+  /** Why rank 1 is the best of the 5; null when the AI left it empty. */
+  topPickReason: string | null;
+}
+
 const picksSchema = z.object({
+  top_pick_reason: z.string(),
   picks: z.array(
     z.object({
       ticker: z.string(),
@@ -154,8 +161,10 @@ const picksGeminiSchema = {
         propertyOrdering: ["ticker", "rank", "reason_chart", "reason_news", "reason_flow", "summary"],
       },
     },
+    top_pick_reason: { type: "STRING" },
   },
-  required: ["picks"],
+  required: ["picks", "top_pick_reason"],
+  propertyOrdering: ["picks", "top_pick_reason"],
 };
 
 const RECOMMEND_PROMPT = `너는 미국 나스닥100 종목의 데이트레이딩 후보를 정리하는 분석 보조다.
@@ -168,6 +177,8 @@ const RECOMMEND_PROMPT = `너는 미국 나스닥100 종목의 데이트레이�
   - reason_news: 뉴스 근거, 2문장 이내. 그 종목 뉴스가 없으면 정확히 "관련 뉴스 없음"이라고 쓴다.
   - reason_flow: 그 종목이 속한 업종의 자금 흐름 근거, 1문장.
   - summary: 한 줄 요약.
+- 1위 종목은 5종목 중 가장 추천하는 종목이다.
+  - top_pick_reason: 1위 종목을 가장 추천하는 이유를 나머지 4종목과 비교해 3문장 이내로 쓴다. "~합니다/~습니다" 체로 쓴다.
 
 규칙:
 - 수치는 입력으로 준 숫자만 쓴다. 입력에 없는 가격·비율·목표가·확률 같은 수치를 지어내지 않는다.
@@ -208,7 +219,7 @@ export async function aiRecommend(
   regime: Regime,
   candidates: CandidateInput[],
   sectors: SectorInput[],
-): Promise<AiPick[]> {
+): Promise<AiRecommendation> {
   const raw = await callGemini(
     "AI 추천",
     RECOMMEND_PROMPT,
@@ -217,7 +228,10 @@ export async function aiRecommend(
   );
   const parsed = picksSchema.safeParse(raw);
   if (!parsed.success) throw new Error("AI 추천: 응답 형식 오류");
-  return validatePicks(parsed.data.picks, candidates);
+  return {
+    picks: validatePicks(parsed.data.picks, candidates),
+    topPickReason: parsed.data.top_pick_reason.trim() || null,
+  };
 }
 
 /** Extra checks the JSON schema cannot express. Exported for tests. */

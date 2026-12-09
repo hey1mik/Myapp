@@ -72,7 +72,36 @@ function RecordView({ record }: { record: DailyRecord }) {
           <PickCard key={p.ticker} pick={p} recDate={record.recDate} />
         ))}
       </section>
+
+      {record.picks[0] && (
+        <TopPick pick={record.picks[0]} reason={record.topPickReason ?? null} recDate={record.recDate} />
+      )}
     </>
+  );
+}
+
+/** Bottom of screen 1: the single most recommended stock (rank 1) and why. */
+function TopPick({ pick: p, reason, recDate }: { pick: Pick; reason: string | null; recDate: string }) {
+  return (
+    <section className="rounded-lg border-2 border-navy-600 bg-navy-50 p-4">
+      <h2 className="text-sm font-semibold text-navy-700">오늘 가장 추천하는 종목</h2>
+      <Link
+        href={`/stock/${p.ticker}?date=${recDate}`}
+        className="mt-2 flex flex-wrap items-baseline gap-x-2 hover:underline"
+      >
+        <span className="text-2xl font-bold text-navy-800">{p.ticker}</span>
+        <span className="text-sm text-gray-700">{p.name}</span>
+        <span className="text-xs text-gray-500">{sectorName(p.sectorEtf)}</span>
+      </Link>
+      <p className="mt-2 leading-relaxed text-gray-800">
+        {reason ?? "AI 해석이 없어 지표 점수가 가장 높은 1위 종목을 보여 드립니다."}
+      </p>
+      {p.buyWindow && p.sellWindow && (
+        <p className="tabular mt-2 text-sm text-navy-700">
+          유리한 매수 {p.buyWindow} · 유리한 매도 {p.sellWindow} (한국 시간)
+        </p>
+      )}
+    </section>
   );
 }
 
