@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { validatePicks, ruleChartReason } from "@/lib/ai/recommend";
+import { collectTranslations, validatePicks, ruleChartReason } from "@/lib/ai/recommend";
 import type { Candidate } from "@/lib/calc/candidates";
 import type { Baseline, DailyRecord, Pick } from "@/lib/store/schema";
 import { buildHistory, filterPeriod, summarize } from "./history";
@@ -70,6 +70,19 @@ describe("AI response checks", () => {
     expect(() => validatePicks([raw("A", 1), raw("A", 2), raw("B", 3), raw("C", 4), raw("D", 5)], cands)).toThrow();
     expect(() => validatePicks([raw("Z", 1), raw("A", 2), raw("B", 3), raw("C", 4), raw("D", 5)], cands)).toThrow();
     expect(() => validatePicks([raw("A", 1)], cands)).toThrow();
+  });
+
+  it("keeps only translations of the picked stocks' news", () => {
+    const t = collectTranslations(
+      [
+        { id: "A-1", headline: " 엔비디아, 신제품 공개 ", summary: "" },
+        { id: "A-1", headline: "중복", summary: "중복" },
+        { id: "Z-1", headline: "후보 밖", summary: "x" },
+        { id: "A-2", headline: "  ", summary: "제목 없음" },
+      ],
+      ["A-1", "A-2"],
+    );
+    expect([...t.entries()]).toEqual([["A-1", { headline: "엔비디아, 신제품 공개", summary: null }]]);
   });
 
   it("writes the rule-based chart reason for the AI fallback", () => {

@@ -56,6 +56,8 @@ function makePick(rank: number, ticker: string, regime: "up" | "down", withResul
             {
               headline: `(Sample) ${info.name} unveils new product line`,
               summary: "Example summary for screen development.",
+              headlineKo: `(예시) ${info.name}, 새 제품군 공개`,
+              summaryKo: "화면 개발용 예시 요약입니다. 실제 기사에서는 AI가 옮긴 한국어 요약이 이 자리에 나옵니다.",
               url: `https://example.com/news/${ticker.toLowerCase()}-1`,
               source: "Example Wire",
               publishedAt: "2026-12-08T13:05:00.000Z",

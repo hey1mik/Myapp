@@ -16,7 +16,18 @@ export interface CandidateInput extends Candidate {
   name: string;
   sectorEtf: string;
   sectorName: string;
-  news: { headline: string; summary: string | null }[];
+  news: { id: string; headline: string; summary: string | null }[];
+}
+
+export interface NewsTranslation {
+  headline: string;
+  summary: string | null;
+}
+
+export interface AiResult {
+  picks: AiPick[];
+  /** Korean news translations keyed by the news id given in the input. */
+  translations: Map<string, NewsTranslation>;
 }
 
 export interface SectorInput {
@@ -47,6 +58,9 @@ const responseSchema = z.object({
       summary: z.string(),
     }),
   ),
+  news_translations: z
+    .array(z.object({ id: z.string(), headline: z.string(), summary: z.string() }))
+    .optional(),
 });
 
 const SYSTEM_PROMPT = `너는 미국 나스닥100 종목의 데이트레이딩 후보를 정리하는 분석 보조다.
@@ -59,6 +73,10 @@ const SYSTEM_PROMPT = `너는 미국 나스닥100 종목의 데이트레이딩 �
   - reason_news: 뉴스 근거, 2문장 이내. 그 종목 뉴스가 없으면 정확히 "관련 뉴스 없음"이라고 쓴다.
   - reason_flow: 그 종목이 속한 업종의 자금 흐름 근거, 1문장.
   - summary: 한 줄 요약.
+- news_translations: 고른 5종목의 뉴스만 모두 한국어로 옮긴다. 뉴스마다 입력의 id를 그대로 쓴다.
+  - headline: 기사 제목을 한국 경제 뉴스 제목처럼 짧고 자연스럽게 옮긴다. 직역투를 피한다.
+  - summary: 요약을 읽기 쉬운 "~합니다/~습니다" 체 1~2문장으로 옮긴다. 원문 요약이 없으면 빈 문자열로 둔다.
+  - 원문에 없는 내용·평가·수치를 덧붙이지 않는다. 회사명은 널리 쓰는 한국어 표기(예: 엔비디아, 애플)를 쓰고, 낯선 이름은 영어 그대로 둔다.
 
 규칙:
 - 수치는 입력으로 준 숫자만 쓴다. 입력에 없는 가격·비율·목표가·확률 같은 수치를 지어내지 않는다.
@@ -82,7 +100,7 @@ function buildInput(regime: Regime, candidates: CandidateInput[], sectors: Secto
       rsi14: round(c.rsi, 1),
       volume_ratio: round(c.volumeRatio),
       rebound_signal_met: c.signalMet,
-      news: c.news.slice(0, 5),
+      news: c.news.slice(0, 5), // each item carries an id for news_translations
     })),
     sector_flows: sectors.map((s) => ({
       sector: s.sectorName,
@@ -114,8 +132,22 @@ const geminiSchema = {
         propertyOrdering: ["ticker", "rank", "reason_chart", "reason_news", "reason_flow", "summary"],
       },
     },
+    news_translations: {
+      type: "ARRAY",
+      items: {
+        type: "OBJECT",
+        properties: {
+          id: { type: "STRING" },
+          headline: { type: "STRING" },
+          summary: { type: "STRING" },
+        },
+        required: ["id", "headline", "summary"],
+        propertyOrdering: ["id", "headline", "summary"],
+      },
+    },
   },
-  required: ["picks"],
+  required: ["picks", "news_translations"],
+  propertyOrdering: ["picks", "news_translations"],
 };
 
 const geminiResponse = z.object({
@@ -137,7 +169,7 @@ export async function aiRecommend(
   regime: Regime,
   candidates: CandidateInput[],
   sectors: SectorInput[],
-): Promise<AiPick[]> {
+): Promise<AiResult> {
   const apiKey = readEnv("GEMINI_API_KEY");
   if (!apiKey) throw new Error("GEMINI_API_KEY 없음");
   const model = readEnv("GEMINI_MODEL") ?? DEFAULT_GEMINI_MODEL;
@@ -151,7 +183,7 @@ export async function aiRecommend(
       responseMimeType: "application/json",
       responseSchema: geminiSchema,
       temperature: 0.4,
-      maxOutputTokens: 16000,
+      maxOutputTokens: 32000, // room for 5 picks + up to 25 news translations
     },
   };
 
@@ -189,7 +221,29 @@ export async function aiRecommend(
   }
   const parsed = responseSchema.safeParse(raw);
   if (!parsed.success) throw new Error("AI 응답 형식 오류");
-  return validatePicks(parsed.data.picks, candidates);
+  const picks = validatePicks(parsed.data.picks, candidates);
+  const pickedIds = candidates
+    .filter((c) => picks.some((p) => p.ticker === c.ticker))
+    .flatMap((c) => c.news.map((n) => n.id));
+  return { picks, translations: collectTranslations(parsed.data.news_translations ?? [], pickedIds) };
+}
+
+/**
+ * Keeps translations whose id was in the input and whose headline is not empty.
+ * A missing translation is not an error: that article just stays in English. Exported for tests.
+ */
+export function collectTranslations(
+  raw: { id: string; headline: string; summary: string }[],
+  allowedIds: string[],
+): Map<string, NewsTranslation> {
+  const allowed = new Set(allowedIds);
+  const out = new Map<string, NewsTranslation>();
+  for (const t of raw) {
+    const headline = t.headline.trim();
+    if (!allowed.has(t.id) || !headline || out.has(t.id)) continue;
+    out.set(t.id, { headline, summary: t.summary.trim() || null });
+  }
+  return out;
 }
 
 /** Extra checks the JSON schema cannot express. Exported for tests. */

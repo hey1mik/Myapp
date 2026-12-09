@@ -1,6 +1,12 @@
 // Daily pipeline (PRD "자동 실행"): F5 → F1 → F2 → F3 → F4 → save.
 // Runs in GitHub Actions via scripts/daily.ts; writes JSON files under data/history.
-import { aiRecommend, ruleChartReason, type AiPick, type CandidateInput } from "@/lib/ai/recommend";
+import {
+  aiRecommend,
+  ruleChartReason,
+  type AiPick,
+  type CandidateInput,
+  type NewsTranslation,
+} from "@/lib/ai/recommend";
 import { selectCandidates } from "@/lib/calc/candidates";
 import { hourlyProfile } from "@/lib/calc/hourly";
 import { computeMetrics, round } from "@/lib/calc/indicators";
@@ -50,6 +56,9 @@ function addDays(date: string, days: number): string {
   d.setUTCDate(d.getUTCDate() + days);
   return d.toISOString().slice(0, 10);
 }
+
+/** Id that links a news article sent to F3 with its Korean translation, e.g. "NVDA-1". */
+const newsId = (ticker: string, index: number) => `${ticker}-${index + 1}`;
 
 export async function runDaily(opts: DailyOptions = {}): Promise<DailyOutcome> {
   const now = opts.now ?? new Date();
@@ -156,15 +165,21 @@ async function pipeline(now: Date, base: string, recDate: string, log: Log): Pro
       name: info.name,
       sectorEtf: info.sectorEtf,
       sectorName: sectorName(info.sectorEtf),
-      news: (newsByTicker.get(c.ticker) ?? []).map((n) => ({ headline: n.headline, summary: n.summary })),
+      news: (newsByTicker.get(c.ticker) ?? []).map((n, i) => ({
+        id: newsId(c.ticker, i),
+        headline: n.headline,
+        summary: n.summary,
+      })),
     };
   });
 
   let aiStatus: "ok" | "failed" = "ok";
   let aiPicks: AiPick[];
+  let translations = new Map<string, NewsTranslation>();
   try {
     log("AI 추천 생성 중");
-    aiPicks = await aiRecommend(market.regime, inputs, sectorFlows);
+    ({ picks: aiPicks, translations } = await aiRecommend(market.regime, inputs, sectorFlows));
+    log(`뉴스 번역 ${translations.size}건`);
   } catch (err) {
     aiStatus = "failed";
     log(`AI 실패, F1 순서 상위 5개로 대체: ${err instanceof Error ? err.message : err}`);
@@ -210,7 +225,10 @@ async function pipeline(now: Date, base: string, recDate: string, log: Log): Pro
       buyWindow: hourly.buyWindow,
       sellWindow: hourly.sellWindow,
       hourlyProfile: hourly.profile.map((h) => ({ ...h, avgCumReturnPct: round(h.avgCumReturnPct, 3) })),
-      news: newsByTicker.get(c.ticker) ?? [],
+      news: (newsByTicker.get(c.ticker) ?? []).map((n, i) => {
+        const ko = translations.get(newsId(c.ticker, i));
+        return { ...n, headlineKo: ko?.headline ?? null, summaryKo: ko?.summary ?? null };
+      }),
       result: null,
     });
   }

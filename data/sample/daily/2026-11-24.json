@@ -149,6 +149,8 @@
         {
           "headline": "(Sample) O'Reilly Automotive unveils new product line",
           "summary": "Example summary for screen development.",
+          "headlineKo": "(예시) O'Reilly Automotive, 새 제품군 공개",
+          "summaryKo": "화면 개발용 예시 요약입니다. 실제 기사에서는 AI가 옮긴 한국어 요약이 이 자리에 나옵니다.",
           "url": "https://example.com/news/orly-1",
           "source": "Example Wire",
           "publishedAt": "2026-12-08T13:05:00.000Z"
@@ -298,6 +300,8 @@
         {
           "headline": "(Sample) Starbucks unveils new product line",
           "summary": "Example summary for screen development.",
+          "headlineKo": "(예시) Starbucks, 새 제품군 공개",
+          "summaryKo": "화면 개발용 예시 요약입니다. 실제 기사에서는 AI가 옮긴 한국어 요약이 이 자리에 나옵니다.",
           "url": "https://example.com/news/sbux-1",
           "source": "Example Wire",
           "publishedAt": "2026-12-08T13:05:00.000Z"
@@ -447,6 +451,8 @@
         {
           "headline": "(Sample) Palantir Technologies unveils new product line",
           "summary": "Example summary for screen development.",
+          "headlineKo": "(예시) Palantir Technologies, 새 제품군 공개",
+          "summaryKo": "화면 개발용 예시 요약입니다. 실제 기사에서는 AI가 옮긴 한국어 요약이 이 자리에 나옵니다.",
           "url": "https://example.com/news/pltr-1",
           "source": "Example Wire",
           "publishedAt": "2026-12-08T13:05:00.000Z"

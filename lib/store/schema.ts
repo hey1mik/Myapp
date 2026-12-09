@@ -20,6 +20,9 @@ export const hourlyProfileSchema = z.object({
 export const newsItemSchema = z.object({
   headline: z.string(),
   summary: z.string().nullable(),
+  // Korean translation written by F3 (AI). Missing in older files or when AI failed.
+  headlineKo: z.string().nullable().optional(),
+  summaryKo: z.string().nullable().optional(),
   url: z.string(),
   source: z.string().nullable(),
   publishedAt: isoDateTime,

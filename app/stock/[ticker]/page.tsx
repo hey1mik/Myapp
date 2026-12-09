@@ -94,12 +94,23 @@ async function StockDetail({ params, searchParams }: Pick<PageProps<"/stock/[tic
         ) : (
           <ul className="divide-y divide-gray-100">
             {news.map((n) => (
-              <li key={n.url} className="py-2">
-                <a href={n.url} target="_blank" rel="noopener noreferrer" className="text-sm text-navy-700 hover:underline">
-                  {n.headline}
+              <li key={n.url} className="py-2.5">
+                <a
+                  href={n.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm font-medium text-navy-700 hover:underline"
+                >
+                  {n.headlineKo ?? n.headline}
                 </a>
-                <p className="mt-0.5 text-xs text-gray-500">
+                {(n.headlineKo ? n.summaryKo : n.summary) && (
+                  <p className="mt-1 text-sm leading-relaxed text-gray-700">
+                    {n.headlineKo ? n.summaryKo : n.summary}
+                  </p>
+                )}
+                <p className="mt-1 text-xs text-gray-500">
                   {n.source ?? "출처 없음"} · {formatKst(n.publishedAt)} (한국)
+                  {n.headlineKo && <> · 원문: {n.headline}</>}
                 </p>
               </li>
             ))}
