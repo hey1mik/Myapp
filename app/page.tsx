@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { SectorFlowChart } from "@/components/SectorFlowChart";
 import { StaleNotice } from "@/components/StaleNotice";
+import { BONUS_MAX_RSI } from "@/lib/calc/bonus";
 import { formatKst } from "@/lib/calc/time";
 import { sectorName } from "@/lib/data/universe";
 import { getLastJobRun, getLatestRecord } from "@/lib/store/queries";
@@ -158,8 +159,8 @@ function SectorBonusCard({ bonus: b }: { bonus: SectorBonus }) {
       )}
 
       <p className="mt-3 text-xs leading-relaxed text-gray-500">
-        시장 상태와 관계없이 상승장 조건(3일 이상 연속 상승 우선)으로 고른 참고용 종목입니다. 적중률 집계에는
-        포함되지 않습니다.
+        시장 상태와 관계없이 상승장 조건(3일 이상 연속 상승 우선)으로 고른 참고용 종목입니다. 과열을 피하려고
+        RSI {BONUS_MAX_RSI} 이상 종목은 제외합니다. 적중률 집계에는 포함되지 않습니다.
       </p>
     </section>
   );

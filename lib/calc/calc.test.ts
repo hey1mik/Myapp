@@ -161,6 +161,16 @@ describe("bonus pick from the strongest sector", () => {
     expect(selectBonusPick(flows, metrics, ["COST", "PEP"])?.sector.etf).toBe("XLV");
     expect(selectBonusPick([], metrics, [])).toBeNull();
   });
+
+  it("never picks an overbought stock (RSI 62 or more)", () => {
+    const hot = [
+      m("COST", "XLP", { streakType: "up", streakDays: 5, upScore: 99, rsi: 62 }),
+      m("PEP", "XLP", { upScore: 1, rsi: 61.9 }),
+      m("KDP", "XLP", { streakType: "up", streakDays: 4, upScore: 50, rsi: 75 }),
+    ];
+    expect(selectBonusPick(flows, hot, [])?.pick.ticker).toBe("PEP");
+    expect(selectBonusPick([flow("XLP", 3, true)], hot.filter((x) => x.rsi >= 62), [])).toBeNull();
+  });
 });
 
 describe("F2 sector flow", () => {

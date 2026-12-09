@@ -11,6 +11,9 @@ export interface FlowForBonus {
   inflow: boolean;
 }
 
+/** Overbought guard: a stock with RSI at or above this is never the bonus pick (user decision 2026-12-09). */
+export const BONUS_MAX_RSI = 62;
+
 export interface BonusPick {
   sector: FlowForBonus;
   pick: Candidate;
@@ -20,7 +23,7 @@ export interface BonusPick {
  * Sector order: money-inflow sectors first, then by 5-day return (highest first).
  * The first sector that has an eligible Nasdaq-100 stock (not already one of today's picks) wins;
  * inside it the stock is chosen by selectCandidates(…, "up"): up streak >= 3, then rebound signal,
- * then up score.
+ * then up score. Stocks with RSI >= BONUS_MAX_RSI are excluded first.
  */
 export function selectBonusPick(
   flows: FlowForBonus[],
@@ -32,7 +35,9 @@ export function selectBonusPick(
     (a, b) => Number(b.inflow) - Number(a.inflow) || b.ret5dPct - a.ret5dPct,
   );
   for (const sector of sectors) {
-    const members = metrics.filter((m) => m.sectorEtf === sector.etf && !excluded.has(m.ticker));
+    const members = metrics.filter(
+      (m) => m.sectorEtf === sector.etf && !excluded.has(m.ticker) && m.rsi < BONUS_MAX_RSI,
+    );
     const [pick] = selectCandidates(members, "up", 1);
     if (pick) return { sector, pick };
   }
