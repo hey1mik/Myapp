@@ -1,0 +1,472 @@
+{
+  "recDate": "2026-12-03",
+  "sessionDate": "2026-12-02",
+  "generatedAt": "2026-12-02T21:34:00.000Z",
+  "aiStatus": "ok",
+  "market": {
+    "regime": "down",
+    "qqqClose": 643.48,
+    "qqqMa20": 647.69
+  },
+  "sectorFlows": [
+    {
+      "etf": "XLK",
+      "sectorName": "기술",
+      "ret5dPct": 0.32,
+      "volumeChangePct": -6.69,
+      "inflow": false
+    },
+    {
+      "etf": "XLC",
+      "sectorName": "커뮤니케이션",
+      "ret5dPct": 0.45,
+      "volumeChangePct": -12.83,
+      "inflow": false
+    },
+    {
+      "etf": "XLY",
+      "sectorName": "경기소비재",
+      "ret5dPct": -1.53,
+      "volumeChangePct": 1.33,
+      "inflow": false
+    },
+    {
+      "etf": "XLP",
+      "sectorName": "필수소비재",
+      "ret5dPct": 0.13,
+      "volumeChangePct": -0.93,
+      "inflow": false
+    },
+    {
+      "etf": "XLV",
+      "sectorName": "헬스케어",
+      "ret5dPct": 2.22,
+      "volumeChangePct": -11.3,
+      "inflow": false
+    },
+    {
+      "etf": "XLI",
+      "sectorName": "산업재",
+      "ret5dPct": 2.65,
+      "volumeChangePct": -6.58,
+      "inflow": false
+    },
+    {
+      "etf": "XLE",
+      "sectorName": "에너지",
+      "ret5dPct": -2.26,
+      "volumeChangePct": -4.72,
+      "inflow": false
+    },
+    {
+      "etf": "XLF",
+      "sectorName": "금융",
+      "ret5dPct": 0.33,
+      "volumeChangePct": 12.32,
+      "inflow": true
+    },
+    {
+      "etf": "XLB",
+      "sectorName": "소재",
+      "ret5dPct": 2.84,
+      "volumeChangePct": -7.46,
+      "inflow": false
+    },
+    {
+      "etf": "XLU",
+      "sectorName": "유틸리티",
+      "ret5dPct": 1.24,
+      "volumeChangePct": -2.78,
+      "inflow": false
+    },
+    {
+      "etf": "XLRE",
+      "sectorName": "부동산",
+      "ret5dPct": 2.14,
+      "volumeChangePct": 12.5,
+      "inflow": true
+    }
+  ],
+  "picks": [
+    {
+      "rank": 1,
+      "ticker": "CSX",
+      "name": "CSX",
+      "sectorEtf": "XLI",
+      "prevClose": 71.82,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 7,
+      "streakReturnPct": -13.36,
+      "drawdownPct": 13.36,
+      "rsi": 41.94,
+      "volumeRatio": 0.95,
+      "signalMet": false,
+      "reasonChart": "하락장에서 7일 연속 하락했고 20일 고점 대비 13.36% 내려와 RSI 41.94로 과매도 구간에 가깝습니다.",
+      "reasonNews": "CSX의 신제품 발표 소식이 이어지며 관심이 늘었다는 보도가 있습니다.",
+      "reasonFlow": "산업재 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 7일 조정 후 단기 반등을 노려볼 만한 CSX",
+      "buyWindow": "02:30~03:30",
+      "sellWindow": "05:30~06:00",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.03
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.22
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.19
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.58
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.49
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.54
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.18
+        }
+      ],
+      "news": [
+        {
+          "headline": "(Sample) CSX unveils new product line",
+          "summary": "Example summary for screen development.",
+          "url": "https://example.com/news/csx-1",
+          "source": "Example Wire",
+          "publishedAt": "2026-12-08T13:05:00.000Z"
+        },
+        {
+          "headline": "(Sample) Analysts discuss CSX outlook",
+          "summary": null,
+          "url": "https://example.com/news/csx-2",
+          "source": "Example Times",
+          "publishedAt": "2026-12-07T20:40:00.000Z"
+        }
+      ],
+      "result": {
+        "sessionDate": "2026-12-03",
+        "open": 71.82,
+        "close": 73.42,
+        "returnPct": 2.23,
+        "isHit": true,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 2,
+      "ticker": "AAPL",
+      "name": "Apple",
+      "sectorEtf": "XLK",
+      "prevClose": 250.63,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 7,
+      "streakReturnPct": -10.42,
+      "drawdownPct": 10.42,
+      "rsi": 29.02,
+      "volumeRatio": 0.91,
+      "signalMet": false,
+      "reasonChart": "하락장에서 7일 연속 하락했고 20일 고점 대비 10.42% 내려와 RSI 29.02로 과매도 구간에 가깝습니다.",
+      "reasonNews": "관련 뉴스 없음",
+      "reasonFlow": "기술 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 7일 조정 후 단기 반등을 노려볼 만한 Apple",
+      "buyWindow": "01:30~02:30",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.26
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.2
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.4
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.51
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.04
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.03
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.24
+        }
+      ],
+      "news": [],
+      "result": {
+        "sessionDate": "2026-12-03",
+        "open": 250.63,
+        "close": 247.3,
+        "returnPct": -1.33,
+        "isHit": false,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 3,
+      "ticker": "INTC",
+      "name": "Intel",
+      "sectorEtf": "XLK",
+      "prevClose": 385.56,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 5,
+      "streakReturnPct": -12,
+      "drawdownPct": 12,
+      "rsi": 27.61,
+      "volumeRatio": 1.31,
+      "signalMet": false,
+      "reasonChart": "하락장에서 5일 연속 하락했고 20일 고점 대비 12% 내려와 RSI 27.61로 과매도 구간에 가깝습니다.",
+      "reasonNews": "Intel의 신제품 발표 소식이 이어지며 관심이 늘었다는 보도가 있습니다.",
+      "reasonFlow": "기술 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 5일 조정 후 단기 반등을 노려볼 만한 Intel",
+      "buyWindow": "03:30~04:30",
+      "sellWindow": "23:30~00:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.06
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.07
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.23
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.27
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.46
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.06
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.42
+        }
+      ],
+      "news": [
+        {
+          "headline": "(Sample) Intel unveils new product line",
+          "summary": "Example summary for screen development.",
+          "url": "https://example.com/news/intc-1",
+          "source": "Example Wire",
+          "publishedAt": "2026-12-08T13:05:00.000Z"
+        },
+        {
+          "headline": "(Sample) Analysts discuss Intel outlook",
+          "summary": null,
+          "url": "https://example.com/news/intc-2",
+          "source": "Example Times",
+          "publishedAt": "2026-12-07T20:40:00.000Z"
+        }
+      ],
+      "result": {
+        "sessionDate": "2026-12-03",
+        "open": 385.56,
+        "close": 387.22,
+        "returnPct": 0.43,
+        "isHit": false,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 4,
+      "ticker": "CCEP",
+      "name": "Coca-Cola Europacific Partners",
+      "sectorEtf": "XLP",
+      "prevClose": 245.78,
+      "priorityGroup": 2,
+      "streakType": "down",
+      "streakDays": 1,
+      "streakReturnPct": -13.17,
+      "drawdownPct": 13.17,
+      "rsi": 32.83,
+      "volumeRatio": 1.14,
+      "signalMet": true,
+      "reasonChart": "하락장에서 6일 연속 하락했고 20일 고점 대비 13.17% 내려와 RSI 32.83로 과매도 구간에 가깝습니다.",
+      "reasonNews": "관련 뉴스 없음",
+      "reasonFlow": "필수소비재 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 6일 조정 후 단기 반등을 노려볼 만한 Coca-Cola Europacific Partners",
+      "buyWindow": "02:30~03:30",
+      "sellWindow": "00:30~01:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.11
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.46
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.16
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.49
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.46
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.18
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.15
+        }
+      ],
+      "news": [],
+      "result": {
+        "sessionDate": "2026-12-03",
+        "open": 245.78,
+        "close": 243.35,
+        "returnPct": -0.99,
+        "isHit": false,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 5,
+      "ticker": "PEP",
+      "name": "PepsiCo",
+      "sectorEtf": "XLP",
+      "prevClose": 115.56,
+      "priorityGroup": 3,
+      "streakType": "down",
+      "streakDays": 1,
+      "streakReturnPct": -13.36,
+      "drawdownPct": 13.36,
+      "rsi": 33.19,
+      "volumeRatio": 1.24,
+      "signalMet": false,
+      "reasonChart": "하락장에서 5일 연속 하락했고 20일 고점 대비 13.36% 내려와 RSI 33.19로 과매도 구간에 가깝습니다.",
+      "reasonNews": "PepsiCo의 신제품 발표 소식이 이어지며 관심이 늘었다는 보도가 있습니다.",
+      "reasonFlow": "필수소비재 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 5일 조정 후 단기 반등을 노려볼 만한 PepsiCo",
+      "buyWindow": "04:30~05:30",
+      "sellWindow": "03:30~04:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.36
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.23
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.08
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.52
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.26
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.6
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.26
+        }
+      ],
+      "news": [
+        {
+          "headline": "(Sample) PepsiCo unveils new product line",
+          "summary": "Example summary for screen development.",
+          "url": "https://example.com/news/pep-1",
+          "source": "Example Wire",
+          "publishedAt": "2026-12-08T13:05:00.000Z"
+        },
+        {
+          "headline": "(Sample) Analysts discuss PepsiCo outlook",
+          "summary": null,
+          "url": "https://example.com/news/pep-2",
+          "source": "Example Times",
+          "publishedAt": "2026-12-07T20:40:00.000Z"
+        }
+      ],
+      "result": {
+        "sessionDate": "2026-12-03",
+        "open": 115.56,
+        "close": 116.38,
+        "returnPct": 0.71,
+        "isHit": false,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    }
+  ]
+}

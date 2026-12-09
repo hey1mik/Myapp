@@ -1,0 +1,472 @@
+{
+  "recDate": "2026-12-02",
+  "sessionDate": "2026-12-01",
+  "generatedAt": "2026-12-01T21:34:00.000Z",
+  "aiStatus": "failed",
+  "market": {
+    "regime": "up",
+    "qqqClose": 655.96,
+    "qqqMa20": 649.52
+  },
+  "sectorFlows": [
+    {
+      "etf": "XLK",
+      "sectorName": "기술",
+      "ret5dPct": 3.05,
+      "volumeChangePct": -17.47,
+      "inflow": false
+    },
+    {
+      "etf": "XLC",
+      "sectorName": "커뮤니케이션",
+      "ret5dPct": -1.61,
+      "volumeChangePct": 1.06,
+      "inflow": false
+    },
+    {
+      "etf": "XLY",
+      "sectorName": "경기소비재",
+      "ret5dPct": 2.01,
+      "volumeChangePct": 16.39,
+      "inflow": true
+    },
+    {
+      "etf": "XLP",
+      "sectorName": "필수소비재",
+      "ret5dPct": 1.42,
+      "volumeChangePct": -7.62,
+      "inflow": false
+    },
+    {
+      "etf": "XLV",
+      "sectorName": "헬스케어",
+      "ret5dPct": 3.09,
+      "volumeChangePct": 4.51,
+      "inflow": true
+    },
+    {
+      "etf": "XLI",
+      "sectorName": "산업재",
+      "ret5dPct": -2.54,
+      "volumeChangePct": -15.75,
+      "inflow": false
+    },
+    {
+      "etf": "XLE",
+      "sectorName": "에너지",
+      "ret5dPct": -2.54,
+      "volumeChangePct": -19.26,
+      "inflow": false
+    },
+    {
+      "etf": "XLF",
+      "sectorName": "금융",
+      "ret5dPct": 3.15,
+      "volumeChangePct": -10.1,
+      "inflow": false
+    },
+    {
+      "etf": "XLB",
+      "sectorName": "소재",
+      "ret5dPct": 1.93,
+      "volumeChangePct": 14.85,
+      "inflow": true
+    },
+    {
+      "etf": "XLU",
+      "sectorName": "유틸리티",
+      "ret5dPct": -2.42,
+      "volumeChangePct": -16.85,
+      "inflow": false
+    },
+    {
+      "etf": "XLRE",
+      "sectorName": "부동산",
+      "ret5dPct": -1.2,
+      "volumeChangePct": 16.51,
+      "inflow": false
+    }
+  ],
+  "picks": [
+    {
+      "rank": 1,
+      "ticker": "SBUX",
+      "name": "Starbucks",
+      "sectorEtf": "XLY",
+      "prevClose": 136.69,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 3,
+      "streakReturnPct": 5.24,
+      "drawdownPct": 8.87,
+      "rsi": 35.7,
+      "volumeRatio": 0.85,
+      "signalMet": false,
+      "reasonChart": "3일 연속 하락, 20일 고점 대비 8.87% 하락, RSI 36",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "03:30~04:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.01
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.4
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.23
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.04
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.49
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.29
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.07
+        }
+      ],
+      "news": [
+        {
+          "headline": "(Sample) Starbucks unveils new product line",
+          "summary": "Example summary for screen development.",
+          "url": "https://example.com/news/sbux-1",
+          "source": "Example Wire",
+          "publishedAt": "2026-12-08T13:05:00.000Z"
+        },
+        {
+          "headline": "(Sample) Analysts discuss Starbucks outlook",
+          "summary": null,
+          "url": "https://example.com/news/sbux-2",
+          "source": "Example Times",
+          "publishedAt": "2026-12-07T20:40:00.000Z"
+        }
+      ],
+      "result": {
+        "sessionDate": "2026-12-02",
+        "open": 136.69,
+        "close": 138.34,
+        "returnPct": 1.21,
+        "isHit": true,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 2,
+      "ticker": "ADI",
+      "name": "Analog Devices",
+      "sectorEtf": "XLK",
+      "prevClose": 176.42,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 3,
+      "streakReturnPct": 2.68,
+      "drawdownPct": 11.1,
+      "rsi": 36.75,
+      "volumeRatio": 1.26,
+      "signalMet": false,
+      "reasonChart": "3일 연속 하락, 20일 고점 대비 11.1% 하락, RSI 37",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "04:30~05:30",
+      "sellWindow": "01:30~02:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.21
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.33
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.59
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.46
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.47
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.09
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.32
+        }
+      ],
+      "news": [],
+      "result": {
+        "sessionDate": "2026-12-02",
+        "open": 176.42,
+        "close": 179.67,
+        "returnPct": 1.84,
+        "isHit": true,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 3,
+      "ticker": "ALAB",
+      "name": "Astera Labs",
+      "sectorEtf": "XLK",
+      "prevClose": 430.16,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 5,
+      "streakReturnPct": 4.44,
+      "drawdownPct": 9.26,
+      "rsi": 41.97,
+      "volumeRatio": 1.19,
+      "signalMet": false,
+      "reasonChart": "5일 연속 하락, 20일 고점 대비 9.26% 하락, RSI 42",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "00:30~01:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.16
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.42
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.07
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.41
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.3
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.04
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.5
+        }
+      ],
+      "news": [
+        {
+          "headline": "(Sample) Astera Labs unveils new product line",
+          "summary": "Example summary for screen development.",
+          "url": "https://example.com/news/alab-1",
+          "source": "Example Wire",
+          "publishedAt": "2026-12-08T13:05:00.000Z"
+        },
+        {
+          "headline": "(Sample) Analysts discuss Astera Labs outlook",
+          "summary": null,
+          "url": "https://example.com/news/alab-2",
+          "source": "Example Times",
+          "publishedAt": "2026-12-07T20:40:00.000Z"
+        }
+      ],
+      "result": {
+        "sessionDate": "2026-12-02",
+        "open": 430.16,
+        "close": 432.7,
+        "returnPct": 0.59,
+        "isHit": false,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 4,
+      "ticker": "GEHC",
+      "name": "GE HealthCare",
+      "sectorEtf": "XLV",
+      "prevClose": 324.83,
+      "priorityGroup": 2,
+      "streakType": "down",
+      "streakDays": 1,
+      "streakReturnPct": -5.05,
+      "drawdownPct": 5.05,
+      "rsi": 26.65,
+      "volumeRatio": 1.88,
+      "signalMet": true,
+      "reasonChart": "1일 연속 하락, 20일 고점 대비 5.05% 하락, RSI 27",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "02:30~03:30",
+      "sellWindow": "23:30~00:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.43
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.19
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.43
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.59
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.3
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.29
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.53
+        }
+      ],
+      "news": [],
+      "result": {
+        "sessionDate": "2026-12-02",
+        "open": 324.83,
+        "close": 330.51,
+        "returnPct": 1.75,
+        "isHit": true,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 5,
+      "ticker": "TTWO",
+      "name": "Take-Two Interactive",
+      "sectorEtf": "XLC",
+      "prevClose": 434.54,
+      "priorityGroup": 3,
+      "streakType": "down",
+      "streakDays": 1,
+      "streakReturnPct": -12.7,
+      "drawdownPct": 12.7,
+      "rsi": 30.64,
+      "volumeRatio": 1.54,
+      "signalMet": false,
+      "reasonChart": "1일 연속 하락, 20일 고점 대비 12.7% 하락, RSI 31",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "03:30~04:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.53
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.35
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.53
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.1
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.59
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.25
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.2
+        }
+      ],
+      "news": [
+        {
+          "headline": "(Sample) Take-Two Interactive unveils new product line",
+          "summary": "Example summary for screen development.",
+          "url": "https://example.com/news/ttwo-1",
+          "source": "Example Wire",
+          "publishedAt": "2026-12-08T13:05:00.000Z"
+        },
+        {
+          "headline": "(Sample) Analysts discuss Take-Two Interactive outlook",
+          "summary": null,
+          "url": "https://example.com/news/ttwo-2",
+          "source": "Example Times",
+          "publishedAt": "2026-12-07T20:40:00.000Z"
+        }
+      ],
+      "result": {
+        "sessionDate": "2026-12-02",
+        "open": 434.54,
+        "close": 434.24,
+        "returnPct": -0.07,
+        "isHit": false,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    }
+  ]
+}

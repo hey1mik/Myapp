@@ -1,0 +1,13 @@
+[
+  { "etf": "XLK", "sectorName": "기술" },
+  { "etf": "XLC", "sectorName": "커뮤니케이션" },
+  { "etf": "XLY", "sectorName": "경기소비재" },
+  { "etf": "XLP", "sectorName": "필수소비재" },
+  { "etf": "XLV", "sectorName": "헬스케어" },
+  { "etf": "XLI", "sectorName": "산업재" },
+  { "etf": "XLE", "sectorName": "에너지" },
+  { "etf": "XLF", "sectorName": "금융" },
+  { "etf": "XLB", "sectorName": "소재" },
+  { "etf": "XLU", "sectorName": "유틸리티" },
+  { "etf": "XLRE", "sectorName": "부동산" }
+]

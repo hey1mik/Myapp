@@ -1,0 +1,74 @@
+[
+  {
+    "sessionDate": "2026-11-23",
+    "hitRatioAll": 0.2,
+    "sampleCount": 101,
+    "marketClosed": false
+  },
+  {
+    "sessionDate": "2026-11-24",
+    "hitRatioAll": 0.16,
+    "sampleCount": 101,
+    "marketClosed": false
+  },
+  {
+    "sessionDate": "2026-11-25",
+    "hitRatioAll": 0.17,
+    "sampleCount": 101,
+    "marketClosed": false
+  },
+  {
+    "sessionDate": "2026-11-26",
+    "hitRatioAll": null,
+    "sampleCount": 0,
+    "marketClosed": true
+  },
+  {
+    "sessionDate": "2026-11-27",
+    "hitRatioAll": 0.21,
+    "sampleCount": 101,
+    "marketClosed": false
+  },
+  {
+    "sessionDate": "2026-11-30",
+    "hitRatioAll": 0.29,
+    "sampleCount": 101,
+    "marketClosed": false
+  },
+  {
+    "sessionDate": "2026-12-01",
+    "hitRatioAll": 0.16,
+    "sampleCount": 101,
+    "marketClosed": false
+  },
+  {
+    "sessionDate": "2026-12-02",
+    "hitRatioAll": 0.28,
+    "sampleCount": 101,
+    "marketClosed": false
+  },
+  {
+    "sessionDate": "2026-12-03",
+    "hitRatioAll": 0.31,
+    "sampleCount": 101,
+    "marketClosed": false
+  },
+  {
+    "sessionDate": "2026-12-04",
+    "hitRatioAll": 0.25,
+    "sampleCount": 101,
+    "marketClosed": false
+  },
+  {
+    "sessionDate": "2026-12-07",
+    "hitRatioAll": 0.34,
+    "sampleCount": 101,
+    "marketClosed": false
+  },
+  {
+    "sessionDate": "2026-12-08",
+    "hitRatioAll": 0.13,
+    "sampleCount": 101,
+    "marketClosed": false
+  }
+]

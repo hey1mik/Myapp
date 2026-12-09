@@ -1,0 +1,487 @@
+{
+  "recDate": "2026-11-25",
+  "sessionDate": "2026-11-24",
+  "generatedAt": "2026-11-24T21:34:00.000Z",
+  "aiStatus": "ok",
+  "market": {
+    "regime": "down",
+    "qqqClose": 641.42,
+    "qqqMa20": 648.38
+  },
+  "sectorFlows": [
+    {
+      "etf": "XLK",
+      "sectorName": "기술",
+      "ret5dPct": 1.76,
+      "volumeChangePct": 14.02,
+      "inflow": true
+    },
+    {
+      "etf": "XLC",
+      "sectorName": "커뮤니케이션",
+      "ret5dPct": -1.82,
+      "volumeChangePct": -0.99,
+      "inflow": false
+    },
+    {
+      "etf": "XLY",
+      "sectorName": "경기소비재",
+      "ret5dPct": -2.36,
+      "volumeChangePct": -8.16,
+      "inflow": false
+    },
+    {
+      "etf": "XLP",
+      "sectorName": "필수소비재",
+      "ret5dPct": -1.2,
+      "volumeChangePct": -2.86,
+      "inflow": false
+    },
+    {
+      "etf": "XLV",
+      "sectorName": "헬스케어",
+      "ret5dPct": 1.69,
+      "volumeChangePct": 8.88,
+      "inflow": true
+    },
+    {
+      "etf": "XLI",
+      "sectorName": "산업재",
+      "ret5dPct": -1.25,
+      "volumeChangePct": -2.84,
+      "inflow": false
+    },
+    {
+      "etf": "XLE",
+      "sectorName": "에너지",
+      "ret5dPct": 2.05,
+      "volumeChangePct": 4.99,
+      "inflow": true
+    },
+    {
+      "etf": "XLF",
+      "sectorName": "금융",
+      "ret5dPct": 0.26,
+      "volumeChangePct": 12.04,
+      "inflow": true
+    },
+    {
+      "etf": "XLB",
+      "sectorName": "소재",
+      "ret5dPct": 2.17,
+      "volumeChangePct": -9.25,
+      "inflow": false
+    },
+    {
+      "etf": "XLU",
+      "sectorName": "유틸리티",
+      "ret5dPct": -1.41,
+      "volumeChangePct": 6.33,
+      "inflow": false
+    },
+    {
+      "etf": "XLRE",
+      "sectorName": "부동산",
+      "ret5dPct": -1.31,
+      "volumeChangePct": -4.79,
+      "inflow": false
+    }
+  ],
+  "picks": [
+    {
+      "rank": 1,
+      "ticker": "WDAY",
+      "name": "Workday",
+      "sectorEtf": "XLK",
+      "prevClose": 292.5,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 8,
+      "streakReturnPct": -10.9,
+      "drawdownPct": 10.9,
+      "rsi": 31.04,
+      "volumeRatio": 1.56,
+      "signalMet": false,
+      "reasonChart": "하락장에서 8일 연속 하락했고 20일 고점 대비 10.9% 내려와 RSI 31.04로 과매도 구간에 가깝습니다.",
+      "reasonNews": "Workday의 신제품 발표 소식이 이어지며 관심이 늘었다는 보도가 있습니다.",
+      "reasonFlow": "기술 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 8일 조정 후 단기 반등을 노려볼 만한 Workday",
+      "buyWindow": "02:30~03:30",
+      "sellWindow": "23:30~00:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.52
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.01
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.05
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.5
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.3
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.42
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.09
+        }
+      ],
+      "news": [
+        {
+          "headline": "(Sample) Workday unveils new product line",
+          "summary": "Example summary for screen development.",
+          "url": "https://example.com/news/wday-1",
+          "source": "Example Wire",
+          "publishedAt": "2026-12-08T13:05:00.000Z"
+        },
+        {
+          "headline": "(Sample) Analysts discuss Workday outlook",
+          "summary": null,
+          "url": "https://example.com/news/wday-2",
+          "source": "Example Times",
+          "publishedAt": "2026-12-07T20:40:00.000Z"
+        }
+      ],
+      "result": {
+        "sessionDate": "2026-11-25",
+        "open": 292.5,
+        "close": 292.41,
+        "returnPct": -0.03,
+        "isHit": false,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 2,
+      "ticker": "TER",
+      "name": "Teradyne",
+      "sectorEtf": "XLK",
+      "prevClose": 69.79,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 5,
+      "streakReturnPct": -13.79,
+      "drawdownPct": 13.79,
+      "rsi": 31.63,
+      "volumeRatio": 1.58,
+      "signalMet": false,
+      "reasonChart": "하락장에서 5일 연속 하락했고 20일 고점 대비 13.79% 내려와 RSI 31.63로 과매도 구간에 가깝습니다.",
+      "reasonNews": "관련 뉴스 없음",
+      "reasonFlow": "기술 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 5일 조정 후 단기 반등을 노려볼 만한 Teradyne",
+      "buyWindow": "00:30~01:30",
+      "sellWindow": "04:30~05:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.01
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.53
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.16
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.21
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.42
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.36
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.34
+        }
+      ],
+      "news": [],
+      "result": {
+        "sessionDate": "2026-11-25",
+        "open": 69.79,
+        "close": 70.17,
+        "returnPct": 0.55,
+        "isHit": false,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 3,
+      "ticker": "IDXX",
+      "name": "IDEXX Laboratories",
+      "sectorEtf": "XLV",
+      "prevClose": 271.29,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 8,
+      "streakReturnPct": -10.43,
+      "drawdownPct": 10.43,
+      "rsi": 22.85,
+      "volumeRatio": 1.58,
+      "signalMet": false,
+      "reasonChart": "하락장에서 8일 연속 하락했고 20일 고점 대비 10.43% 내려와 RSI 22.85로 과매도 구간에 가깝습니다.",
+      "reasonNews": "IDEXX Laboratories의 신제품 발표 소식이 이어지며 관심이 늘었다는 보도가 있습니다.",
+      "reasonFlow": "헬스케어 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 8일 조정 후 단기 반등을 노려볼 만한 IDEXX Laboratories",
+      "buyWindow": "01:30~02:30",
+      "sellWindow": "05:30~06:00",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.14
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.16
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.14
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.41
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.42
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.5
+        }
+      ],
+      "news": [
+        {
+          "headline": "(Sample) IDEXX Laboratories unveils new product line",
+          "summary": "Example summary for screen development.",
+          "url": "https://example.com/news/idxx-1",
+          "source": "Example Wire",
+          "publishedAt": "2026-12-08T13:05:00.000Z"
+        },
+        {
+          "headline": "(Sample) Analysts discuss IDEXX Laboratories outlook",
+          "summary": null,
+          "url": "https://example.com/news/idxx-2",
+          "source": "Example Times",
+          "publishedAt": "2026-12-07T20:40:00.000Z"
+        }
+      ],
+      "result": {
+        "sessionDate": "2026-11-25",
+        "open": 271.29,
+        "close": 267.25,
+        "returnPct": -1.49,
+        "isHit": false,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 4,
+      "ticker": "ADSK",
+      "name": "Autodesk",
+      "sectorEtf": "XLK",
+      "prevClose": 223.19,
+      "priorityGroup": 3,
+      "streakType": "down",
+      "streakDays": 1,
+      "streakReturnPct": -10.58,
+      "drawdownPct": 10.58,
+      "rsi": 30.11,
+      "volumeRatio": 1.45,
+      "signalMet": false,
+      "reasonChart": "하락장에서 6일 연속 하락했고 20일 고점 대비 10.58% 내려와 RSI 30.11로 과매도 구간에 가깝습니다.",
+      "reasonNews": "Autodesk의 신제품 발표 소식이 이어지며 관심이 늘었다는 보도가 있습니다.",
+      "reasonFlow": "기술 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 6일 조정 후 단기 반등을 노려볼 만한 Autodesk",
+      "buyWindow": "02:30~03:30",
+      "sellWindow": "05:30~06:00",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.2
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.1
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.15
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.44
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.33
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.37
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.57
+        }
+      ],
+      "news": [
+        {
+          "headline": "(Sample) Autodesk unveils new product line",
+          "summary": "Example summary for screen development.",
+          "url": "https://example.com/news/adsk-1",
+          "source": "Example Wire",
+          "publishedAt": "2026-12-08T13:05:00.000Z"
+        },
+        {
+          "headline": "(Sample) Analysts discuss Autodesk outlook",
+          "summary": null,
+          "url": "https://example.com/news/adsk-2",
+          "source": "Example Times",
+          "publishedAt": "2026-12-07T20:40:00.000Z"
+        }
+      ],
+      "result": {
+        "sessionDate": "2026-11-25",
+        "open": 223.19,
+        "close": 220.27,
+        "returnPct": -1.31,
+        "isHit": false,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 5,
+      "ticker": "AAPL",
+      "name": "Apple",
+      "sectorEtf": "XLK",
+      "prevClose": 301.35,
+      "priorityGroup": 3,
+      "streakType": "down",
+      "streakDays": 1,
+      "streakReturnPct": -15.78,
+      "drawdownPct": 15.78,
+      "rsi": 41.38,
+      "volumeRatio": 1.29,
+      "signalMet": false,
+      "reasonChart": "하락장에서 6일 연속 하락했고 20일 고점 대비 15.78% 내려와 RSI 41.38로 과매도 구간에 가깝습니다.",
+      "reasonNews": "Apple의 신제품 발표 소식이 이어지며 관심이 늘었다는 보도가 있습니다.",
+      "reasonFlow": "기술 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 6일 조정 후 단기 반등을 노려볼 만한 Apple",
+      "buyWindow": "04:30~05:30",
+      "sellWindow": "00:30~01:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.2
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.59
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.36
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.15
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.23
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.51
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.52
+        }
+      ],
+      "news": [
+        {
+          "headline": "(Sample) Apple unveils new product line",
+          "summary": "Example summary for screen development.",
+          "url": "https://example.com/news/aapl-1",
+          "source": "Example Wire",
+          "publishedAt": "2026-12-08T13:05:00.000Z"
+        },
+        {
+          "headline": "(Sample) Analysts discuss Apple outlook",
+          "summary": null,
+          "url": "https://example.com/news/aapl-2",
+          "source": "Example Times",
+          "publishedAt": "2026-12-07T20:40:00.000Z"
+        }
+      ],
+      "result": {
+        "sessionDate": "2026-11-25",
+        "open": 301.35,
+        "close": 309.97,
+        "returnPct": 2.86,
+        "isHit": true,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    }
+  ]
+}

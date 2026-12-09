@@ -1,0 +1,472 @@
+{
+  "recDate": "2026-12-08",
+  "sessionDate": "2026-12-07",
+  "generatedAt": "2026-12-07T21:34:00.000Z",
+  "aiStatus": "ok",
+  "market": {
+    "regime": "down",
+    "qqqClose": 645.11,
+    "qqqMa20": 646.57
+  },
+  "sectorFlows": [
+    {
+      "etf": "XLK",
+      "sectorName": "기술",
+      "ret5dPct": -1.14,
+      "volumeChangePct": -18.52,
+      "inflow": false
+    },
+    {
+      "etf": "XLC",
+      "sectorName": "커뮤니케이션",
+      "ret5dPct": -2.51,
+      "volumeChangePct": -6.49,
+      "inflow": false
+    },
+    {
+      "etf": "XLY",
+      "sectorName": "경기소비재",
+      "ret5dPct": -0.42,
+      "volumeChangePct": -19.98,
+      "inflow": false
+    },
+    {
+      "etf": "XLP",
+      "sectorName": "필수소비재",
+      "ret5dPct": -1.91,
+      "volumeChangePct": -8.23,
+      "inflow": false
+    },
+    {
+      "etf": "XLV",
+      "sectorName": "헬스케어",
+      "ret5dPct": 2.48,
+      "volumeChangePct": -15.34,
+      "inflow": false
+    },
+    {
+      "etf": "XLI",
+      "sectorName": "산업재",
+      "ret5dPct": -0.77,
+      "volumeChangePct": 17.51,
+      "inflow": false
+    },
+    {
+      "etf": "XLE",
+      "sectorName": "에너지",
+      "ret5dPct": -2.2,
+      "volumeChangePct": 10.32,
+      "inflow": false
+    },
+    {
+      "etf": "XLF",
+      "sectorName": "금융",
+      "ret5dPct": -0.18,
+      "volumeChangePct": 5.37,
+      "inflow": false
+    },
+    {
+      "etf": "XLB",
+      "sectorName": "소재",
+      "ret5dPct": -2.23,
+      "volumeChangePct": 1.89,
+      "inflow": false
+    },
+    {
+      "etf": "XLU",
+      "sectorName": "유틸리티",
+      "ret5dPct": -1.43,
+      "volumeChangePct": -15.56,
+      "inflow": false
+    },
+    {
+      "etf": "XLRE",
+      "sectorName": "부동산",
+      "ret5dPct": 3.14,
+      "volumeChangePct": 17.13,
+      "inflow": true
+    }
+  ],
+  "picks": [
+    {
+      "rank": 1,
+      "ticker": "GEHC",
+      "name": "GE HealthCare",
+      "sectorEtf": "XLV",
+      "prevClose": 419.6,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 7,
+      "streakReturnPct": -4.09,
+      "drawdownPct": 4.09,
+      "rsi": 35.6,
+      "volumeRatio": 1.36,
+      "signalMet": false,
+      "reasonChart": "하락장에서 7일 연속 하락했고 20일 고점 대비 4.09% 내려와 RSI 35.6로 과매도 구간에 가깝습니다.",
+      "reasonNews": "GE HealthCare의 신제품 발표 소식이 이어지며 관심이 늘었다는 보도가 있습니다.",
+      "reasonFlow": "헬스케어 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 7일 조정 후 단기 반등을 노려볼 만한 GE HealthCare",
+      "buyWindow": "01:30~02:30",
+      "sellWindow": "05:30~06:00",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.47
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.1
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.01
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.1
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.07
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.14
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.57
+        }
+      ],
+      "news": [
+        {
+          "headline": "(Sample) GE HealthCare unveils new product line",
+          "summary": "Example summary for screen development.",
+          "url": "https://example.com/news/gehc-1",
+          "source": "Example Wire",
+          "publishedAt": "2026-12-08T13:05:00.000Z"
+        },
+        {
+          "headline": "(Sample) Analysts discuss GE HealthCare outlook",
+          "summary": null,
+          "url": "https://example.com/news/gehc-2",
+          "source": "Example Times",
+          "publishedAt": "2026-12-07T20:40:00.000Z"
+        }
+      ],
+      "result": {
+        "sessionDate": "2026-12-08",
+        "open": 419.6,
+        "close": 422.16,
+        "returnPct": 0.61,
+        "isHit": false,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 2,
+      "ticker": "CRWD",
+      "name": "CrowdStrike",
+      "sectorEtf": "XLK",
+      "prevClose": 199.16,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 6,
+      "streakReturnPct": -15.8,
+      "drawdownPct": 15.8,
+      "rsi": 23.99,
+      "volumeRatio": 1.41,
+      "signalMet": false,
+      "reasonChart": "하락장에서 6일 연속 하락했고 20일 고점 대비 15.8% 내려와 RSI 23.99로 과매도 구간에 가깝습니다.",
+      "reasonNews": "관련 뉴스 없음",
+      "reasonFlow": "기술 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 6일 조정 후 단기 반등을 노려볼 만한 CrowdStrike",
+      "buyWindow": "00:30~01:30",
+      "sellWindow": "01:30~02:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.17
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.53
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.41
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.34
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.05
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.53
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.25
+        }
+      ],
+      "news": [],
+      "result": {
+        "sessionDate": "2026-12-08",
+        "open": 199.16,
+        "close": 198.08,
+        "returnPct": -0.54,
+        "isHit": false,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 3,
+      "ticker": "MRVL",
+      "name": "Marvell Technology",
+      "sectorEtf": "XLK",
+      "prevClose": 207.9,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 8,
+      "streakReturnPct": -5.34,
+      "drawdownPct": 5.34,
+      "rsi": 28.02,
+      "volumeRatio": 1.01,
+      "signalMet": false,
+      "reasonChart": "하락장에서 8일 연속 하락했고 20일 고점 대비 5.34% 내려와 RSI 28.02로 과매도 구간에 가깝습니다.",
+      "reasonNews": "Marvell Technology의 신제품 발표 소식이 이어지며 관심이 늘었다는 보도가 있습니다.",
+      "reasonFlow": "기술 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 8일 조정 후 단기 반등을 노려볼 만한 Marvell Technology",
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "04:30~05:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.33
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.35
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.07
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.11
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.57
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.43
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.6
+        }
+      ],
+      "news": [
+        {
+          "headline": "(Sample) Marvell Technology unveils new product line",
+          "summary": "Example summary for screen development.",
+          "url": "https://example.com/news/mrvl-1",
+          "source": "Example Wire",
+          "publishedAt": "2026-12-08T13:05:00.000Z"
+        },
+        {
+          "headline": "(Sample) Analysts discuss Marvell Technology outlook",
+          "summary": null,
+          "url": "https://example.com/news/mrvl-2",
+          "source": "Example Times",
+          "publishedAt": "2026-12-07T20:40:00.000Z"
+        }
+      ],
+      "result": {
+        "sessionDate": "2026-12-08",
+        "open": 207.9,
+        "close": 208.5,
+        "returnPct": 0.29,
+        "isHit": false,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 4,
+      "ticker": "ASML",
+      "name": "ASML Holding",
+      "sectorEtf": "XLK",
+      "prevClose": 213.86,
+      "priorityGroup": 2,
+      "streakType": "down",
+      "streakDays": 1,
+      "streakReturnPct": -8.26,
+      "drawdownPct": 8.26,
+      "rsi": 37.17,
+      "volumeRatio": 1.9,
+      "signalMet": true,
+      "reasonChart": "하락장에서 5일 연속 하락했고 20일 고점 대비 8.26% 내려와 RSI 37.17로 과매도 구간에 가깝습니다.",
+      "reasonNews": "관련 뉴스 없음",
+      "reasonFlow": "기술 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 5일 조정 후 단기 반등을 노려볼 만한 ASML Holding",
+      "buyWindow": "01:30~02:30",
+      "sellWindow": "00:30~01:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.09
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.34
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.35
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.02
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.28
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.29
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.11
+        }
+      ],
+      "news": [],
+      "result": {
+        "sessionDate": "2026-12-08",
+        "open": 213.86,
+        "close": 219.27,
+        "returnPct": 2.53,
+        "isHit": true,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 5,
+      "ticker": "ALNY",
+      "name": "Alnylam Pharmaceuticals",
+      "sectorEtf": "XLV",
+      "prevClose": 227.04,
+      "priorityGroup": 3,
+      "streakType": "down",
+      "streakDays": 1,
+      "streakReturnPct": -15.46,
+      "drawdownPct": 15.46,
+      "rsi": 29.72,
+      "volumeRatio": 0.82,
+      "signalMet": false,
+      "reasonChart": "하락장에서 7일 연속 하락했고 20일 고점 대비 15.46% 내려와 RSI 29.72로 과매도 구간에 가깝습니다.",
+      "reasonNews": "Alnylam Pharmaceuticals의 신제품 발표 소식이 이어지며 관심이 늘었다는 보도가 있습니다.",
+      "reasonFlow": "헬스케어 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 7일 조정 후 단기 반등을 노려볼 만한 Alnylam Pharmaceuticals",
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "03:30~04:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.04
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.49
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.14
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.3
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.51
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.04
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.32
+        }
+      ],
+      "news": [
+        {
+          "headline": "(Sample) Alnylam Pharmaceuticals unveils new product line",
+          "summary": "Example summary for screen development.",
+          "url": "https://example.com/news/alny-1",
+          "source": "Example Wire",
+          "publishedAt": "2026-12-08T13:05:00.000Z"
+        },
+        {
+          "headline": "(Sample) Analysts discuss Alnylam Pharmaceuticals outlook",
+          "summary": null,
+          "url": "https://example.com/news/alny-2",
+          "source": "Example Times",
+          "publishedAt": "2026-12-07T20:40:00.000Z"
+        }
+      ],
+      "result": {
+        "sessionDate": "2026-12-08",
+        "open": 227.04,
+        "close": 231.92,
+        "returnPct": 2.15,
+        "isHit": true,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    }
+  ]
+}

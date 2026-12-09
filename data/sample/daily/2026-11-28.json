@@ -1,0 +1,472 @@
+{
+  "recDate": "2026-11-28",
+  "sessionDate": "2026-11-27",
+  "generatedAt": "2026-11-27T21:34:00.000Z",
+  "aiStatus": "ok",
+  "market": {
+    "regime": "down",
+    "qqqClose": 643.03,
+    "qqqMa20": 645.65
+  },
+  "sectorFlows": [
+    {
+      "etf": "XLK",
+      "sectorName": "기술",
+      "ret5dPct": 3.14,
+      "volumeChangePct": -9.79,
+      "inflow": false
+    },
+    {
+      "etf": "XLC",
+      "sectorName": "커뮤니케이션",
+      "ret5dPct": -0.35,
+      "volumeChangePct": -13.08,
+      "inflow": false
+    },
+    {
+      "etf": "XLY",
+      "sectorName": "경기소비재",
+      "ret5dPct": -1.86,
+      "volumeChangePct": -1.39,
+      "inflow": false
+    },
+    {
+      "etf": "XLP",
+      "sectorName": "필수소비재",
+      "ret5dPct": 2.53,
+      "volumeChangePct": 10.52,
+      "inflow": true
+    },
+    {
+      "etf": "XLV",
+      "sectorName": "헬스케어",
+      "ret5dPct": -1.98,
+      "volumeChangePct": -12.29,
+      "inflow": false
+    },
+    {
+      "etf": "XLI",
+      "sectorName": "산업재",
+      "ret5dPct": 2.58,
+      "volumeChangePct": -10.21,
+      "inflow": false
+    },
+    {
+      "etf": "XLE",
+      "sectorName": "에너지",
+      "ret5dPct": -0.45,
+      "volumeChangePct": 10.33,
+      "inflow": false
+    },
+    {
+      "etf": "XLF",
+      "sectorName": "금융",
+      "ret5dPct": -0.8,
+      "volumeChangePct": -10.83,
+      "inflow": false
+    },
+    {
+      "etf": "XLB",
+      "sectorName": "소재",
+      "ret5dPct": 0.34,
+      "volumeChangePct": -15.77,
+      "inflow": false
+    },
+    {
+      "etf": "XLU",
+      "sectorName": "유틸리티",
+      "ret5dPct": -0.88,
+      "volumeChangePct": 19.92,
+      "inflow": false
+    },
+    {
+      "etf": "XLRE",
+      "sectorName": "부동산",
+      "ret5dPct": 0.11,
+      "volumeChangePct": -11.2,
+      "inflow": false
+    }
+  ],
+  "picks": [
+    {
+      "rank": 1,
+      "ticker": "QCOM",
+      "name": "Qualcomm",
+      "sectorEtf": "XLK",
+      "prevClose": 284.79,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 7,
+      "streakReturnPct": -13.5,
+      "drawdownPct": 13.5,
+      "rsi": 34.48,
+      "volumeRatio": 1.73,
+      "signalMet": false,
+      "reasonChart": "하락장에서 7일 연속 하락했고 20일 고점 대비 13.5% 내려와 RSI 34.48로 과매도 구간에 가깝습니다.",
+      "reasonNews": "Qualcomm의 신제품 발표 소식이 이어지며 관심이 늘었다는 보도가 있습니다.",
+      "reasonFlow": "기술 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 7일 조정 후 단기 반등을 노려볼 만한 Qualcomm",
+      "buyWindow": "02:30~03:30",
+      "sellWindow": "05:30~06:00",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.28
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.14
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.38
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.57
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.13
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.17
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.46
+        }
+      ],
+      "news": [
+        {
+          "headline": "(Sample) Qualcomm unveils new product line",
+          "summary": "Example summary for screen development.",
+          "url": "https://example.com/news/qcom-1",
+          "source": "Example Wire",
+          "publishedAt": "2026-12-08T13:05:00.000Z"
+        },
+        {
+          "headline": "(Sample) Analysts discuss Qualcomm outlook",
+          "summary": null,
+          "url": "https://example.com/news/qcom-2",
+          "source": "Example Times",
+          "publishedAt": "2026-12-07T20:40:00.000Z"
+        }
+      ],
+      "result": {
+        "sessionDate": "2026-11-30",
+        "open": 284.79,
+        "close": 283.62,
+        "returnPct": -0.41,
+        "isHit": false,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 2,
+      "ticker": "PLTR",
+      "name": "Palantir Technologies",
+      "sectorEtf": "XLK",
+      "prevClose": 55.86,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 8,
+      "streakReturnPct": -12.78,
+      "drawdownPct": 12.78,
+      "rsi": 29.96,
+      "volumeRatio": 1.37,
+      "signalMet": false,
+      "reasonChart": "하락장에서 8일 연속 하락했고 20일 고점 대비 12.78% 내려와 RSI 29.96로 과매도 구간에 가깝습니다.",
+      "reasonNews": "관련 뉴스 없음",
+      "reasonFlow": "기술 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 8일 조정 후 단기 반등을 노려볼 만한 Palantir Technologies",
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.45
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.52
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.36
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.41
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.3
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.22
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.59
+        }
+      ],
+      "news": [],
+      "result": {
+        "sessionDate": "2026-11-30",
+        "open": 55.86,
+        "close": 55.49,
+        "returnPct": -0.67,
+        "isHit": false,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 3,
+      "ticker": "MSTR",
+      "name": "MicroStrategy",
+      "sectorEtf": "XLK",
+      "prevClose": 64.51,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 7,
+      "streakReturnPct": -14.91,
+      "drawdownPct": 14.91,
+      "rsi": 30.28,
+      "volumeRatio": 1.34,
+      "signalMet": false,
+      "reasonChart": "하락장에서 7일 연속 하락했고 20일 고점 대비 14.91% 내려와 RSI 30.28로 과매도 구간에 가깝습니다.",
+      "reasonNews": "MicroStrategy의 신제품 발표 소식이 이어지며 관심이 늘었다는 보도가 있습니다.",
+      "reasonFlow": "기술 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 7일 조정 후 단기 반등을 노려볼 만한 MicroStrategy",
+      "buyWindow": "00:30~01:30",
+      "sellWindow": "01:30~02:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.34
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.52
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.55
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.32
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.43
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.08
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.36
+        }
+      ],
+      "news": [
+        {
+          "headline": "(Sample) MicroStrategy unveils new product line",
+          "summary": "Example summary for screen development.",
+          "url": "https://example.com/news/mstr-1",
+          "source": "Example Wire",
+          "publishedAt": "2026-12-08T13:05:00.000Z"
+        },
+        {
+          "headline": "(Sample) Analysts discuss MicroStrategy outlook",
+          "summary": null,
+          "url": "https://example.com/news/mstr-2",
+          "source": "Example Times",
+          "publishedAt": "2026-12-07T20:40:00.000Z"
+        }
+      ],
+      "result": {
+        "sessionDate": "2026-11-30",
+        "open": 64.51,
+        "close": 65.1,
+        "returnPct": 0.91,
+        "isHit": false,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 4,
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "sectorEtf": "XLY",
+      "prevClose": 130.11,
+      "priorityGroup": 2,
+      "streakType": "down",
+      "streakDays": 1,
+      "streakReturnPct": -5.74,
+      "drawdownPct": 5.74,
+      "rsi": 39.62,
+      "volumeRatio": 1.89,
+      "signalMet": true,
+      "reasonChart": "하락장에서 6일 연속 하락했고 20일 고점 대비 5.74% 내려와 RSI 39.62로 과매도 구간에 가깝습니다.",
+      "reasonNews": "관련 뉴스 없음",
+      "reasonFlow": "경기소비재 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 6일 조정 후 단기 반등을 노려볼 만한 Amazon",
+      "buyWindow": "04:30~05:30",
+      "sellWindow": "05:30~06:00",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.31
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.35
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.02
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.25
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.34
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.52
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.59
+        }
+      ],
+      "news": [],
+      "result": {
+        "sessionDate": "2026-11-30",
+        "open": 130.11,
+        "close": 133.81,
+        "returnPct": 2.84,
+        "isHit": true,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 5,
+      "ticker": "ODFL",
+      "name": "Old Dominion Freight Line",
+      "sectorEtf": "XLI",
+      "prevClose": 370.65,
+      "priorityGroup": 3,
+      "streakType": "down",
+      "streakDays": 1,
+      "streakReturnPct": -13.87,
+      "drawdownPct": 13.87,
+      "rsi": 24.96,
+      "volumeRatio": 1.65,
+      "signalMet": false,
+      "reasonChart": "하락장에서 7일 연속 하락했고 20일 고점 대비 13.87% 내려와 RSI 24.96로 과매도 구간에 가깝습니다.",
+      "reasonNews": "Old Dominion Freight Line의 신제품 발표 소식이 이어지며 관심이 늘었다는 보도가 있습니다.",
+      "reasonFlow": "산업재 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 7일 조정 후 단기 반등을 노려볼 만한 Old Dominion Freight Line",
+      "buyWindow": "03:30~04:30",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.27
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.54
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.38
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.57
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.51
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.54
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.48
+        }
+      ],
+      "news": [
+        {
+          "headline": "(Sample) Old Dominion Freight Line unveils new product line",
+          "summary": "Example summary for screen development.",
+          "url": "https://example.com/news/odfl-1",
+          "source": "Example Wire",
+          "publishedAt": "2026-12-08T13:05:00.000Z"
+        },
+        {
+          "headline": "(Sample) Analysts discuss Old Dominion Freight Line outlook",
+          "summary": null,
+          "url": "https://example.com/news/odfl-2",
+          "source": "Example Times",
+          "publishedAt": "2026-12-07T20:40:00.000Z"
+        }
+      ],
+      "result": {
+        "sessionDate": "2026-11-30",
+        "open": 370.65,
+        "close": 378.51,
+        "returnPct": 2.12,
+        "isHit": true,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    }
+  ]
+}

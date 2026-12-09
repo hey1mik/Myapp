@@ -1,0 +1,472 @@
+{
+  "recDate": "2026-11-21",
+  "sessionDate": "2026-11-20",
+  "generatedAt": "2026-11-20T21:34:00.000Z",
+  "aiStatus": "ok",
+  "market": {
+    "regime": "up",
+    "qqqClose": 650.2,
+    "qqqMa20": 645
+  },
+  "sectorFlows": [
+    {
+      "etf": "XLK",
+      "sectorName": "기술",
+      "ret5dPct": 0.34,
+      "volumeChangePct": 0.85,
+      "inflow": true
+    },
+    {
+      "etf": "XLC",
+      "sectorName": "커뮤니케이션",
+      "ret5dPct": -2.08,
+      "volumeChangePct": 19.34,
+      "inflow": false
+    },
+    {
+      "etf": "XLY",
+      "sectorName": "경기소비재",
+      "ret5dPct": -0.61,
+      "volumeChangePct": 10.73,
+      "inflow": false
+    },
+    {
+      "etf": "XLP",
+      "sectorName": "필수소비재",
+      "ret5dPct": -1.11,
+      "volumeChangePct": 6.66,
+      "inflow": false
+    },
+    {
+      "etf": "XLV",
+      "sectorName": "헬스케어",
+      "ret5dPct": 2.79,
+      "volumeChangePct": -1.34,
+      "inflow": false
+    },
+    {
+      "etf": "XLI",
+      "sectorName": "산업재",
+      "ret5dPct": -0.06,
+      "volumeChangePct": 16.86,
+      "inflow": false
+    },
+    {
+      "etf": "XLE",
+      "sectorName": "에너지",
+      "ret5dPct": 0.1,
+      "volumeChangePct": 19.09,
+      "inflow": true
+    },
+    {
+      "etf": "XLF",
+      "sectorName": "금융",
+      "ret5dPct": -0.78,
+      "volumeChangePct": 11.77,
+      "inflow": false
+    },
+    {
+      "etf": "XLB",
+      "sectorName": "소재",
+      "ret5dPct": 2.49,
+      "volumeChangePct": 9.71,
+      "inflow": true
+    },
+    {
+      "etf": "XLU",
+      "sectorName": "유틸리티",
+      "ret5dPct": 0.64,
+      "volumeChangePct": 13.07,
+      "inflow": true
+    },
+    {
+      "etf": "XLRE",
+      "sectorName": "부동산",
+      "ret5dPct": 0.49,
+      "volumeChangePct": -7.7,
+      "inflow": false
+    }
+  ],
+  "picks": [
+    {
+      "rank": 1,
+      "ticker": "IDXX",
+      "name": "IDEXX Laboratories",
+      "sectorEtf": "XLV",
+      "prevClose": 148.16,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 3,
+      "streakReturnPct": 2.75,
+      "drawdownPct": 8.51,
+      "rsi": 25.93,
+      "volumeRatio": 1.97,
+      "signalMet": false,
+      "reasonChart": "상승장에서 3일 연속 상승했고 20일 고점 대비 8.51% 내려와 RSI 25.93로 과매도 구간에 가깝습니다.",
+      "reasonNews": "IDEXX Laboratories의 신제품 발표 소식이 이어지며 관심이 늘었다는 보도가 있습니다.",
+      "reasonFlow": "헬스케어 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 3일 조정 후 단기 반등을 노려볼 만한 IDEXX Laboratories",
+      "buyWindow": "02:30~03:30",
+      "sellWindow": "04:30~05:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.01
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.04
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.29
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.47
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.38
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.48
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.06
+        }
+      ],
+      "news": [
+        {
+          "headline": "(Sample) IDEXX Laboratories unveils new product line",
+          "summary": "Example summary for screen development.",
+          "url": "https://example.com/news/idxx-1",
+          "source": "Example Wire",
+          "publishedAt": "2026-12-08T13:05:00.000Z"
+        },
+        {
+          "headline": "(Sample) Analysts discuss IDEXX Laboratories outlook",
+          "summary": null,
+          "url": "https://example.com/news/idxx-2",
+          "source": "Example Times",
+          "publishedAt": "2026-12-07T20:40:00.000Z"
+        }
+      ],
+      "result": {
+        "sessionDate": "2026-11-23",
+        "open": 148.16,
+        "close": 147.4,
+        "returnPct": -0.51,
+        "isHit": false,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 2,
+      "ticker": "PLTR",
+      "name": "Palantir Technologies",
+      "sectorEtf": "XLK",
+      "prevClose": 230,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 3,
+      "streakReturnPct": 2.05,
+      "drawdownPct": 13.69,
+      "rsi": 32.69,
+      "volumeRatio": 1.81,
+      "signalMet": false,
+      "reasonChart": "상승장에서 3일 연속 상승했고 20일 고점 대비 13.69% 내려와 RSI 32.69로 과매도 구간에 가깝습니다.",
+      "reasonNews": "관련 뉴스 없음",
+      "reasonFlow": "기술 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 3일 조정 후 단기 반등을 노려볼 만한 Palantir Technologies",
+      "buyWindow": "00:30~01:30",
+      "sellWindow": "03:30~04:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.28
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.51
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.05
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.44
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.44
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.04
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.03
+        }
+      ],
+      "news": [],
+      "result": {
+        "sessionDate": "2026-11-23",
+        "open": 230,
+        "close": 228.67,
+        "returnPct": -0.58,
+        "isHit": false,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 3,
+      "ticker": "ADI",
+      "name": "Analog Devices",
+      "sectorEtf": "XLK",
+      "prevClose": 195.51,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 5,
+      "streakReturnPct": 4.11,
+      "drawdownPct": 14.99,
+      "rsi": 37.72,
+      "volumeRatio": 1.48,
+      "signalMet": false,
+      "reasonChart": "상승장에서 5일 연속 상승했고 20일 고점 대비 14.99% 내려와 RSI 37.72로 과매도 구간에 가깝습니다.",
+      "reasonNews": "Analog Devices의 신제품 발표 소식이 이어지며 관심이 늘었다는 보도가 있습니다.",
+      "reasonFlow": "기술 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 5일 조정 후 단기 반등을 노려볼 만한 Analog Devices",
+      "buyWindow": "03:30~04:30",
+      "sellWindow": "23:30~00:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.32
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.15
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.19
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.15
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.28
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.18
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.17
+        }
+      ],
+      "news": [
+        {
+          "headline": "(Sample) Analog Devices unveils new product line",
+          "summary": "Example summary for screen development.",
+          "url": "https://example.com/news/adi-1",
+          "source": "Example Wire",
+          "publishedAt": "2026-12-08T13:05:00.000Z"
+        },
+        {
+          "headline": "(Sample) Analysts discuss Analog Devices outlook",
+          "summary": null,
+          "url": "https://example.com/news/adi-2",
+          "source": "Example Times",
+          "publishedAt": "2026-12-07T20:40:00.000Z"
+        }
+      ],
+      "result": {
+        "sessionDate": "2026-11-23",
+        "open": 195.51,
+        "close": 192.6,
+        "returnPct": -1.49,
+        "isHit": false,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 4,
+      "ticker": "DDOG",
+      "name": "Datadog",
+      "sectorEtf": "XLK",
+      "prevClose": 267.48,
+      "priorityGroup": 2,
+      "streakType": "down",
+      "streakDays": 1,
+      "streakReturnPct": -7.95,
+      "drawdownPct": 7.95,
+      "rsi": 25.86,
+      "volumeRatio": 0.88,
+      "signalMet": true,
+      "reasonChart": "상승장에서 4일 연속 하락했고 20일 고점 대비 7.95% 내려와 RSI 25.86로 과매도 구간에 가깝습니다.",
+      "reasonNews": "관련 뉴스 없음",
+      "reasonFlow": "기술 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 4일 조정 후 단기 반등을 노려볼 만한 Datadog",
+      "buyWindow": "01:30~02:30",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.58
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.06
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.49
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.59
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.08
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.24
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.38
+        }
+      ],
+      "news": [],
+      "result": {
+        "sessionDate": "2026-11-23",
+        "open": 267.48,
+        "close": 276.12,
+        "returnPct": 3.23,
+        "isHit": true,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 5,
+      "ticker": "KLAC",
+      "name": "KLA",
+      "sectorEtf": "XLK",
+      "prevClose": 202.13,
+      "priorityGroup": 3,
+      "streakType": "down",
+      "streakDays": 1,
+      "streakReturnPct": -8.79,
+      "drawdownPct": 8.79,
+      "rsi": 30.78,
+      "volumeRatio": 1.7,
+      "signalMet": false,
+      "reasonChart": "상승장에서 5일 연속 하락했고 20일 고점 대비 8.79% 내려와 RSI 30.78로 과매도 구간에 가깝습니다.",
+      "reasonNews": "KLA의 신제품 발표 소식이 이어지며 관심이 늘었다는 보도가 있습니다.",
+      "reasonFlow": "기술 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 5일 조정 후 단기 반등을 노려볼 만한 KLA",
+      "buyWindow": "03:30~04:30",
+      "sellWindow": "00:30~01:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.39
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.37
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.37
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.48
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.56
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.44
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.16
+        }
+      ],
+      "news": [
+        {
+          "headline": "(Sample) KLA unveils new product line",
+          "summary": "Example summary for screen development.",
+          "url": "https://example.com/news/klac-1",
+          "source": "Example Wire",
+          "publishedAt": "2026-12-08T13:05:00.000Z"
+        },
+        {
+          "headline": "(Sample) Analysts discuss KLA outlook",
+          "summary": null,
+          "url": "https://example.com/news/klac-2",
+          "source": "Example Times",
+          "publishedAt": "2026-12-07T20:40:00.000Z"
+        }
+      ],
+      "result": {
+        "sessionDate": "2026-11-23",
+        "open": 202.13,
+        "close": 201.12,
+        "returnPct": -0.5,
+        "isHit": false,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    }
+  ]
+}

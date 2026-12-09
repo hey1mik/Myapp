@@ -1,0 +1,472 @@
+{
+  "recDate": "2026-11-26",
+  "sessionDate": "2026-11-25",
+  "generatedAt": "2026-11-25T21:34:00.000Z",
+  "aiStatus": "ok",
+  "market": {
+    "regime": "up",
+    "qqqClose": 653.19,
+    "qqqMa20": 651.23
+  },
+  "sectorFlows": [
+    {
+      "etf": "XLK",
+      "sectorName": "기술",
+      "ret5dPct": 1.67,
+      "volumeChangePct": -6.45,
+      "inflow": false
+    },
+    {
+      "etf": "XLC",
+      "sectorName": "커뮤니케이션",
+      "ret5dPct": 0.07,
+      "volumeChangePct": 2.87,
+      "inflow": true
+    },
+    {
+      "etf": "XLY",
+      "sectorName": "경기소비재",
+      "ret5dPct": 1.17,
+      "volumeChangePct": -11.26,
+      "inflow": false
+    },
+    {
+      "etf": "XLP",
+      "sectorName": "필수소비재",
+      "ret5dPct": 1.74,
+      "volumeChangePct": 6.49,
+      "inflow": true
+    },
+    {
+      "etf": "XLV",
+      "sectorName": "헬스케어",
+      "ret5dPct": -1.56,
+      "volumeChangePct": -12.85,
+      "inflow": false
+    },
+    {
+      "etf": "XLI",
+      "sectorName": "산업재",
+      "ret5dPct": 2.21,
+      "volumeChangePct": -5.74,
+      "inflow": false
+    },
+    {
+      "etf": "XLE",
+      "sectorName": "에너지",
+      "ret5dPct": 2.4,
+      "volumeChangePct": 17.55,
+      "inflow": true
+    },
+    {
+      "etf": "XLF",
+      "sectorName": "금융",
+      "ret5dPct": 2.61,
+      "volumeChangePct": -5.58,
+      "inflow": false
+    },
+    {
+      "etf": "XLB",
+      "sectorName": "소재",
+      "ret5dPct": -0.72,
+      "volumeChangePct": -9.35,
+      "inflow": false
+    },
+    {
+      "etf": "XLU",
+      "sectorName": "유틸리티",
+      "ret5dPct": 0.67,
+      "volumeChangePct": 11.04,
+      "inflow": true
+    },
+    {
+      "etf": "XLRE",
+      "sectorName": "부동산",
+      "ret5dPct": 2.15,
+      "volumeChangePct": 13.96,
+      "inflow": true
+    }
+  ],
+  "picks": [
+    {
+      "rank": 1,
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "sectorEtf": "XLY",
+      "prevClose": 260.22,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 4,
+      "streakReturnPct": 5.16,
+      "drawdownPct": 5.5,
+      "rsi": 32.69,
+      "volumeRatio": 1.27,
+      "signalMet": false,
+      "reasonChart": "상승장에서 4일 연속 상승했고 20일 고점 대비 5.5% 내려와 RSI 32.69로 과매도 구간에 가깝습니다.",
+      "reasonNews": "Tesla의 신제품 발표 소식이 이어지며 관심이 늘었다는 보도가 있습니다.",
+      "reasonFlow": "경기소비재 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 4일 조정 후 단기 반등을 노려볼 만한 Tesla",
+      "buyWindow": "01:30~02:30",
+      "sellWindow": "00:30~01:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.13
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.52
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.57
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.48
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.28
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.23
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.42
+        }
+      ],
+      "news": [
+        {
+          "headline": "(Sample) Tesla unveils new product line",
+          "summary": "Example summary for screen development.",
+          "url": "https://example.com/news/tsla-1",
+          "source": "Example Wire",
+          "publishedAt": "2026-12-08T13:05:00.000Z"
+        },
+        {
+          "headline": "(Sample) Analysts discuss Tesla outlook",
+          "summary": null,
+          "url": "https://example.com/news/tsla-2",
+          "source": "Example Times",
+          "publishedAt": "2026-12-07T20:40:00.000Z"
+        }
+      ],
+      "result": {
+        "sessionDate": "2026-11-27",
+        "open": 260.22,
+        "close": 255.77,
+        "returnPct": -1.71,
+        "isHit": false,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 2,
+      "ticker": "STX",
+      "name": "Seagate Technology",
+      "sectorEtf": "XLK",
+      "prevClose": 398.56,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 3,
+      "streakReturnPct": 4.03,
+      "drawdownPct": 5.89,
+      "rsi": 29.74,
+      "volumeRatio": 0.85,
+      "signalMet": false,
+      "reasonChart": "상승장에서 3일 연속 상승했고 20일 고점 대비 5.89% 내려와 RSI 29.74로 과매도 구간에 가깝습니다.",
+      "reasonNews": "관련 뉴스 없음",
+      "reasonFlow": "기술 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 3일 조정 후 단기 반등을 노려볼 만한 Seagate Technology",
+      "buyWindow": "02:30~03:30",
+      "sellWindow": "04:30~05:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.27
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.22
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.36
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.54
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.24
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.31
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.49
+        }
+      ],
+      "news": [],
+      "result": {
+        "sessionDate": "2026-11-27",
+        "open": 398.56,
+        "close": 402.55,
+        "returnPct": 1,
+        "isHit": true,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 3,
+      "ticker": "REGN",
+      "name": "Regeneron Pharmaceuticals",
+      "sectorEtf": "XLV",
+      "prevClose": 321.85,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 5,
+      "streakReturnPct": 3.95,
+      "drawdownPct": 7.47,
+      "rsi": 36.61,
+      "volumeRatio": 1.14,
+      "signalMet": false,
+      "reasonChart": "상승장에서 5일 연속 상승했고 20일 고점 대비 7.47% 내려와 RSI 36.61로 과매도 구간에 가깝습니다.",
+      "reasonNews": "Regeneron Pharmaceuticals의 신제품 발표 소식이 이어지며 관심이 늘었다는 보도가 있습니다.",
+      "reasonFlow": "헬스케어 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 5일 조정 후 단기 반등을 노려볼 만한 Regeneron Pharmaceuticals",
+      "buyWindow": "01:30~02:30",
+      "sellWindow": "00:30~01:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.03
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.2
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.34
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.12
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.1
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.12
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.27
+        }
+      ],
+      "news": [
+        {
+          "headline": "(Sample) Regeneron Pharmaceuticals unveils new product line",
+          "summary": "Example summary for screen development.",
+          "url": "https://example.com/news/regn-1",
+          "source": "Example Wire",
+          "publishedAt": "2026-12-08T13:05:00.000Z"
+        },
+        {
+          "headline": "(Sample) Analysts discuss Regeneron Pharmaceuticals outlook",
+          "summary": null,
+          "url": "https://example.com/news/regn-2",
+          "source": "Example Times",
+          "publishedAt": "2026-12-07T20:40:00.000Z"
+        }
+      ],
+      "result": {
+        "sessionDate": "2026-11-27",
+        "open": 321.85,
+        "close": 321.85,
+        "returnPct": 0,
+        "isHit": false,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 4,
+      "ticker": "ABNB",
+      "name": "Airbnb",
+      "sectorEtf": "XLY",
+      "prevClose": 381.21,
+      "priorityGroup": 2,
+      "streakType": "down",
+      "streakDays": 1,
+      "streakReturnPct": -12.64,
+      "drawdownPct": 12.64,
+      "rsi": 37.54,
+      "volumeRatio": 1.85,
+      "signalMet": true,
+      "reasonChart": "상승장에서 4일 연속 하락했고 20일 고점 대비 12.64% 내려와 RSI 37.54로 과매도 구간에 가깝습니다.",
+      "reasonNews": "관련 뉴스 없음",
+      "reasonFlow": "경기소비재 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 4일 조정 후 단기 반등을 노려볼 만한 Airbnb",
+      "buyWindow": "02:30~03:30",
+      "sellWindow": "05:30~06:00",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.08
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.08
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.22
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.43
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.07
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.3
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.55
+        }
+      ],
+      "news": [],
+      "result": {
+        "sessionDate": "2026-11-27",
+        "open": 381.21,
+        "close": 386.51,
+        "returnPct": 1.39,
+        "isHit": true,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    },
+    {
+      "rank": 5,
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "sectorEtf": "XLY",
+      "prevClose": 350.58,
+      "priorityGroup": 3,
+      "streakType": "down",
+      "streakDays": 1,
+      "streakReturnPct": -15.25,
+      "drawdownPct": 15.25,
+      "rsi": 32.99,
+      "volumeRatio": 1.04,
+      "signalMet": false,
+      "reasonChart": "상승장에서 3일 연속 하락했고 20일 고점 대비 15.25% 내려와 RSI 32.99로 과매도 구간에 가깝습니다.",
+      "reasonNews": "Amazon의 신제품 발표 소식이 이어지며 관심이 늘었다는 보도가 있습니다.",
+      "reasonFlow": "경기소비재 업종 ETF의 5일 수익률과 거래량이 함께 늘어 자금 유입 흐름입니다.",
+      "summary": "(예시) 3일 조정 후 단기 반등을 노려볼 만한 Amazon",
+      "buyWindow": "03:30~04:30",
+      "sellWindow": "05:30~06:00",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.29
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.16
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.06
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.42
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.43
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.22
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.51
+        }
+      ],
+      "news": [
+        {
+          "headline": "(Sample) Amazon unveils new product line",
+          "summary": "Example summary for screen development.",
+          "url": "https://example.com/news/amzn-1",
+          "source": "Example Wire",
+          "publishedAt": "2026-12-08T13:05:00.000Z"
+        },
+        {
+          "headline": "(Sample) Analysts discuss Amazon outlook",
+          "summary": null,
+          "url": "https://example.com/news/amzn-2",
+          "source": "Example Times",
+          "publishedAt": "2026-12-07T20:40:00.000Z"
+        }
+      ],
+      "result": {
+        "sessionDate": "2026-11-27",
+        "open": 350.58,
+        "close": 356.57,
+        "returnPct": 1.71,
+        "isHit": true,
+        "judgedAt": "2026-12-09T21:31:00.000Z"
+      }
+    }
+  ]
+}

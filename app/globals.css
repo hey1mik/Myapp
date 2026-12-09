@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+/* Formal tone: white background, one navy accent, red = up / blue = down (Korean convention). */
+@theme {
+  --color-navy-50: #eef1f8;
+  --color-navy-100: #d9dfee;
+  --color-navy-600: #2c3e7a;
+  --color-navy-700: #22326a;
+  --color-navy-800: #1b2858;
+  --color-rise: #d32f2f;
+  --color-fall: #1e5fd8;
+  --font-sans: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR",
+    system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+html {
+  background: #ffffff;
+  color: #1a1d24;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
