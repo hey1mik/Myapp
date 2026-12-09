@@ -90,6 +90,26 @@ export const dailyRecordSchema = z.object({
   picks: z.array(pickSchema),
   // Why rank 1 is the single best pick (F3 AI). Null when AI failed; missing in older files.
   topPickReason: z.string().nullable().optional(),
+  // 업종 번외 추천: one stock from the strongest-flow sector, up-market rules. Not judged by F5.
+  sectorBonus: z
+    .object({
+      etf: z.string(),
+      sectorName: z.string(),
+      ret5dPct: z.number(),
+      volumeChangePct: z.number(),
+      inflow: z.boolean(),
+      ticker: z.string(),
+      name: z.string(),
+      prevClose: z.number(),
+      streakType: z.enum(["down", "up", "none"]),
+      streakDays: z.number().int(),
+      streakReturnPct: z.number(),
+      rsi: z.number(),
+      volumeRatio: z.number(),
+      reason: z.string(),
+    })
+    .nullable()
+    .optional(),
 });
 
 // PRD table `daily_baselines`
@@ -109,6 +129,7 @@ export const jobRunSchema = z.object({
 });
 
 export type HourlyProfile = z.infer<typeof hourlyProfileSchema>;
+export type SectorBonus = NonNullable<z.infer<typeof dailyRecordSchema>["sectorBonus"]>;
 export type NewsItem = z.infer<typeof newsItemSchema>;
 export type PickResult = z.infer<typeof resultSchema>;
 export type Pick = z.infer<typeof pickSchema>;

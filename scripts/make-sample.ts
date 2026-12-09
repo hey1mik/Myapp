@@ -122,6 +122,26 @@ async function main() {
       picks: unique.map((p, k) => ({ ...p, rank: k + 1 })),
       topPickReason: `(예시) ${unique[0].name}은(는) 5종목 중 연속 하락 기간이 길고 RSI가 낮아 반등 여지가 가장 크다고 봤습니다. 업종 자금 흐름도 나머지 종목보다 양호합니다.`,
     };
+    // 업종 번외 추천 (fixed numbers so the random sequence above stays the same)
+    const topSector = [...record.sectorFlows].sort(
+      (a, b) => Number(b.inflow) - Number(a.inflow) || b.ret5dPct - a.ret5dPct,
+    ).find((s) => NASDAQ100.some((x) => x.sectorEtf === s.etf && !seen.has(x.ticker)));
+    const bonusStock = topSector && NASDAQ100.find((x) => x.sectorEtf === topSector.etf && !seen.has(x.ticker));
+    record.sectorBonus =
+      topSector && bonusStock
+        ? {
+            ...topSector,
+            ticker: bonusStock.ticker,
+            name: bonusStock.name,
+            prevClose: 123.45,
+            streakType: "up",
+            streakDays: 3,
+            streakReturnPct: 4.2,
+            rsi: 61.3,
+            volumeRatio: 1.32,
+            reason: "3일 연속 상승(+4.2%), RSI 61, 거래량 1.32배",
+          }
+        : null;
     if (record.aiStatus === "failed") {
       record.topPickReason = null;
       record.picks = record.picks.map((p) => ({

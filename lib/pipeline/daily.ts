@@ -8,6 +8,7 @@ import {
   type CandidateInput,
   type NewsTranslation,
 } from "@/lib/ai/recommend";
+import { bonusReason, selectBonusPick } from "@/lib/calc/bonus";
 import { selectCandidates } from "@/lib/calc/candidates";
 import { hourlyProfile } from "@/lib/calc/hourly";
 import { computeMetrics, round } from "@/lib/calc/indicators";
@@ -192,6 +193,31 @@ async function pipeline(now: Date, base: string, recDate: string, log: Log): Pro
     }));
   }
 
+  // 업종 번외 추천: strongest-flow sector, up-market rules, not one of the 5 picks
+  const buildSectorBonus = () => {
+    const withSector = metrics.map((m) => ({ ...m, sectorEtf: stockInfo.get(m.ticker)!.sectorEtf }));
+    const bonus = selectBonusPick(sectorFlows, withSector, aiPicks.map((p) => p.ticker));
+    if (!bonus) return null;
+    const { sector, pick } = bonus;
+    log(`업종 번외 추천: ${sector.sectorName} → ${pick.ticker}`);
+    return {
+      etf: sector.etf,
+      sectorName: sector.sectorName,
+      ret5dPct: round(sector.ret5dPct),
+      volumeChangePct: round(sector.volumeChangePct),
+      inflow: sector.inflow,
+      ticker: pick.ticker,
+      name: stockInfo.get(pick.ticker)!.name,
+      prevClose: round(pick.prevClose, 4),
+      streakType: pick.streakType,
+      streakDays: pick.streakDays,
+      streakReturnPct: round(pick.streakReturnPct),
+      rsi: round(pick.rsi, 1),
+      volumeRatio: round(pick.volumeRatio),
+      reason: bonusReason(pick),
+    };
+  };
+
   // News of the 5 picks → Korean (separate AI call; on failure the news stays English)
   let translations = new Map<string, NewsTranslation>();
   const toTranslate = aiPicks.flatMap((p) =>
@@ -262,6 +288,7 @@ async function pipeline(now: Date, base: string, recDate: string, log: Log): Pro
     })),
     picks,
     topPickReason,
+    sectorBonus: buildSectorBonus(),
   };
   await writeRecord(record, base);
 

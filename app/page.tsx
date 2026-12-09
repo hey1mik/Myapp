@@ -5,8 +5,8 @@ import { StaleNotice } from "@/components/StaleNotice";
 import { formatKst } from "@/lib/calc/time";
 import { sectorName } from "@/lib/data/universe";
 import { getLastJobRun, getLatestRecord } from "@/lib/store/queries";
-import type { DailyRecord, Pick } from "@/lib/store/schema";
-import { fmtPct, fmtPrice, fmtRatio, regimeLabel, streakLabel } from "@/lib/view/format";
+import type { DailyRecord, Pick, SectorBonus } from "@/lib/store/schema";
+import { fmtPct, fmtPrice, fmtRatio, regimeLabel, signColor, streakLabel } from "@/lib/view/format";
 
 export default async function HomePage() {
   const [record, lastRun] = await Promise.all([getLatestRecord(), getLastJobRun()]);
@@ -33,8 +33,10 @@ export default async function HomePage() {
 function RecordView({ record }: { record: DailyRecord }) {
   const { market } = record;
   const down = market.regime === "down";
+  const bonus = record.sectorBonus ?? null;
   return (
-    <>
+    <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_260px] lg:items-start lg:gap-6">
+    <div className="space-y-5">
       <StaleNotice recDate={record.recDate} />
 
       <section className="space-y-2">
@@ -66,6 +68,12 @@ function RecordView({ record }: { record: DailyRecord }) {
         <SectorFlowChart flows={record.sectorFlows} />
       </section>
 
+      {bonus && (
+        <div className="lg:hidden">
+          <SectorBonusCard bonus={bonus} />
+        </div>
+      )}
+
       <section id="picks" className="space-y-3">
         <h2 className="text-sm font-semibold text-gray-800">추천 5종목 ({record.recDate})</h2>
         {record.picks.map((p) => (
@@ -76,7 +84,45 @@ function RecordView({ record }: { record: DailyRecord }) {
       {record.picks[0] && (
         <TopPick pick={record.picks[0]} reason={record.topPickReason ?? null} recDate={record.recDate} />
       )}
-    </>
+    </div>
+
+    {bonus && (
+      <aside className="hidden lg:sticky lg:top-20 lg:block">
+        <SectorBonusCard bonus={bonus} />
+      </aside>
+    )}
+    </div>
+  );
+}
+
+/** 번외편: one stock from the strongest-flow sector, chosen with the up-market rules. */
+function SectorBonusCard({ bonus: b }: { bonus: SectorBonus }) {
+  return (
+    <section className="rounded-lg border border-dashed border-rise/60 bg-red-50/40 p-4">
+      <p className="text-xs font-semibold text-rise">번외편 · 업종 자금 흐름 1위</p>
+      <p className="mt-1 text-sm text-gray-800">
+        {b.sectorName} <span className="text-gray-500">{b.etf}</span>{" "}
+        <span className={`tabular font-medium ${signColor(b.ret5dPct)}`}>{fmtPct(b.ret5dPct, 2)}</span>
+        <span className="text-xs text-gray-500"> (5일)</span>
+        {b.inflow && (
+          <span className="ml-1 rounded bg-navy-50 px-1.5 py-0.5 text-xs text-navy-700">자금 유입</span>
+        )}
+      </p>
+
+      <div className="mt-3 flex flex-wrap items-baseline gap-x-2">
+        <span className="text-xl font-bold">{b.ticker}</span>
+        <span className="text-sm text-gray-700">{b.name}</span>
+      </div>
+      <dl className="tabular mt-1 flex flex-wrap gap-x-4 gap-y-0.5 text-sm whitespace-nowrap">
+        <Stat label="전일 종가" value={`$${fmtPrice(b.prevClose)}`} />
+        <Stat label="RSI" value={b.rsi.toFixed(1)} />
+      </dl>
+      <p className="mt-2 text-sm text-gray-800">{b.reason}</p>
+      <p className="mt-3 text-xs leading-relaxed text-gray-500">
+        시장 상태와 관계없이 상승장 조건(3일 이상 연속 상승 우선)으로 고른 참고용 종목입니다. 적중률 집계에는
+        포함되지 않습니다.
+      </p>
+    </section>
   );
 }
 

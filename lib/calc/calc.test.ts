@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { bonusReason, selectBonusPick } from "./bonus";
 import { selectCandidates } from "./candidates";
 import { hourlyProfile, slotLabel } from "./hourly";
 import {
@@ -127,6 +128,38 @@ describe("F1 candidate selection", () => {
     expect(c.map((x) => [x.ticker, x.priorityGroup])).toEqual([
       ["U4", 1], ["U3", 1], ["SIG", 2], ["D5", 3], // group 3 by up score (all 0 → input order)
     ]);
+  });
+});
+
+describe("bonus pick from the strongest sector", () => {
+  const base: StockMetrics = {
+    ticker: "", prevClose: 1, streakType: "none", streakDays: 0, streakReturnPct: 0,
+    drawdownPct: 0, rsi: 50, volumeRatio: 1, closedUp: false, signalMet: false,
+    reboundScore: 0, upScore: 0,
+  };
+  const m = (ticker: string, sectorEtf: string, p: Partial<StockMetrics> = {}) => ({ ...base, ticker, sectorEtf, ...p });
+  const flow = (etf: string, ret5dPct: number, inflow: boolean) => ({
+    etf, sectorName: etf, ret5dPct, volumeChangePct: inflow ? 5 : -5, inflow,
+  });
+  const flows = [flow("XLK", 5, false), flow("XLP", 3, true), flow("XLRE", 4, true), flow("XLV", 1, true)];
+  const metrics = [
+    m("AAPL", "XLK", { streakType: "up", streakDays: 5, upScore: 99 }),
+    m("COST", "XLP", { streakType: "up", streakDays: 3, upScore: 2, streakReturnPct: 4.24 }),
+    m("PEP", "XLP", { upScore: 50 }),
+    m("AMGN", "XLV", { streakType: "up", streakDays: 4, upScore: 9 }),
+  ];
+
+  it("takes the top inflow sector with a stock and applies up-market rules", () => {
+    const b = selectBonusPick(flows, metrics, []);
+    // XLRE (inflow, 4%) has no stock → XLP; COST (3-day up streak) beats PEP (higher score, no streak)
+    expect([b?.sector.etf, b?.pick.ticker, b?.pick.priorityGroup]).toEqual(["XLP", "COST", 1]);
+    expect(bonusReason(b!.pick)).toBe("3일 연속 상승(+4.2%), RSI 50, 거래량 1배");
+  });
+
+  it("skips today's picks and falls back to the next stock or sector", () => {
+    expect(selectBonusPick(flows, metrics, ["COST"])?.pick.ticker).toBe("PEP");
+    expect(selectBonusPick(flows, metrics, ["COST", "PEP"])?.sector.etf).toBe("XLV");
+    expect(selectBonusPick([], metrics, [])).toBeNull();
   });
 });
 
