@@ -1,0 +1,622 @@
+{
+  "recDate": "2026-12-09",
+  "sessionDate": "2026-12-08",
+  "generatedAt": "2026-12-09T05:13:58.978Z",
+  "aiStatus": "failed",
+  "market": {
+    "regime": "down",
+    "qqqClose": 649.73,
+    "qqqMa20": 657.69
+  },
+  "sectorFlows": [
+    {
+      "etf": "XLK",
+      "sectorName": "기술",
+      "ret5dPct": -3.62,
+      "volumeChangePct": -27.73,
+      "inflow": false
+    },
+    {
+      "etf": "XLC",
+      "sectorName": "커뮤니케이션",
+      "ret5dPct": 0.79,
+      "volumeChangePct": -23.59,
+      "inflow": false
+    },
+    {
+      "etf": "XLY",
+      "sectorName": "경기소비재",
+      "ret5dPct": -3.48,
+      "volumeChangePct": -31.53,
+      "inflow": false
+    },
+    {
+      "etf": "XLP",
+      "sectorName": "필수소비재",
+      "ret5dPct": 1.61,
+      "volumeChangePct": -33.9,
+      "inflow": false
+    },
+    {
+      "etf": "XLV",
+      "sectorName": "헬스케어",
+      "ret5dPct": 2.38,
+      "volumeChangePct": -14.76,
+      "inflow": false
+    },
+    {
+      "etf": "XLI",
+      "sectorName": "산업재",
+      "ret5dPct": -1.91,
+      "volumeChangePct": -19.77,
+      "inflow": false
+    },
+    {
+      "etf": "XLE",
+      "sectorName": "에너지",
+      "ret5dPct": -0.68,
+      "volumeChangePct": -36.01,
+      "inflow": false
+    },
+    {
+      "etf": "XLF",
+      "sectorName": "금융",
+      "ret5dPct": -0.83,
+      "volumeChangePct": -21.34,
+      "inflow": false
+    },
+    {
+      "etf": "XLB",
+      "sectorName": "소재",
+      "ret5dPct": -1.1,
+      "volumeChangePct": -7.31,
+      "inflow": false
+    },
+    {
+      "etf": "XLU",
+      "sectorName": "유틸리티",
+      "ret5dPct": -0.39,
+      "volumeChangePct": -8.75,
+      "inflow": false
+    },
+    {
+      "etf": "XLRE",
+      "sectorName": "부동산",
+      "ret5dPct": 1.17,
+      "volumeChangePct": -23.11,
+      "inflow": false
+    }
+  ],
+  "picks": [
+    {
+      "rank": 1,
+      "ticker": "ROST",
+      "name": "Ross Stores",
+      "sectorEtf": "XLY",
+      "prevClose": 194.67,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 7,
+      "streakReturnPct": -13.18,
+      "drawdownPct": 19.31,
+      "rsi": 29.4,
+      "volumeRatio": 1.11,
+      "signalMet": false,
+      "reasonChart": "7일 연속 하락, 20일 고점 대비 19.3% 하락, RSI 29",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.369
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.347
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.237
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.217
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.34
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.449
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.454
+        }
+      ],
+      "news": [
+        {
+          "headline": "Dollar Tree vs. Ross Stores: Which Retail Stock Has the Edge?",
+          "summary": "DLTR and ROST are gaining traction in discount retail, with stock momentum, valuation and earnings prospects shaping their investment appeal.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=c3f33886c7ccf965694d94ac77eb9c0d1997bc7ae9818e440d4940a26f03671a",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T17:56:00.000Z"
+        },
+        {
+          "headline": "Is Ross Stores Stock Outperforming the S&P 500?",
+          "summary": "Ross Stores has significantly outpaced the broader market over the past year, while analysts remain strongly optimistic about its prospects.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=220e10ce3e869d75a23bf4353384c385ff3359a87ceb9884d329b0537fbd47f8",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T15:30:56.000Z"
+        },
+        {
+          "headline": "TJX's HomeGoods Outperforms Marmaxx: What's Driving the Momentum?",
+          "summary": "TJX's HomeGoods outpaces Marmaxx in comparable sales growth and profitability, fueled by stronger customer activity, tariff savings and favorable markdown timing.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=8a8ddcf8703d5c9fac931df578701e362d6b39e4fb8e16871927ffa135aa2112",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T13:44:00.000Z"
+        },
+        {
+          "headline": "Five Below: I Expect Increased Revenue And Gross Profit Percentages Through The Holidays",
+          "summary": null,
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=73e423f82a1cf4f3d1d96519b1d83d1bf77ecc542f746d97d2041665d678e5f2",
+          "source": "SeekingAlpha",
+          "publishedAt": "2026-12-08T01:33:37.000Z"
+        },
+        {
+          "headline": "Wells Fargo Maintains Equal-Weight on Ross Stores, Lowers Price Target to $210",
+          "summary": "Wells Fargo  analyst Ike Boruchow   maintains Ross Stores (NASDAQ:ROST) with a Equal-Weight and lowers the price target from $215 to $210.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=cd1beac2a66d4ab2ed45fdc6ea80bbd7cad2e0b38187e97d8944240ba30e8d79",
+          "source": "Benzinga",
+          "publishedAt": "2026-12-07T16:05:33.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 2,
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "sectorEtf": "XLK",
+      "prevClose": 129.86,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 5,
+      "streakReturnPct": -17.11,
+      "drawdownPct": 25.25,
+      "rsi": 31.6,
+      "volumeRatio": 0.59,
+      "signalMet": false,
+      "reasonChart": "5일 연속 하락, 20일 고점 대비 25.3% 하락, RSI 32",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "04:30~05:30",
+      "sellWindow": "23:30~00:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.165
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.327
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.304
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.39
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.49
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.602
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.571
+        }
+      ],
+      "news": [
+        {
+          "headline": "Prediction: 2 Stocks That Will Be Worth More Than Apple by the End of 2027",
+          "summary": "Apple's stock has gotten pricey thanks to it being viewed as an AI safe haven.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=82d4ecc5659ceba3b2725583eb7e6f21ebd881b961895d26f526136e5ca1439f",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T03:41:02.000Z"
+        },
+        {
+          "headline": "Amazon joins a $10 billion bet on Elon Musk's biggest rival",
+          "summary": "Jeff Bezos’ latest milestone could have far-reaching implications for America’s internet market.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=7fa9dfa5ee77f652fe36e04772608c2ce785a654486214af3ef3a453162ad752",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T03:33:00.000Z"
+        },
+        {
+          "headline": "Asia stocks slip on tech losses ahead of Fed decision; RBNZ raises rates",
+          "summary": "Investing.com-- Asian stocks fell on Wednesday as technology shares retreated amid persistent concerns over artificial intelligence investments and regulatory risks, while investors braced for a widely expected U.S. Federal Reserve rate hike.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=75280a10f26fef86c0602fb32d1a54ab8d885a70bb2ff65d7ca83396e31d4740",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T03:25:45.000Z"
+        },
+        {
+          "headline": "Trump's Consumer Watchdog Has Imposed Just $1 in Penalties, House Democrats Say. What Has It Cost Americans?",
+          "summary": "Quick Read The Consumer Financial Protection Bureau has imposed just $1 in enforcement penalties during President Donald Trump’s second term. House Democrats estimate that weakened consumer protections have cost Americans $32.75 billion, with another $15 billion in losses projected annually....",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=01271bfbd34f583e4ac897d90b936e225cf9cea9c69c3dfa190985338956f9ba",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T02:00:07.000Z"
+        },
+        {
+          "headline": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
+          "summary": "The major indexes face key support and resistance. A Fed rate hike and, probably, Nvidia's 10-Q filing are on tap.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=5c49571a475b51d8492c60c0fd80466948f40acac0ff0705cf9a1624685a7346",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T01:55:08.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 3,
+      "ticker": "MSTR",
+      "name": "MicroStrategy",
+      "sectorEtf": "XLK",
+      "prevClose": 64.4,
+      "priorityGroup": 3,
+      "streakType": "down",
+      "streakDays": 1,
+      "streakReturnPct": -1.03,
+      "drawdownPct": 47.36,
+      "rsi": 25.9,
+      "volumeRatio": 1.13,
+      "signalMet": false,
+      "reasonChart": "1일 연속 하락, 20일 고점 대비 47.4% 하락, RSI 26",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "00:30~01:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.159
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.018
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.218
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.224
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.298
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.398
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.423
+        }
+      ],
+      "news": [
+        {
+          "headline": "Strategy (MSTR) Stock May Be Undervalued As Quantum Security Fears Bite",
+          "summary": "Strategy has been hit hard over the past year, and the slide is forcing investors to ask whether the current share price still lines up with the company’s book value. With the stock closely tied to Bitcoin sentiment and quantum security headlines, the question is how much of that risk is already reflected in the balance sheet based valuation. Over the past 12 months, Strategy’s share price has fallen 65.9%, which puts the focus squarely on whether the book value can still anchor an...",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=58799d6fc9266abbcf696e98a8a3c1621e00c342186aebac2141d152e1f61299",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T03:14:58.000Z"
+        },
+        {
+          "headline": "MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now.",
+          "summary": "Index removal and a Bitcoin crash have sent Strategy stock plummeting.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=f964c8dab6b0328e0be9c20d9ea5c5ab1d2ad8e364a32ae13a39b3f7c54d5bed",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T01:39:55.000Z"
+        },
+        {
+          "headline": "Strategy (MSTR) Is Not an Easy Buy After Bitcoin’s Latest Sell-Off",
+          "summary": "Strategy, Inc. (MSTR) is not an easy Buy after Bitcoin’s (BTC-USD) latest sell-off, as the company faces mounting pressure on multiple fronts. Strategy, which primarily operates as a Bitcoin treasury company, lost 15% of its market value on December 3 as Bitcoin prices fell further. The latest crypto market rout followed an advisory from the U.S. National Security Agency (NSA) highlighting the need to adopt quantum-resistant encryption. This advisory led to roughly $2 billion in crypto liquidati",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=1578b045c9de5de65464a31b204fb4d308af97b022f3aa165332f286b86e5181",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T21:33:00.000Z"
+        },
+        {
+          "headline": "Strive becomes the second-largest bitcoin holder",
+          "summary": "Strive becomes the world's second-largest bitcoin (BTC-USD) holder following its latest purchase of 758 bitcoin behind Strategy (MSTR). \"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=67b760d1c4761c51351193074b02b82ba75eeb52b0d166c5d379fb8feb33543d",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T21:00:00.000Z"
+        },
+        {
+          "headline": "Josh Brown Calls Nvidia “a Perfect Tax Loss Harvest Candidate.” That Selling Ends December 31",
+          "summary": "Key TakeawaysJosh Brown called Nvidia “a perfect tax loss harvest candidate” and expects pressure on the stock through December. Tax-loss sales have to happen by Dec.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=9dc8f5b477c8c81d14ed69f283c85e5f93e1ce46a57f41ab8a8517f07a292a7f",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T20:20:34.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 4,
+      "ticker": "NBIS",
+      "name": "Nebius Group",
+      "sectorEtf": "XLK",
+      "prevClose": 92.535,
+      "priorityGroup": 3,
+      "streakType": "down",
+      "streakDays": 3,
+      "streakReturnPct": -19.43,
+      "drawdownPct": 40.18,
+      "rsi": 39.7,
+      "volumeRatio": 0.5,
+      "signalMet": false,
+      "reasonChart": "3일 연속 하락, 20일 고점 대비 40.2% 하락, RSI 40",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "01:30~02:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.516
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.461
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.348
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.537
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.638
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.695
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.868
+        }
+      ],
+      "news": [
+        {
+          "headline": "Cloudflare (NET) Opens Native AI Deployment Access For Enterprise Customers",
+          "summary": "Cloudflare (NYSE:NET) announced a new partnership with Nebius to support large scale AI application deployment for enterprises. The collaboration integrates Cloudflare's global edge network, security tools, and traffic management directly with Nebius' AI focused cloud infrastructure. Nebius Cloud clients gain native API access to Cloudflare services intended to simplify moving AI workloads from testing into full production. The new Cloudflare and Nebius AI deployment tie up is important, but...",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=41e723a85dbfc18d2ac6af7c5e991fdb277ea1dd35d28fe127f51e0d1bd48ad7",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T03:16:30.000Z"
+        },
+        {
+          "headline": "Nebius Eyes Q4 2027 Breakeven, Luxor Estimates 25% Haircut to BTC Hashrate, and ERCOT OKs Batch Zero’s First 5 GW",
+          "summary": "Welcome back to The Blockspace Podcast! Today, we open with Nebius’ forecast to hit breakeven on its CAPEX and OPEX spending in Q4 of next year, including how it plans…",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=3e1254a18bf0b60fb93d485ac4c449375dfa80196869a4bacbeb1ec793c91245",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T21:43:57.000Z"
+        },
+        {
+          "headline": "Cloudflare Wins a Seat Inside Nebius's AI Cloud",
+          "summary": "Cloudflare will offer security through Nebius's AI cloud",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=947941bc359dcf718d2c09d103bf22a575b835e2d69197af36aa231e7c3d23af",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T19:06:49.000Z"
+        },
+        {
+          "headline": "Is CoreWeave’s Debt Panic Finally Cooling?",
+          "summary": "CoreWeave’s financing and debt are crucial for investors looking at the AI trade. Several analysts welcomed the strategy that the neocloud released Monday.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=d81fccbbfcd1ab634cd8e10af00da499a174890a9c89f959481258c1ccede7f1",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T17:38:00.000Z"
+        },
+        {
+          "headline": "Cathie Wood Added CoreWeave as It Priced a $3 Billion Stock Sale. The Stock Is Up 2% Today but Down 36% This Year. Here’s What It Means for a 65-Year-Old With $100,000 in CoreWeave",
+          "summary": "Cathie Wood is adding to CoreWeave (NASDAQ:CRWV) while the AI cloud company raises fresh capital, and that timing raises a hard question for older shareholders. CoreWeave stock is at $46.04, up 2%, in morning trading. That gain leaves CoreWeave stock down 36% year to date (YTD), a painful stretch for anyone who bought at the […]",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=0ed1bb2c380b986fbc549e33498bb1e0b9060c2d9128eb6686d867e8fc3fb850",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T15:53:24.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 5,
+      "ticker": "SNDK",
+      "name": "Sandisk",
+      "sectorEtf": "XLK",
+      "prevClose": 89.6,
+      "priorityGroup": 3,
+      "streakType": "down",
+      "streakDays": 2,
+      "streakReturnPct": -12.55,
+      "drawdownPct": 26.68,
+      "rsi": 40.2,
+      "volumeRatio": 0.75,
+      "signalMet": false,
+      "reasonChart": "2일 연속 하락, 20일 고점 대비 26.7% 하락, RSI 40",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "04:30~05:30",
+      "sellWindow": "23:30~00:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.589
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.691
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.593
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.668
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.775
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.858
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.797
+        }
+      ],
+      "news": [
+        {
+          "headline": "Billionaires Are Quietly Buying These 10 AI Stocks With a Little-Known Options Trick",
+          "summary": "A Bloomberg report published on December 6, 2026 said that stock market volatility has eased since the November selloff, yet some investors are preparing for a rougher ride in 2027 and beyond. According to the report, hedge funds and other large investors are buying longer-dated options, and the longer end of the options curve became […]",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=70687b139f861e976079f1b0184bb86c36563ec9b1f8b2458bd1d38864929f5e",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T20:59:40.000Z"
+        },
+        {
+          "headline": "The next big trade may have nothing to do with AI",
+          "summary": "Investors are on the hunt for non-tech plays into year-end.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=8617f9da9229365cd3499ba1fbbdda888e02a51e143f72578114f4d7060960b5",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T20:00:00.000Z"
+        },
+        {
+          "headline": "Why Did Sandisk Stock Drop Today?",
+          "summary": "Five Sandisk executives sold stock last week -- at prices 11% higher than today's.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=7adbcbbe9d264da1b9067009136f3ed701a210c5bbf6c5559e722ec9c5fc71b5",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T19:19:14.000Z"
+        },
+        {
+          "headline": "Most Active S&P 500 Stocks on Dec. 8: NVDA, T and SNDK Top Volume",
+          "summary": "Dec. 8 most active S&P 500 stocks by volume included NVIDIA, AT&T, Sandisk, Ford, Intel, Tesla, Super Micro, Bank of America, Oracle and Cisco.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=df71a6bb4b6359e8f3b27af9990dde49f84fb53a5bed96fe26c9a59d25ee3b47",
+          "source": "ChartMill",
+          "publishedAt": "2026-12-08T19:05:46.000Z"
+        },
+        {
+          "headline": "SanDisk Stocks Sink 11.35% as Bernstein Warns NAND Prices Peak Within Six Months",
+          "summary": "SanDisk fell further than diversified memory peers, with an intraday low near $88.28 after closing at $102.46 the previous session.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=bc24bc75732e5434ce2e0fda71a79c55dc733e66153d555036525befd54bc772",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T19:05:43.000Z"
+        }
+      ],
+      "result": null
+    }
+  ]
+}

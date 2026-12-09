@@ -10,5 +10,11 @@
     "finishedAt": "2026-12-09T04:56:11.406Z",
     "status": "success",
     "message": "2026-12-09 추천 생성: ROST, NVDA, MSTR, ARM, INTU."
+  },
+  {
+    "startedAt": "2026-12-09T05:11:41.004Z",
+    "finishedAt": "2026-12-09T05:13:58.983Z",
+    "status": "success",
+    "message": "2026-12-09 추천 생성: ROST, NVDA, MSTR, NBIS, SNDK (AI 근거 생성 실패, 규칙 기반 대체)."
   }
 ]
