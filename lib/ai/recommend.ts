@@ -1,7 +1,10 @@
 // F3: the only place the app calls AI (Google Gemini API, free tier).
-// Picks 5 of the 10 candidates and writes Korean reasons. The response is JSON,
-// validated with zod; any failure is reported to the caller, which applies the
-// PRD "AI 실패 시" fallback (see fallbackPicks).
+// Two separate calls so a translation problem never costs the recommendation:
+//   1. aiRecommend: picks 5 of the 10 candidates and writes Korean reasons.
+//      Any failure is reported to the caller, which applies the PRD "AI 실패 시" fallback.
+//   2. aiTranslateNews: Korean translation of the picked stocks' news.
+//      On failure the caller keeps the news in English.
+// Responses are JSON, validated with zod.
 import { z } from "zod";
 import type { Candidate } from "@/lib/calc/candidates";
 import { round } from "@/lib/calc/indicators";
@@ -16,18 +19,7 @@ export interface CandidateInput extends Candidate {
   name: string;
   sectorEtf: string;
   sectorName: string;
-  news: { id: string; headline: string; summary: string | null }[];
-}
-
-export interface NewsTranslation {
-  headline: string;
-  summary: string | null;
-}
-
-export interface AiResult {
-  picks: AiPick[];
-  /** Korean news translations keyed by the news id given in the input. */
-  translations: Map<string, NewsTranslation>;
+  news: { headline: string; summary: string | null }[];
 }
 
 export interface SectorInput {
@@ -47,7 +39,90 @@ export interface AiPick {
   summary: string;
 }
 
-const responseSchema = z.object({
+export interface NewsToTranslate {
+  id: string;
+  headline: string;
+  summary: string | null;
+}
+
+export interface NewsTranslation {
+  headline: string;
+  summary: string | null;
+}
+
+// ── shared Gemini call ──────────────────────────────────────
+
+const geminiResponse = z.object({
+  candidates: z
+    .array(
+      z.object({
+        finishReason: z.string().optional(),
+        content: z
+          .object({ parts: z.array(z.object({ text: z.string().optional(), thought: z.boolean().optional() })).optional() })
+          .optional(),
+      }),
+    )
+    .optional(),
+  promptFeedback: z.object({ blockReason: z.string().optional() }).optional(),
+});
+
+/** Calls generateContent with a JSON schema and returns the parsed JSON. Throws with a short reason. */
+async function callGemini(label: string, system: string, user: string, schema: object): Promise<unknown> {
+  const apiKey = readEnv("GEMINI_API_KEY");
+  if (!apiKey) throw new Error("GEMINI_API_KEY 없음");
+  const model = readEnv("GEMINI_MODEL") ?? DEFAULT_GEMINI_MODEL;
+
+  const body = {
+    systemInstruction: { parts: [{ text: system }] },
+    contents: [{ role: "user", parts: [{ text: user }] }],
+    generationConfig: {
+      responseMimeType: "application/json",
+      responseSchema: schema,
+      temperature: 0.4,
+      maxOutputTokens: 32000,
+    },
+  };
+
+  const json = await withRetry(
+    label,
+    async (signal) => {
+      const res = await fetch(`${GEMINI_URL}/${encodeURIComponent(model)}:generateContent`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "x-goog-api-key": apiKey },
+        body: JSON.stringify(body),
+        signal,
+      });
+      if (!res.ok) {
+        // Google's error body has a status like RESOURCE_EXHAUSTED and a message; no key in it.
+        const err = (await res.json().catch(() => null)) as { error?: { status?: string; message?: string } } | null;
+        const detail = [err?.error?.status, err?.error?.message?.slice(0, 160)].filter(Boolean).join(" ");
+        throw new Error(`${label} HTTP ${res.status}${detail ? ` ${detail}` : ""}`);
+      }
+      return res.json();
+    },
+    { timeoutMs: 150_000, retries: 1 },
+  );
+
+  const data = geminiResponse.parse(json);
+  if (data.promptFeedback?.blockReason) throw new Error(`${label}: 응답 거절 (${data.promptFeedback.blockReason})`);
+  const cand = data.candidates?.[0];
+  if (!cand) throw new Error(`${label}: 응답이 비어 있음`);
+  if (cand.finishReason === "MAX_TOKENS") throw new Error(`${label}: 응답이 잘림 (MAX_TOKENS)`);
+  if (cand.finishReason && cand.finishReason !== "STOP") throw new Error(`${label}: 응답 중단 (${cand.finishReason})`);
+  const text = (cand.content?.parts ?? [])
+    .filter((p) => !p.thought)
+    .map((p) => p.text ?? "")
+    .join("");
+  try {
+    return JSON.parse(text);
+  } catch {
+    throw new Error(`${label}: 응답이 JSON이 아님`);
+  }
+}
+
+// ── 1. recommendation ───────────────────────────────────────
+
+const picksSchema = z.object({
   picks: z.array(
     z.object({
       ticker: z.string(),
@@ -58,12 +133,32 @@ const responseSchema = z.object({
       summary: z.string(),
     }),
   ),
-  news_translations: z
-    .array(z.object({ id: z.string(), headline: z.string(), summary: z.string() }))
-    .optional(),
 });
 
-const SYSTEM_PROMPT = `너는 미국 나스닥100 종목의 데이트레이딩 후보를 정리하는 분석 보조다.
+const picksGeminiSchema = {
+  type: "OBJECT",
+  properties: {
+    picks: {
+      type: "ARRAY",
+      items: {
+        type: "OBJECT",
+        properties: {
+          ticker: { type: "STRING" },
+          rank: { type: "INTEGER" },
+          reason_chart: { type: "STRING" },
+          reason_news: { type: "STRING" },
+          reason_flow: { type: "STRING" },
+          summary: { type: "STRING" },
+        },
+        required: ["ticker", "rank", "reason_chart", "reason_news", "reason_flow", "summary"],
+        propertyOrdering: ["ticker", "rank", "reason_chart", "reason_news", "reason_flow", "summary"],
+      },
+    },
+  },
+  required: ["picks"],
+};
+
+const RECOMMEND_PROMPT = `너는 미국 나스닥100 종목의 데이트레이딩 후보를 정리하는 분석 보조다.
 입력으로 시장 상태, 후보 10개(지표·우선 그룹·연속일 수), 업종 ETF 자금 흐름, 후보별 최근 3일 뉴스를 받는다.
 
 할 일:
@@ -73,10 +168,6 @@ const SYSTEM_PROMPT = `너는 미국 나스닥100 종목의 데이트레이딩 �
   - reason_news: 뉴스 근거, 2문장 이내. 그 종목 뉴스가 없으면 정확히 "관련 뉴스 없음"이라고 쓴다.
   - reason_flow: 그 종목이 속한 업종의 자금 흐름 근거, 1문장.
   - summary: 한 줄 요약.
-- news_translations: 고른 5종목의 뉴스만 모두 한국어로 옮긴다. 뉴스마다 입력의 id를 그대로 쓴다.
-  - headline: 기사 제목을 한국 경제 뉴스 제목처럼 짧고 자연스럽게 옮긴다. 직역투를 피한다.
-  - summary: 요약을 읽기 쉬운 "~합니다/~습니다" 체 1~2문장으로 옮긴다. 원문 요약이 없으면 빈 문자열로 둔다.
-  - 원문에 없는 내용·평가·수치를 덧붙이지 않는다. 회사명은 널리 쓰는 한국어 표기(예: 엔비디아, 애플)를 쓰고, 낯선 이름은 영어 그대로 둔다.
 
 규칙:
 - 수치는 입력으로 준 숫자만 쓴다. 입력에 없는 가격·비율·목표가·확률 같은 수치를 지어내지 않는다.
@@ -100,7 +191,7 @@ function buildInput(regime: Regime, candidates: CandidateInput[], sectors: Secto
       rsi14: round(c.rsi, 1),
       volume_ratio: round(c.volumeRatio),
       rebound_signal_met: c.signalMet,
-      news: c.news.slice(0, 5), // each item carries an id for news_translations
+      news: c.news.slice(0, 5),
     })),
     sector_flows: sectors.map((s) => ({
       sector: s.sectorName,
@@ -112,143 +203,26 @@ function buildInput(regime: Regime, candidates: CandidateInput[], sectors: Secto
   };
 }
 
-// Gemini structured output (OpenAPI-subset schema) matching responseSchema above.
-const geminiSchema = {
-  type: "OBJECT",
-  properties: {
-    picks: {
-      type: "ARRAY",
-      items: {
-        type: "OBJECT",
-        properties: {
-          ticker: { type: "STRING" },
-          rank: { type: "INTEGER" },
-          reason_chart: { type: "STRING" },
-          reason_news: { type: "STRING" },
-          reason_flow: { type: "STRING" },
-          summary: { type: "STRING" },
-        },
-        required: ["ticker", "rank", "reason_chart", "reason_news", "reason_flow", "summary"],
-        propertyOrdering: ["ticker", "rank", "reason_chart", "reason_news", "reason_flow", "summary"],
-      },
-    },
-    news_translations: {
-      type: "ARRAY",
-      items: {
-        type: "OBJECT",
-        properties: {
-          id: { type: "STRING" },
-          headline: { type: "STRING" },
-          summary: { type: "STRING" },
-        },
-        required: ["id", "headline", "summary"],
-        propertyOrdering: ["id", "headline", "summary"],
-      },
-    },
-  },
-  required: ["picks", "news_translations"],
-  propertyOrdering: ["picks", "news_translations"],
-};
-
-const geminiResponse = z.object({
-  candidates: z
-    .array(
-      z.object({
-        finishReason: z.string().optional(),
-        content: z
-          .object({ parts: z.array(z.object({ text: z.string().optional(), thought: z.boolean().optional() })).optional() })
-          .optional(),
-      }),
-    )
-    .optional(),
-  promptFeedback: z.object({ blockReason: z.string().optional() }).optional(),
-});
-
 /** Throws on any API, parse or validation failure. */
 export async function aiRecommend(
   regime: Regime,
   candidates: CandidateInput[],
   sectors: SectorInput[],
-): Promise<AiResult> {
-  const apiKey = readEnv("GEMINI_API_KEY");
-  if (!apiKey) throw new Error("GEMINI_API_KEY 없음");
-  const model = readEnv("GEMINI_MODEL") ?? DEFAULT_GEMINI_MODEL;
-
-  const body = {
-    systemInstruction: { parts: [{ text: SYSTEM_PROMPT }] },
-    contents: [
-      { role: "user", parts: [{ text: JSON.stringify(buildInput(regime, candidates, sectors), null, 2) }] },
-    ],
-    generationConfig: {
-      responseMimeType: "application/json",
-      responseSchema: geminiSchema,
-      temperature: 0.4,
-      maxOutputTokens: 32000, // room for 5 picks + up to 25 news translations
-    },
-  };
-
-  const json = await withRetry(
-    "Gemini",
-    async (signal) => {
-      const res = await fetch(`${GEMINI_URL}/${encodeURIComponent(model)}:generateContent`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json", "x-goog-api-key": apiKey },
-        body: JSON.stringify(body),
-        signal,
-      });
-      if (!res.ok) throw new Error(`Gemini HTTP ${res.status}`);
-      return res.json();
-    },
-    { timeoutMs: 120_000, retries: 1 },
+): Promise<AiPick[]> {
+  const raw = await callGemini(
+    "AI 추천",
+    RECOMMEND_PROMPT,
+    JSON.stringify(buildInput(regime, candidates, sectors), null, 2),
+    picksGeminiSchema,
   );
-
-  const data = geminiResponse.parse(json);
-  if (data.promptFeedback?.blockReason) throw new Error(`AI가 응답을 거절했습니다 (${data.promptFeedback.blockReason})`);
-  const cand = data.candidates?.[0];
-  if (!cand) throw new Error("AI 응답이 비어 있습니다");
-  if (cand.finishReason === "MAX_TOKENS") throw new Error("AI 응답이 잘렸습니다");
-  if (cand.finishReason && cand.finishReason !== "STOP") throw new Error(`AI 응답 중단 (${cand.finishReason})`);
-  const text = (cand.content?.parts ?? [])
-    .filter((p) => !p.thought)
-    .map((p) => p.text ?? "")
-    .join("");
-
-  let raw: unknown;
-  try {
-    raw = JSON.parse(text);
-  } catch {
-    throw new Error("AI 응답이 JSON이 아닙니다");
-  }
-  const parsed = responseSchema.safeParse(raw);
-  if (!parsed.success) throw new Error("AI 응답 형식 오류");
-  const picks = validatePicks(parsed.data.picks, candidates);
-  const pickedIds = candidates
-    .filter((c) => picks.some((p) => p.ticker === c.ticker))
-    .flatMap((c) => c.news.map((n) => n.id));
-  return { picks, translations: collectTranslations(parsed.data.news_translations ?? [], pickedIds) };
-}
-
-/**
- * Keeps translations whose id was in the input and whose headline is not empty.
- * A missing translation is not an error: that article just stays in English. Exported for tests.
- */
-export function collectTranslations(
-  raw: { id: string; headline: string; summary: string }[],
-  allowedIds: string[],
-): Map<string, NewsTranslation> {
-  const allowed = new Set(allowedIds);
-  const out = new Map<string, NewsTranslation>();
-  for (const t of raw) {
-    const headline = t.headline.trim();
-    if (!allowed.has(t.id) || !headline || out.has(t.id)) continue;
-    out.set(t.id, { headline, summary: t.summary.trim() || null });
-  }
-  return out;
+  const parsed = picksSchema.safeParse(raw);
+  if (!parsed.success) throw new Error("AI 추천: 응답 형식 오류");
+  return validatePicks(parsed.data.picks, candidates);
 }
 
 /** Extra checks the JSON schema cannot express. Exported for tests. */
 export function validatePicks(
-  picks: z.infer<typeof responseSchema>["picks"],
+  picks: z.infer<typeof picksSchema>["picks"],
   candidates: { ticker: string }[],
 ): AiPick[] {
   const allowed = new Set(candidates.map((c) => c.ticker));
@@ -280,4 +254,66 @@ export function ruleChartReason(c: Candidate): string {
   parts.push(`20일 고점 대비 ${round(c.drawdownPct, 1)}% 하락`);
   parts.push(`RSI ${Math.round(c.rsi)}`);
   return parts.join(", ");
+}
+
+// ── 2. news translation ─────────────────────────────────────
+
+const translationsSchema = z.object({
+  translations: z.array(z.object({ id: z.string(), headline: z.string(), summary: z.string() })),
+});
+
+const translationsGeminiSchema = {
+  type: "OBJECT",
+  properties: {
+    translations: {
+      type: "ARRAY",
+      items: {
+        type: "OBJECT",
+        properties: {
+          id: { type: "STRING" },
+          headline: { type: "STRING" },
+          summary: { type: "STRING" },
+        },
+        required: ["id", "headline", "summary"],
+        propertyOrdering: ["id", "headline", "summary"],
+      },
+    },
+  },
+  required: ["translations"],
+};
+
+const TRANSLATE_PROMPT = `너는 영어 증권 뉴스를 한국어로 옮기는 번역가다.
+입력으로 뉴스 목록(id, headline, summary)을 받는다. 모든 뉴스를 한국어로 옮기고 id는 그대로 쓴다.
+
+- headline: 한국 경제 뉴스 제목처럼 짧고 자연스럽게 옮긴다. 직역투를 피한다.
+- summary: 읽기 쉬운 "~합니다/~습니다" 체 1~2문장으로 옮긴다. 원문 summary가 비어 있으면 빈 문자열로 둔다.
+- 원문에 없는 내용·평가·수치를 덧붙이지 않는다.
+- 회사명은 널리 쓰는 한국어 표기(예: 엔비디아, 애플)를 쓰고, 낯선 이름은 영어 그대로 둔다.`;
+
+/** Korean translations keyed by news id. Throws on failure; the caller keeps English then. */
+export async function aiTranslateNews(items: NewsToTranslate[]): Promise<Map<string, NewsTranslation>> {
+  if (items.length === 0) return new Map();
+  const input = items.map((n) => ({ id: n.id, headline: n.headline, summary: n.summary?.slice(0, 500) ?? "" }));
+  const raw = await callGemini("뉴스 번역", TRANSLATE_PROMPT, JSON.stringify(input, null, 2), translationsGeminiSchema);
+  const parsed = translationsSchema.safeParse(raw);
+  if (!parsed.success) throw new Error("뉴스 번역: 응답 형식 오류");
+  return collectTranslations(parsed.data.translations, items.map((n) => n.id));
+}
+
+/**
+ * Keeps translations whose id was in the input and whose headline is not empty.
+ * A missing translation is not an error: that article just stays in English. Exported for tests.
+ */
+export function collectTranslations(
+  raw: { id: string; headline: string; summary: string }[],
+  allowedIds: string[],
+): Map<string, NewsTranslation> {
+  const allowed = new Set(allowedIds);
+  const out = new Map<string, NewsTranslation>();
+  for (const t of raw) {
+    const headline = t.headline.trim();
+    if (!allowed.has(t.id) || !headline || out.has(t.id)) continue;
+    out.set(t.id, { headline, summary: t.summary.trim() || null });
+  }
+  return out;
 }

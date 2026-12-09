@@ -2,6 +2,7 @@
 // Runs in GitHub Actions via scripts/daily.ts; writes JSON files under data/history.
 import {
   aiRecommend,
+  aiTranslateNews,
   ruleChartReason,
   type AiPick,
   type CandidateInput,
@@ -165,24 +166,21 @@ async function pipeline(now: Date, base: string, recDate: string, log: Log): Pro
       name: info.name,
       sectorEtf: info.sectorEtf,
       sectorName: sectorName(info.sectorEtf),
-      news: (newsByTicker.get(c.ticker) ?? []).map((n, i) => ({
-        id: newsId(c.ticker, i),
-        headline: n.headline,
-        summary: n.summary,
-      })),
+      news: (newsByTicker.get(c.ticker) ?? []).map((n) => ({ headline: n.headline, summary: n.summary })),
     };
   });
 
+  const problems: string[] = []; // short reasons kept in job_runs.json for diagnosis
   let aiStatus: "ok" | "failed" = "ok";
   let aiPicks: AiPick[];
-  let translations = new Map<string, NewsTranslation>();
   try {
     log("AI 추천 생성 중");
-    ({ picks: aiPicks, translations } = await aiRecommend(market.regime, inputs, sectorFlows));
-    log(`뉴스 번역 ${translations.size}건`);
+    aiPicks = await aiRecommend(market.regime, inputs, sectorFlows);
   } catch (err) {
     aiStatus = "failed";
-    log(`AI 실패, F1 순서 상위 5개로 대체: ${err instanceof Error ? err.message : err}`);
+    const reason = err instanceof Error ? err.message : String(err);
+    problems.push(`AI 실패: ${reason}`);
+    log(`AI 실패, F1 순서 상위 5개로 대체: ${reason}`);
     aiPicks = inputs.slice(0, 5).map((c, i) => ({
       ticker: c.ticker,
       rank: i + 1,
@@ -191,6 +189,23 @@ async function pipeline(now: Date, base: string, recDate: string, log: Log): Pro
       reasonFlow: "",
       summary: "",
     }));
+  }
+
+  // News of the 5 picks → Korean (separate AI call; on failure the news stays English)
+  let translations = new Map<string, NewsTranslation>();
+  const toTranslate = aiPicks.flatMap((p) =>
+    (newsByTicker.get(p.ticker) ?? []).map((n, i) => ({ id: newsId(p.ticker, i), headline: n.headline, summary: n.summary })),
+  );
+  if (toTranslate.length > 0) {
+    try {
+      log(`뉴스 번역 중 (${toTranslate.length}건)`);
+      translations = await aiTranslateNews(toTranslate);
+      log(`뉴스 번역 ${translations.size}건 완료`);
+    } catch (err) {
+      const reason = err instanceof Error ? err.message : String(err);
+      problems.push(`번역 실패: ${reason}`);
+      log(`뉴스 번역 실패, 영어로 저장: ${reason}`);
+    }
   }
 
   // ── F4: hourly profile of the 5 picks ─────────────────────
@@ -249,9 +264,11 @@ async function pipeline(now: Date, base: string, recDate: string, log: Log): Pro
   await writeRecord(record, base);
 
   const note = aiStatus === "failed" ? " (AI 근거 생성 실패, 규칙 기반 대체)" : "";
+  const translated = translations.size > 0 ? ` 뉴스 번역 ${translations.size}건.` : "";
+  const issues = problems.length > 0 ? ` [${problems.join(" / ")}]` : "";
   return {
     status: "success",
-    message: `${recDate} 추천 생성: ${picks.map((p) => p.ticker).join(", ")}${note}. ${judged}`.trim(),
+    message: `${recDate} 추천 생성: ${picks.map((p) => p.ticker).join(", ")}${note}.${translated}${issues} ${judged}`.trim(),
     recDate,
   };
 }
