@@ -48,7 +48,7 @@ Rebound Pick은 미국 나스닥100 종목 중 데이트레이딩에 유리한 �
 | F4 | 유리한 시간대 | 2 | 사용자가 매수 전 확인 | 계산한다 |
 | F5 | 적중률 기록 + 무작위 비교 | 1 | 시스템 판정 / 사용자가 아침에 확인 | 계산한다 |
 
-F3만 AI(Claude API)를 호출합니다. 나머지는 규칙 기반으로 구현합니다.
+F3만 AI(Google Gemini API)를 호출합니다. 나머지는 규칙 기반으로 구현합니다.
 
 ### F1. 추천 후보 고르기 — 시장 상태별 (계산)
 - 대상: 나스닥100 구성 종목 (`data/nasdaq100.json`에 고정 목록으로 저장)
@@ -125,7 +125,7 @@ F3만 AI(Claude API)를 호출합니다. 나머지는 규칙 기반으로 구현
 |---|---|---|
 | 일봉, 1시간봉 | Yahoo Finance (`yahoo-finance2` npm) | 무료, 비공식 |
 | 종목 뉴스 | Finnhub Company News API | 무료 키 필요, 분당 60회 제한 |
-| AI | Claude API (`@anthropic-ai/sdk`) | 사용량 기반 소액 과금 |
+| AI | Google Gemini API (REST, fetch로 직접 호출) | 무료 요금제 (결제 수단 없이 키 발급) |
 
 ## 5. 화면 설계
 

@@ -19,7 +19,7 @@
 | 데이터 저장 | DB 없음. 저장소의 `data/history/*.json` 파일 (GitHub Actions가 매일 커밋) |
 | 주가 데이터 | `yahoo-finance2` |
 | 뉴스 | Finnhub Company News API (fetch로 직접 호출) |
-| AI | `@anthropic-ai/sdk` (Claude API) |
+| AI | Google Gemini API (무료 요금제, REST를 fetch로 직접 호출) |
 | 시간대 처리 | `date-fns` + `date-fns-tz` (미 동부 ↔ 한국, 서머타임 자동) |
 | 자동 실행 | GitHub Actions (`.github/workflows/daily.yml`, 매일 `30 21 * * *` UTC) → `scripts/daily.ts` 실행 → 결과 JSON 커밋 |
 | 배포 | GitHub → Vercel (커밋될 때마다 자동 재배포) |
@@ -27,12 +27,12 @@
 ## 환경변수 (.env.local, GitHub Actions Secrets)
 
 ```
-ANTHROPIC_API_KEY=
-CLAUDE_MODEL=claude-sonnet-5-5
+GEMINI_API_KEY=
+GEMINI_MODEL=gemini-flash-latest
 FINNHUB_API_KEY=
 ```
 
-- 키는 파이프라인(GitHub Actions)에서만 쓴다. GitHub 저장소 Settings → Secrets에 `ANTHROPIC_API_KEY`, `FINNHUB_API_KEY`를 등록한다.
+- 키는 파이프라인(GitHub Actions)에서만 쓴다. GitHub 저장소 Settings → Secrets에 `GEMINI_API_KEY`, `FINNHUB_API_KEY`를 등록한다.
 
 - `.env.example`에는 키 이름만 적고 값은 비워 커밋한다.
 - `.env`, `.env.local`은 `.gitignore`에 넣는다.

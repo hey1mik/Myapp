@@ -19,7 +19,7 @@
 
 ## 기술 스택
 
-Next.js (TypeScript) · Tailwind CSS · GitHub Actions + JSON 파일 저장 (DB 없음) · Yahoo Finance · Finnhub · Claude API
+Next.js (TypeScript) · Tailwind CSS · GitHub Actions + JSON 파일 저장 (DB 없음) · Yahoo Finance · Finnhub · Google Gemini API (모두 무료)
 
 ## 실행 방법
 
@@ -28,8 +28,8 @@ Next.js (TypeScript) · Tailwind CSS · GitHub Actions + JSON 파일 저장 (DB 
    npm install
    ```
 2. `.env.example`을 복사해 `.env.local`을 만들고 값을 채웁니다.
-   - `ANTHROPIC_API_KEY` — Claude API 키
-   - `CLAUDE_MODEL` — 사용할 Claude 모델명
+   - `GEMINI_API_KEY` — Google AI Studio(https://aistudio.google.com)에서 무료 발급
+   - `GEMINI_MODEL` — 사용할 Gemini 모델명 (비우면 `gemini-flash-latest`)
    - `FINNHUB_API_KEY` — Finnhub 무료 키
 3. 개발 서버를 실행합니다.
    ```
@@ -55,7 +55,7 @@ Next.js (TypeScript) · Tailwind CSS · GitHub Actions + JSON 파일 저장 (DB 
 ## 배포와 자동 실행
 
 - GitHub 저장소를 Vercel에 연결합니다. 저장소에 커밋될 때마다 Vercel이 자동으로 다시 배포합니다.
-- GitHub 저장소 Settings → Secrets and variables → Actions에 `ANTHROPIC_API_KEY`, `FINNHUB_API_KEY`를 등록합니다. 모델을 바꾸려면 Variables에 `CLAUDE_MODEL`을 등록합니다.
+- GitHub 저장소 Settings → Secrets and variables → Actions에 `GEMINI_API_KEY`, `FINNHUB_API_KEY`를 등록합니다. 모델을 바꾸려면 Variables에 `GEMINI_MODEL`을 등록합니다.
 - `.github/workflows/daily.yml`에 따라 GitHub Actions가 매일 한국 시간 06:30에 추천을 만들고 `data/history/`에 커밋합니다. Actions 탭에서 수동으로 실행할 수도 있습니다.
 - DB는 쓰지 않습니다. 모든 기록은 저장소의 JSON 파일입니다.
 

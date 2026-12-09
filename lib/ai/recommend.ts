@@ -1,14 +1,16 @@
-// F3: the only place the app calls AI (Claude API).
+// F3: the only place the app calls AI (Google Gemini API, free tier).
 // Picks 5 of the 10 candidates and writes Korean reasons. The response is JSON,
 // validated with zod; any failure is reported to the caller, which applies the
 // PRD "AI 실패 시" fallback (see fallbackPicks).
-import Anthropic from "@anthropic-ai/sdk";
-import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
 import { z } from "zod";
 import type { Candidate } from "@/lib/calc/candidates";
 import { round } from "@/lib/calc/indicators";
 import type { Regime } from "@/lib/calc/types";
+import { withRetry } from "@/lib/data/http";
 import { readEnv } from "@/lib/env";
+
+export const DEFAULT_GEMINI_MODEL = "gemini-flash-latest";
+const GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models";
 
 export interface CandidateInput extends Candidate {
   name: string;
@@ -92,34 +94,100 @@ function buildInput(regime: Regime, candidates: CandidateInput[], sectors: Secto
   };
 }
 
+// Gemini structured output (OpenAPI-subset schema) matching responseSchema above.
+const geminiSchema = {
+  type: "OBJECT",
+  properties: {
+    picks: {
+      type: "ARRAY",
+      items: {
+        type: "OBJECT",
+        properties: {
+          ticker: { type: "STRING" },
+          rank: { type: "INTEGER" },
+          reason_chart: { type: "STRING" },
+          reason_news: { type: "STRING" },
+          reason_flow: { type: "STRING" },
+          summary: { type: "STRING" },
+        },
+        required: ["ticker", "rank", "reason_chart", "reason_news", "reason_flow", "summary"],
+        propertyOrdering: ["ticker", "rank", "reason_chart", "reason_news", "reason_flow", "summary"],
+      },
+    },
+  },
+  required: ["picks"],
+};
+
+const geminiResponse = z.object({
+  candidates: z
+    .array(
+      z.object({
+        finishReason: z.string().optional(),
+        content: z
+          .object({ parts: z.array(z.object({ text: z.string().optional(), thought: z.boolean().optional() })).optional() })
+          .optional(),
+      }),
+    )
+    .optional(),
+  promptFeedback: z.object({ blockReason: z.string().optional() }).optional(),
+});
+
 /** Throws on any API, parse or validation failure. */
 export async function aiRecommend(
   regime: Regime,
   candidates: CandidateInput[],
   sectors: SectorInput[],
 ): Promise<AiPick[]> {
-  if (!readEnv("ANTHROPIC_API_KEY")) throw new Error("ANTHROPIC_API_KEY 없음");
-  const client = new Anthropic({ timeout: 120_000, maxRetries: 1 });
-  const model = readEnv("CLAUDE_MODEL") ?? "claude-sonnet-5-5";
+  const apiKey = readEnv("GEMINI_API_KEY");
+  if (!apiKey) throw new Error("GEMINI_API_KEY 없음");
+  const model = readEnv("GEMINI_MODEL") ?? DEFAULT_GEMINI_MODEL;
 
-  const response = await client.beta.messages.parse({
-    model,
-    max_tokens: 16000,
-    betas: ["server-side-fallback-2026-07-01"],
-    fallbacks: "default", // on a safety refusal the API retries on a fallback model
-    system: SYSTEM_PROMPT,
-    messages: [
-      {
-        role: "user",
-        content: JSON.stringify(buildInput(regime, candidates, sectors), null, 2),
-      },
+  const body = {
+    systemInstruction: { parts: [{ text: SYSTEM_PROMPT }] },
+    contents: [
+      { role: "user", parts: [{ text: JSON.stringify(buildInput(regime, candidates, sectors), null, 2) }] },
     ],
-    output_config: { format: betaZodOutputFormat(responseSchema) },
-  });
+    generationConfig: {
+      responseMimeType: "application/json",
+      responseSchema: geminiSchema,
+      temperature: 0.4,
+      maxOutputTokens: 16000,
+    },
+  };
 
-  if (response.stop_reason === "refusal") throw new Error("AI가 응답을 거절했습니다");
-  if (response.stop_reason === "max_tokens") throw new Error("AI 응답이 잘렸습니다");
-  const parsed = responseSchema.safeParse(response.parsed_output);
+  const json = await withRetry(
+    "Gemini",
+    async (signal) => {
+      const res = await fetch(`${GEMINI_URL}/${encodeURIComponent(model)}:generateContent`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "x-goog-api-key": apiKey },
+        body: JSON.stringify(body),
+        signal,
+      });
+      if (!res.ok) throw new Error(`Gemini HTTP ${res.status}`);
+      return res.json();
+    },
+    { timeoutMs: 120_000, retries: 1 },
+  );
+
+  const data = geminiResponse.parse(json);
+  if (data.promptFeedback?.blockReason) throw new Error(`AI가 응답을 거절했습니다 (${data.promptFeedback.blockReason})`);
+  const cand = data.candidates?.[0];
+  if (!cand) throw new Error("AI 응답이 비어 있습니다");
+  if (cand.finishReason === "MAX_TOKENS") throw new Error("AI 응답이 잘렸습니다");
+  if (cand.finishReason && cand.finishReason !== "STOP") throw new Error(`AI 응답 중단 (${cand.finishReason})`);
+  const text = (cand.content?.parts ?? [])
+    .filter((p) => !p.thought)
+    .map((p) => p.text ?? "")
+    .join("");
+
+  let raw: unknown;
+  try {
+    raw = JSON.parse(text);
+  } catch {
+    throw new Error("AI 응답이 JSON이 아닙니다");
+  }
+  const parsed = responseSchema.safeParse(raw);
   if (!parsed.success) throw new Error("AI 응답 형식 오류");
   return validatePicks(parsed.data.picks, candidates);
 }

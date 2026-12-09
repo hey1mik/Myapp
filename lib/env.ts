@@ -1,9 +1,9 @@
 // Reads environment variables safely.
 // If a .env file was saved with a UTF-8 BOM, the first key can arrive as
-// "﻿ANTHROPIC_API_KEY" and values can start with "﻿"; both are ignored here.
+// "﻿GEMINI_API_KEY" and values can start with "﻿"; both are ignored here.
 const BOM = "﻿";
 
-export type EnvKey = "ANTHROPIC_API_KEY" | "CLAUDE_MODEL" | "FINNHUB_API_KEY";
+export type EnvKey = "GEMINI_API_KEY" | "GEMINI_MODEL" | "FINNHUB_API_KEY";
 
 export function readEnv(key: EnvKey): string | undefined {
   const raw = process.env[key] ?? process.env[BOM + key];
