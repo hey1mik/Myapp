@@ -1,8 +1,10 @@
 // Daily pipeline (PRD "자동 실행"): F5 → F1 → F2 → F3 → F4 → save.
 // Runs in GitHub Actions via scripts/daily.ts; writes JSON files under data/history.
 import {
+  aiBonusReasons,
   aiRecommend,
   aiTranslateNews,
+  type BonusReasons,
   ruleChartReason,
   type AiPick,
   type CandidateInput,
@@ -194,34 +196,44 @@ async function pipeline(now: Date, base: string, recDate: string, log: Log): Pro
   }
 
   // 업종 번외 추천: strongest-flow sector, up-market rules, not one of the 5 picks
-  const buildSectorBonus = () => {
-    const withSector = metrics.map((m) => ({ ...m, sectorEtf: stockInfo.get(m.ticker)!.sectorEtf }));
-    const bonus = selectBonusPick(sectorFlows, withSector, aiPicks.map((p) => p.ticker));
-    if (!bonus) return null;
+  const withSector = metrics.map((m) => ({ ...m, sectorEtf: stockInfo.get(m.ticker)!.sectorEtf }));
+  const bonus = selectBonusPick(sectorFlows, withSector, aiPicks.map((p) => p.ticker));
+  let bonusAi: BonusReasons | null = null;
+  if (bonus) {
     const { sector, pick } = bonus;
     log(`업종 번외 추천: ${sector.sectorName} → ${pick.ticker}`);
-    return {
-      etf: sector.etf,
-      sectorName: sector.sectorName,
-      ret5dPct: round(sector.ret5dPct),
-      volumeChangePct: round(sector.volumeChangePct),
-      inflow: sector.inflow,
-      ticker: pick.ticker,
-      name: stockInfo.get(pick.ticker)!.name,
-      prevClose: round(pick.prevClose, 4),
-      streakType: pick.streakType,
-      streakDays: pick.streakDays,
-      streakReturnPct: round(pick.streakReturnPct),
-      rsi: round(pick.rsi, 1),
-      volumeRatio: round(pick.volumeRatio),
-      reason: bonusReason(pick),
-    };
-  };
+    if (hasFinnhubKey() && !newsByTicker.has(pick.ticker)) {
+      try {
+        newsByTicker.set(pick.ticker, await fetchCompanyNews(pick.ticker, newsFrom, newsTo));
+      } catch (err) {
+        log(`뉴스 실패 ${pick.ticker}: ${err instanceof Error ? err.message : err}`);
+      }
+    }
+    const info = stockInfo.get(pick.ticker)!;
+    try {
+      bonusAi = await aiBonusReasons({
+        regime: market.regime,
+        sector,
+        stock: {
+          ...pick,
+          name: info.name,
+          sectorEtf: info.sectorEtf,
+          sectorName: sector.sectorName,
+          news: (newsByTicker.get(pick.ticker) ?? []).map((n) => ({ headline: n.headline, summary: n.summary })),
+        },
+      });
+    } catch (err) {
+      const reason = err instanceof Error ? err.message : String(err);
+      problems.push(`번외편 근거 실패: ${reason}`);
+      log(`번외편 AI 근거 실패, 규칙 문장만 저장: ${reason}`);
+    }
+  }
 
-  // News of the 5 picks → Korean (separate AI call; on failure the news stays English)
+  // News of the 5 picks and the bonus stock → Korean (separate AI call; on failure the news stays English)
   let translations = new Map<string, NewsTranslation>();
-  const toTranslate = aiPicks.flatMap((p) =>
-    (newsByTicker.get(p.ticker) ?? []).map((n, i) => ({ id: newsId(p.ticker, i), headline: n.headline, summary: n.summary })),
+  const translateTickers = [...aiPicks.map((p) => p.ticker), ...(bonus ? [bonus.pick.ticker] : [])];
+  const toTranslate = translateTickers.flatMap((ticker) =>
+    (newsByTicker.get(ticker) ?? []).map((n, i) => ({ id: newsId(ticker, i), headline: n.headline, summary: n.summary })),
   );
   if (toTranslate.length > 0) {
     try {
@@ -235,7 +247,13 @@ async function pipeline(now: Date, base: string, recDate: string, log: Log): Pro
     }
   }
 
-  // ── F4: hourly profile of the 5 picks ─────────────────────
+  const newsWithKo = (ticker: string) =>
+    (newsByTicker.get(ticker) ?? []).map((n, i) => {
+      const ko = translations.get(newsId(ticker, i));
+      return { ...n, headlineKo: ko?.headline ?? null, summaryKo: ko?.summary ?? null };
+    });
+
+  // ── F4: hourly profile of the 5 picks (and the bonus stock) ─
   const tradeDate = nextWeekday(sessionDate); // DST of the day the user trades
   const picks: Pick[] = [];
   for (const p of aiPicks) {
@@ -267,12 +285,44 @@ async function pipeline(now: Date, base: string, recDate: string, log: Log): Pro
       buyWindow: hourly.buyWindow,
       sellWindow: hourly.sellWindow,
       hourlyProfile: hourly.profile.map((h) => ({ ...h, avgCumReturnPct: round(h.avgCumReturnPct, 3) })),
-      news: (newsByTicker.get(c.ticker) ?? []).map((n, i) => {
-        const ko = translations.get(newsId(c.ticker, i));
-        return { ...n, headlineKo: ko?.headline ?? null, summaryKo: ko?.summary ?? null };
-      }),
+      news: newsWithKo(c.ticker),
       result: null,
     });
+  }
+
+  let sectorBonus: DailyRecord["sectorBonus"] = null;
+  if (bonus) {
+    const { sector, pick } = bonus;
+    let hourly = { buyWindow: null as string | null, sellWindow: null as string | null };
+    try {
+      hourly = hourlyProfile(await fetchHourly(pick.ticker), tradeDate);
+    } catch (err) {
+      log(`1시간봉 실패 ${pick.ticker}: ${err instanceof Error ? err.message : err}`);
+    }
+    sectorBonus = {
+      etf: sector.etf,
+      sectorName: sector.sectorName,
+      ret5dPct: round(sector.ret5dPct),
+      volumeChangePct: round(sector.volumeChangePct),
+      inflow: sector.inflow,
+      ticker: pick.ticker,
+      name: stockInfo.get(pick.ticker)!.name,
+      prevClose: round(pick.prevClose, 4),
+      streakType: pick.streakType,
+      streakDays: pick.streakDays,
+      streakReturnPct: round(pick.streakReturnPct),
+      rsi: round(pick.rsi, 1),
+      volumeRatio: round(pick.volumeRatio),
+      reason: bonusReason(pick),
+      summary: bonusAi?.summary ?? null,
+      why: bonusAi?.why ?? null,
+      reasonChart: bonusAi?.reasonChart ?? null,
+      reasonNews: bonusAi?.reasonNews ?? null,
+      reasonFlow: bonusAi?.reasonFlow ?? null,
+      buyWindow: hourly.buyWindow,
+      sellWindow: hourly.sellWindow,
+      news: newsWithKo(pick.ticker),
+    };
   }
 
   const record: DailyRecord = {
@@ -288,7 +338,7 @@ async function pipeline(now: Date, base: string, recDate: string, log: Log): Pro
     })),
     picks,
     topPickReason,
-    sectorBonus: buildSectorBonus(),
+    sectorBonus,
   };
   await writeRecord(record, base);
 

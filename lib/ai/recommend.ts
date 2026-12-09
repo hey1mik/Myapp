@@ -2,7 +2,8 @@
 // Two separate calls so a translation problem never costs the recommendation:
 //   1. aiRecommend: picks 5 of the 10 candidates and writes Korean reasons.
 //      Any failure is reported to the caller, which applies the PRD "AI 실패 시" fallback.
-//   2. aiTranslateNews: Korean translation of the picked stocks' news.
+//   2. aiBonusReasons: reasons for the sector bonus stock (번외편). On failure the rule sentence stays.
+//   3. aiTranslateNews: Korean translation of the picked stocks' (and the bonus stock's) news.
 //      On failure the caller keeps the news in English.
 // Responses are JSON, validated with zod.
 import { z } from "zod";
@@ -271,7 +272,99 @@ export function ruleChartReason(c: Candidate): string {
   return parts.join(", ");
 }
 
-// ── 2. news translation ─────────────────────────────────────
+// ── 2. sector bonus reasons (번외편) ─────────────────────────
+
+export interface BonusInput {
+  regime: Regime;
+  sector: SectorInput;
+  stock: CandidateInput;
+}
+
+export interface BonusReasons {
+  summary: string;
+  why: string;
+  reasonChart: string;
+  reasonNews: string;
+  reasonFlow: string;
+}
+
+const bonusSchema = z.object({
+  summary: z.string(),
+  why: z.string(),
+  reason_chart: z.string(),
+  reason_news: z.string(),
+  reason_flow: z.string(),
+});
+
+const bonusGeminiSchema = {
+  type: "OBJECT",
+  properties: {
+    summary: { type: "STRING" },
+    why: { type: "STRING" },
+    reason_chart: { type: "STRING" },
+    reason_news: { type: "STRING" },
+    reason_flow: { type: "STRING" },
+  },
+  required: ["summary", "why", "reason_chart", "reason_news", "reason_flow"],
+  propertyOrdering: ["summary", "why", "reason_chart", "reason_news", "reason_flow"],
+};
+
+const BONUS_PROMPT = `너는 미국 나스닥100 종목의 데이트레이딩 후보를 정리하는 분석 보조다.
+이 종목은 "번외편"이다: 최근 5거래일 자금 흐름이 가장 강한 업종에서, 시장 상태와 관계없이 상승 추세 조건
+(3일 이상 연속 상승 우선 → 반등 신호 → 상승 점수 순)으로 고른 1종목이다.
+입력으로 시장 상태, 그 업종의 자금 흐름, 종목 지표, 최근 3일 뉴스를 받는다. 모두 한국어로, "~합니다/~습니다" 체로 쓴다.
+
+- summary: 한 줄 요약.
+- why: 이 업종에서 이 종목을 가장 추천하는 이유, 3문장 이내. 시장 상태가 하락장이면 그 속에서 주목할 이유를 쓴다.
+- reason_chart: 차트 근거, 2문장 이내. 연속 상승·하락 일수와 지표를 반영한다.
+- reason_news: 뉴스 근거, 2문장 이내. 뉴스가 없으면 정확히 "관련 뉴스 없음"이라고 쓴다.
+- reason_flow: 업종 자금 흐름 근거, 1문장.
+
+규칙:
+- 수치는 입력으로 준 숫자만 쓴다. 입력에 없는 가격·비율·목표가·확률 같은 수치를 지어내지 않는다.
+- 뉴스 내용도 입력에 있는 제목과 요약 범위 안에서만 쓴다.
+- 수익을 보장하거나 단정하는 표현을 쓰지 않는다.`;
+
+/** Throws on failure; the caller then keeps the rule sentence only. */
+export async function aiBonusReasons({ regime, sector, stock: c }: BonusInput): Promise<BonusReasons> {
+  const input = {
+    market_state: regime === "down" ? "하락장" : "상승장",
+    sector_flow: {
+      sector: sector.sectorName,
+      etf: sector.etf,
+      ret_5d_pct: round(sector.ret5dPct),
+      volume_change_pct: round(sector.volumeChangePct),
+      inflow: sector.inflow,
+    },
+    stock: {
+      ticker: c.ticker,
+      name: c.name,
+      streak: c.streakType === "down" ? "연속 하락" : c.streakType === "up" ? "연속 상승" : "없음",
+      streak_days: c.streakDays,
+      streak_return_pct: round(c.streakReturnPct),
+      prev_close: round(c.prevClose),
+      drawdown_from_20d_high_pct: round(c.drawdownPct),
+      rsi14: round(c.rsi, 1),
+      volume_ratio: round(c.volumeRatio),
+      rebound_signal_met: c.signalMet,
+      news: c.news.slice(0, 5),
+    },
+  };
+  const raw = await callGemini("번외편 근거", BONUS_PROMPT, JSON.stringify(input, null, 2), bonusGeminiSchema);
+  const parsed = bonusSchema.safeParse(raw);
+  if (!parsed.success) throw new Error("번외편 근거: 응답 형식 오류");
+  const d = parsed.data;
+  if (!d.why.trim() || !d.reason_chart.trim()) throw new Error("번외편 근거: 내용이 비어 있음");
+  return {
+    summary: d.summary.trim(),
+    why: d.why.trim(),
+    reasonChart: d.reason_chart.trim(),
+    reasonNews: d.reason_news.trim() || "관련 뉴스 없음",
+    reasonFlow: d.reason_flow.trim(),
+  };
+}
+
+// ── 3. news translation ─────────────────────────────────────
 
 const translationsSchema = z.object({
   translations: z.array(z.object({ id: z.string(), headline: z.string(), summary: z.string() })),

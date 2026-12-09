@@ -35,7 +35,7 @@ function RecordView({ record }: { record: DailyRecord }) {
   const down = market.regime === "down";
   const bonus = record.sectorBonus ?? null;
   return (
-    <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_260px] lg:items-start lg:gap-6">
+    <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_300px] lg:items-start lg:gap-6">
     <div className="space-y-5">
       <StaleNotice recDate={record.recDate} />
 
@@ -116,8 +116,47 @@ function SectorBonusCard({ bonus: b }: { bonus: SectorBonus }) {
       <dl className="tabular mt-1 flex flex-wrap gap-x-4 gap-y-0.5 text-sm whitespace-nowrap">
         <Stat label="전일 종가" value={`$${fmtPrice(b.prevClose)}`} />
         <Stat label="RSI" value={b.rsi.toFixed(1)} />
+        <Stat label="거래량 비율" value={fmtRatio(b.volumeRatio)} />
       </dl>
-      <p className="mt-2 text-sm text-gray-800">{b.reason}</p>
+      <p className="mt-1 text-xs text-gray-500">{b.reason}</p>
+
+      {b.summary && <p className="mt-3 font-medium text-gray-900">{b.summary}</p>}
+      {b.why && (
+        <div className="mt-2 rounded bg-white/70 p-2.5">
+          <p className="text-xs font-semibold text-rise">이 업종에서 가장 추천하는 이유</p>
+          <p className="mt-1 text-sm leading-relaxed text-gray-800">{b.why}</p>
+        </div>
+      )}
+
+      {b.reasonChart && (
+        <ul className="mt-3 space-y-1 text-sm text-gray-700">
+          <Reason label="차트" text={b.reasonChart} />
+          {b.reasonNews && <Reason label="뉴스" text={b.reasonNews} />}
+          {b.reasonFlow && <Reason label="자금흐름" text={b.reasonFlow} />}
+        </ul>
+      )}
+
+      {b.buyWindow && b.sellWindow && (
+        <p className="tabular mt-3 text-sm text-navy-700">
+          유리한 매수 {b.buyWindow} · 유리한 매도 {b.sellWindow} (한국 시간)
+        </p>
+      )}
+
+      {b.news && b.news.length > 0 && (
+        <div className="mt-3 border-t border-red-100 pt-2">
+          <p className="text-xs font-semibold text-gray-600">관련 뉴스</p>
+          <ul className="mt-1 space-y-1">
+            {b.news.slice(0, 3).map((n) => (
+              <li key={n.url} className="text-sm leading-snug">
+                <a href={n.url} target="_blank" rel="noopener noreferrer" className="text-navy-700 hover:underline">
+                  {n.headlineKo ?? n.headline}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+
       <p className="mt-3 text-xs leading-relaxed text-gray-500">
         시장 상태와 관계없이 상승장 조건(3일 이상 연속 상승 우선)으로 고른 참고용 종목입니다. 적중률 집계에는
         포함되지 않습니다.

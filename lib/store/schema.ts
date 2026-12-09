@@ -106,7 +106,17 @@ export const dailyRecordSchema = z.object({
       streakReturnPct: z.number(),
       rsi: z.number(),
       volumeRatio: z.number(),
-      reason: z.string(),
+      reason: z.string(), // rule sentence, always present
+      // F3 AI reasons; null when that call failed, missing in older files
+      summary: z.string().nullable().optional(),
+      why: z.string().nullable().optional(),
+      reasonChart: z.string().nullable().optional(),
+      reasonNews: z.string().nullable().optional(),
+      reasonFlow: z.string().nullable().optional(),
+      // F4
+      buyWindow: z.string().nullable().optional(),
+      sellWindow: z.string().nullable().optional(),
+      news: z.array(newsItemSchema).optional(),
     })
     .nullable()
     .optional(),
