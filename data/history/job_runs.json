@@ -16,5 +16,11 @@
     "finishedAt": "2026-12-09T05:13:58.983Z",
     "status": "success",
     "message": "2026-12-09 추천 생성: ROST, NVDA, MSTR, NBIS, SNDK (AI 근거 생성 실패, 규칙 기반 대체)."
+  },
+  {
+    "startedAt": "2026-12-09T05:24:21.780Z",
+    "finishedAt": "2026-12-09T05:31:20.116Z",
+    "status": "success",
+    "message": "2026-12-09 추천 생성: ROST, NVDA, INTU, MSTR, AMD. [번역 실패: 뉴스 번역 HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.]"
   }
 ]
