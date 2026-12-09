@@ -1,0 +1,684 @@
+{
+  "recDate": "2026-12-09",
+  "sessionDate": "2026-12-08",
+  "generatedAt": "2026-12-09T06:25:47.379Z",
+  "aiStatus": "ok",
+  "market": {
+    "regime": "down",
+    "qqqClose": 649.73,
+    "qqqMa20": 657.69
+  },
+  "sectorFlows": [
+    {
+      "etf": "XLK",
+      "sectorName": "기술",
+      "ret5dPct": -3.62,
+      "volumeChangePct": -27.73,
+      "inflow": false
+    },
+    {
+      "etf": "XLC",
+      "sectorName": "커뮤니케이션",
+      "ret5dPct": 0.79,
+      "volumeChangePct": -23.59,
+      "inflow": false
+    },
+    {
+      "etf": "XLY",
+      "sectorName": "경기소비재",
+      "ret5dPct": -3.48,
+      "volumeChangePct": -31.53,
+      "inflow": false
+    },
+    {
+      "etf": "XLP",
+      "sectorName": "필수소비재",
+      "ret5dPct": 1.61,
+      "volumeChangePct": -33.9,
+      "inflow": false
+    },
+    {
+      "etf": "XLV",
+      "sectorName": "헬스케어",
+      "ret5dPct": 2.38,
+      "volumeChangePct": -14.76,
+      "inflow": false
+    },
+    {
+      "etf": "XLI",
+      "sectorName": "산업재",
+      "ret5dPct": -1.91,
+      "volumeChangePct": -19.77,
+      "inflow": false
+    },
+    {
+      "etf": "XLE",
+      "sectorName": "에너지",
+      "ret5dPct": -0.68,
+      "volumeChangePct": -36.01,
+      "inflow": false
+    },
+    {
+      "etf": "XLF",
+      "sectorName": "금융",
+      "ret5dPct": -0.83,
+      "volumeChangePct": -21.34,
+      "inflow": false
+    },
+    {
+      "etf": "XLB",
+      "sectorName": "소재",
+      "ret5dPct": -1.1,
+      "volumeChangePct": -7.31,
+      "inflow": false
+    },
+    {
+      "etf": "XLU",
+      "sectorName": "유틸리티",
+      "ret5dPct": -0.39,
+      "volumeChangePct": -8.75,
+      "inflow": false
+    },
+    {
+      "etf": "XLRE",
+      "sectorName": "부동산",
+      "ret5dPct": 1.17,
+      "volumeChangePct": -23.11,
+      "inflow": false
+    }
+  ],
+  "picks": [
+    {
+      "rank": 1,
+      "ticker": "ROST",
+      "name": "Ross Stores",
+      "sectorEtf": "XLY",
+      "prevClose": 194.67,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 7,
+      "streakReturnPct": -13.18,
+      "drawdownPct": 19.31,
+      "rsi": 29.4,
+      "volumeRatio": 1.11,
+      "signalMet": false,
+      "reasonChart": "하락장 속에서 7일 연속 하락하며 13.18% 조정을 거쳤고 RSI14가 29.4로 과매도 구간에 진입했습니다. 전일 거래량 비율도 1.11배로 늘어나 단기 반등 가능성을 탐색할 수 있는 자리입니다.",
+      "reasonNews": "웰스파고가 목표주가를 210달러로 하향 조정했으나 동일비중 의견을 유지했습니다. S&P 500 대비 우수한 성과를 보였다는 분석과 함께 할인 소매점 내 입지에 대한 긍정적 평가가 확인됩니다.",
+      "reasonFlow": "경기소비재 섹터 ETF(XLY)는 최근 5일간 3.48% 하락하고 거래량도 31.53% 감소하며 자금 유입이 없는 상태입니다.",
+      "summary": "7일 연속 하락과 RSI 29.4 과매도 속 거래량 반등을 노리는 경기소비재 후보",
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.363
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.341
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.231
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.211
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.334
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.442
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.448
+        }
+      ],
+      "news": [
+        {
+          "headline": "Dollar Tree vs. Ross Stores: Which Retail Stock Has the Edge?",
+          "summary": "DLTR and ROST are gaining traction in discount retail, with stock momentum, valuation and earnings prospects shaping their investment appeal.",
+          "headlineKo": "달러트리 vs 로스 스토어스: 어느 유통주가 더 유망할까",
+          "summaryKo": "달러트리와 로스 스토어스가 할인 유통 시장에서 주목받고 있으며, 주가 상승세와 밸류에이션, 실적 전망이 투자 매력을 결정짓고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=c3f33886c7ccf965694d94ac77eb9c0d1997bc7ae9818e440d4940a26f03671a",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T17:56:00.000Z"
+        },
+        {
+          "headline": "Is Ross Stores Stock Outperforming the S&P 500?",
+          "summary": "Ross Stores has significantly outpaced the broader market over the past year, while analysts remain strongly optimistic about its prospects.",
+          "headlineKo": "로스 스토어스, S&P 500 웃도는 상승세 이어가나",
+          "summaryKo": "로스 스토어스는 지난 1년간 시장 수익률을 크게 웃돌았으며, 전문가들도 향후 전망을 매우 긍정적으로 평가하고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=220e10ce3e869d75a23bf4353384c385ff3359a87ceb9884d329b0537fbd47f8",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T15:30:56.000Z"
+        },
+        {
+          "headline": "TJX's HomeGoods Outperforms Marmaxx: What's Driving the Momentum?",
+          "summary": "TJX's HomeGoods outpaces Marmaxx in comparable sales growth and profitability, fueled by stronger customer activity, tariff savings and favorable markdown timing.",
+          "headlineKo": "TJX 홈굿즈, 마맥스 제친 비결은?",
+          "summaryKo": "TJX의 홈굿즈는 고객 유입 증가와 관세 절감, 유리한 할인 판매 시점에 힘입어 동일 매장 매출 성장률과 수익성에서 마맥스를 앞질렀습니다.",
+          "url": "https://finnhub.io/api/news?id=8a8ddcf8703d5c9fac931df578701e362d6b39e4fb8e16871927ffa135aa2112",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T13:44:00.000Z"
+        },
+        {
+          "headline": "Five Below: I Expect Increased Revenue And Gross Profit Percentages Through The Holidays",
+          "summary": null,
+          "headlineKo": "파이브 빌로우, 연말 쇼핑 시즌 매출·매출총이익률 동반 성장 기대",
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=73e423f82a1cf4f3d1d96519b1d83d1bf77ecc542f746d97d2041665d678e5f2",
+          "source": "SeekingAlpha",
+          "publishedAt": "2026-12-08T01:33:37.000Z"
+        },
+        {
+          "headline": "Wells Fargo Maintains Equal-Weight on Ross Stores, Lowers Price Target to $210",
+          "summary": "Wells Fargo  analyst Ike Boruchow   maintains Ross Stores (NASDAQ:ROST) with a Equal-Weight and lowers the price target from $215 to $210.",
+          "headlineKo": "웰스파고, 로스 스토어스 '동일비중' 유지…목표가 210달러로 하향",
+          "summaryKo": "웰스파고의 아이크 보루초우 애널리스트는 로스 스토어스에 대한 투자의견 '동일비중'을 유지하고 목표주가를 215달러에서 210달러로 낮췄습니다.",
+          "url": "https://finnhub.io/api/news?id=cd1beac2a66d4ab2ed45fdc6ea80bbd7cad2e0b38187e97d8944240ba30e8d79",
+          "source": "Benzinga",
+          "publishedAt": "2026-12-07T16:05:33.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 2,
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "sectorEtf": "XLK",
+      "prevClose": 129.86,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 5,
+      "streakReturnPct": -17.11,
+      "drawdownPct": 25.25,
+      "rsi": 31.6,
+      "volumeRatio": 0.59,
+      "signalMet": false,
+      "reasonChart": "시장 하락세 속에 5일 연속 하락하며 17.11% 밀렸고, 20일 고점 대비 낙폭은 25.25%에 달합니다. RSI14는 31.6까지 내려왔으나 거래량 비율은 0.59배에 그쳐 신중한 접근이 필요합니다.",
+      "reasonNews": "10-Q 분기 보고서 제출 지연에 따른 공시 및 지배구조 우려가 제기되고 있습니다. 동시에 인텔 분석을 통해 AI 서버 CPU 시장 점유율 확대 가능성도 함께 언급되고 있습니다.",
+      "reasonFlow": "기술 섹터 ETF(XLK)는 5일 수익률 -3.62%, 거래량 변화 -27.73%로 자금 순유출 기조가 지속되고 있습니다.",
+      "summary": "5일 연속 하락으로 고점 대비 25.25% 조정받은 우선 그룹 기술 대표주",
+      "buyWindow": "04:30~05:30",
+      "sellWindow": "23:30~00:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.248
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.41
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.387
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.472
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.573
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.685
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.653
+        }
+      ],
+      "news": [
+        {
+          "headline": "AI Token Use Skyrocketed This Year. Here's What It Means for Anthropic in 2027",
+          "summary": "Anthropic is well-positioned for continued growth in 2027.",
+          "headlineKo": "올해 급증한 AI 토큰 사용량, 앤스로픽 2027년 전망에 미칠 영향은",
+          "summaryKo": "앤스로픽은 2027년에도 지속적인 성장을 이어갈 수 있는 유리한 입지를 확보하고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=a447bd64b3a89b2b0183085ffaaa763439159492368f47e121bca14dafee128d",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T05:27:45.000Z"
+        },
+        {
+          "headline": "XRP Has a Quantum Plan. It Still Needs a Better Track Record.",
+          "summary": "XRP fell 8% on Dec. 3. Its record on recovering from crashes is why I'm staying on the sidelines.",
+          "headlineKo": "양자 보안 계획 내놓은 XRP, 여전히 회복 실적 검증 필요해",
+          "summaryKo": "XRP는 12월 3일 8% 급락했습니다. 급락 후 반등한 이력이 부족해 아직은 관망세를 유지하는 것이 바람직해 보입니다.",
+          "url": "https://finnhub.io/api/news?id=a2237c2ca01863a554cb4b96277d686a121c82e37605ebb58b99d868a863b6f3",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T04:40:51.000Z"
+        },
+        {
+          "headline": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About Where the S&P 500 Is Headed Next",
+          "summary": "The Shiller P/E ratio is flashing a rare warning, but the smartest move for investors may not be what history initially suggests.",
+          "headlineKo": "156년간 단 6번 나타난 증시 경고 신호…S&P 500의 다음 행보는?",
+          "summaryKo": "실러 P/E 비율이 보기 드문 경고 신호를 보내고 있지만, 역사적 경험이 시사하는 바가 반드시 최선의 투자 전략은 아닐 수 있습니다.",
+          "url": "https://finnhub.io/api/news?id=9d92a42fc06be2f4b683e2bec405c86f4a3b608408159270430808ce6ecc23fd",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T04:35:01.000Z"
+        },
+        {
+          "headline": "Nvidia 10-Q filing risks: delay, disclosure, and governance concerns",
+          "summary": "Investing.com -- NVIDIA Corporation (NVDA) faces a Wednesday, Dec 9 deadline to file its Form 10-Q for the October quarter, after the company announced a delay last week and received a five-day extension.",
+          "headlineKo": "엔비디아 10-Q 보고서 제출 지연, 공시·지배구조 우려 부각",
+          "summaryKo": "엔비디아가 지난주 제출 지연을 발표하고 5일간의 유예 기간을 얻은 가운데, 오는 12월 9일 수요일까지 10월 분기 10-Q 보고서를 제출해야 합니다.",
+          "url": "https://finnhub.io/api/news?id=b2bc253965d6581bb51a7e13a1a75676acffabf1c1ba9ba66eced634b0579ab0",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T04:25:59.000Z"
+        },
+        {
+          "headline": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity",
+          "summary": "The firm sees AI agents eventually accounting for 50% of the server market, twice the 25% it expects for host chips.",
+          "headlineKo": "인텔, 엔비디아의 서버 CPU 점유율 확대 경고 속 하락…\"AI 에이전트 기회에 베팅\"",
+          "summaryKo": "인텔은 AI 에이전트가 향후 서버 시장의 50%를 차지하며 호스트 칩 예상치인 25%의 두 배에 달하는 기회를 창출할 것으로 보고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=43de6704c5f5168dd53436c43f24e6549e88239836e4f88ed52559b5dc8941f1",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T04:21:08.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 3,
+      "ticker": "INTU",
+      "name": "Intuit",
+      "sectorEtf": "XLK",
+      "prevClose": 283,
+      "priorityGroup": 3,
+      "streakType": "up",
+      "streakDays": 1,
+      "streakReturnPct": 3.37,
+      "drawdownPct": 18.1,
+      "rsi": 40.6,
+      "volumeRatio": 0.86,
+      "signalMet": false,
+      "reasonChart": "하락장 흐름 속에서도 1일 연속 상승하며 3.37% 반등에 성공했습니다. RSI14는 40.6이고 거래량 비율은 0.86배로 단기 가격 방어력을 보이고 있습니다.",
+      "reasonNews": "앤스로픽의 클로드 AI와 퀵북스 도구를 연동하는 파트너십 확대로 시장의 주목을 받았습니다. 8만 5천 개 이상의 기업이 활용 중이라는 소식이 전해지며 주가 상승 요인으로 작용했습니다.",
+      "reasonFlow": "기술 섹터 ETF(XLK)의 5일 수익률은 -3.62%이며 자금 유입은 부재한 상황입니다.",
+      "summary": "클로드 AI 연동 호재로 하락장 속 3.37% 반등세를 보인 기술주",
+      "buyWindow": "04:30~05:30",
+      "sellWindow": "23:30~00:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.014
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.045
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.041
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.211
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.136
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.23
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.197
+        }
+      ],
+      "news": [
+        {
+          "headline": "Michael Burry Follows Through On His Plan To Short PANW, CRWD Amid Cybersecurity Rally, While Going Long On Retail Plays",
+          "summary": "Burry added to several existing positions such as Lululemon and Adobe, while pulling back on a handful of names such as Chinese EV maker BYD and expressing skepticism about Bitcoin.",
+          "headlineKo": "마이클 버리, 보안주 랠리 속 PANW·CRWD 공매도…유통주는 매수 확대",
+          "summaryKo": "버리는 룰루레몬과 어도비 등 기존 보유 종목을 추가 매수하고 중국 전기차 업체 비야디(BYD) 비중을 줄였으며 비트코인에 대해서는 회의적인 입장을 나타냈습니다.",
+          "url": "https://finnhub.io/api/news?id=afb83f4b015c00c89173a717103f1d2e8757667a1fedc6a77bd50ea6bc0f7b45",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T21:55:07.000Z"
+        },
+        {
+          "headline": "Why Intuit Stock Popped Today",
+          "summary": "The potential to acquire millions of new customers has emerged.",
+          "headlineKo": "인투이트 주가 급등 배경은?",
+          "summaryKo": "수백만 명의 신규 고객을 확보할 수 있는 잠재력이 부각되었습니다.",
+          "url": "https://finnhub.io/api/news?id=b2308051b193990d22d0c7a18bd77e7914e0ba36bf4283eeab6b0ce986c16456",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T20:47:05.000Z"
+        },
+        {
+          "headline": "Fintech stock picks: Intuit, Visa and Mastercard compared on fundamentals",
+          "summary": "Investing.com -- Fintech has split into two groups. Payment networks and incumbents with entrenched distribution are holding up. Anything that looks exposed to AI, crypto cycles or consumer credit has been sold hard. Among the large US fintechs in the screen, most are down 45–65% over one year. The exceptions are Chime Financial (CHYM) at +51% and Affirm Holdings (AFRM) at -7.5%. Screener values are snapshots and may lag live prices.",
+          "headlineKo": "핀테크 종목 비교: 펀더멘털로 살펴본 인투이트, 비자, 마스터카드",
+          "summaryKo": "핀테크 시장은 견고한 결제 네트워크 중심의 기존 강자와 AI 및 가상자산 노출로 급락한 기업들로 양극화되고 있습니다. 대형 미국 핀테크 종목 대다수가 1년간 45~65% 하락한 가운데 차임 파이낸셜과 어펌 홀딩스 등 소수 종목만이 차별화된 흐름을 보였습니다.",
+          "url": "https://finnhub.io/api/news?id=686ab9595034524918513fa30075c85bbbc38f5d702e446a3e2d6b33e3577350",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T20:11:09.000Z"
+        },
+        {
+          "headline": "Should Claude Plugin Expansion Require Action From Intuit (INTU) Investors?",
+          "summary": "Intuit expanded its partnership with Anthropic, making QuickBooks and Intuit Accountant Suite available as plugins inside Claude AI, with QuickBooks generally available to U.S. users and the accountant suite still in beta. More than 85,000 businesses have already used QuickBooks through Claude, giving Intuit an early read on how deeply AI can be built into everyday finance workflows and monetised across its ecosystem. The focus now turns to whether Intuit's quality thesis holds up as we...",
+          "headlineKo": "클로드 플러그인 확장, 인투이트 투자자에게 호재될까",
+          "summaryKo": "인투이트는 앤스로픽과의 파트너십을 확대해 클로드 AI 내 플러그인으로 퀵북스와 회계사 스위트를 제공하고 있습니다. 8만 5천 개 이상의 기업이 이미 클로드를 통해 퀵북스를 활용하며 AI 기반 금융 워크플로 통합 가능성을 보여주고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=1f28ea47944913d532cf722182483f5996469675503c74b602f671369d4382d5",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T18:12:28.000Z"
+        },
+        {
+          "headline": "Intuit shares gain after integrating QuickBooks ledger tools with Claude AI",
+          "summary": "Investing.com -- Shares of Intuit Inc (NASDAQ:INTU) rose 1.8% in Tuesday trading after the financial technology giant unveiled an expanded partnership with artificial intelligence developer Anthropic, PBC (NASDAQ:ANT) to embed QuickBooks and Intuit Accountant Suite directly into Claude. The integration allows U.S. business owners and accounting professionals to execute core bookkeeping tasks, including transaction categorization, account reconciliations, and bill management, within the AI interf",
+          "headlineKo": "인투이트, 클로드 AI에 퀵북스 연동 소식에 주가 상승",
+          "summaryKo": "인투이트가 인공지능 개발사 앤스로픽과의 협력을 강화해 클로드에 퀵북스와 인투이트 회계사 스위트를 직접 연동한다고 발표한 후 주가가 1.8% 올랐습니다. 이번 연동으로 미국 사업자와 회계 전문가들은 AI 인터페이스 내에서 거래 분류와 계정 조정 등 핵심 장부 정리 업무를 처리할 수 있게 됩니다.",
+          "url": "https://finnhub.io/api/news?id=d668d8ed26d2fcf00a8f80585b3639fd650814188c69f3f68694823a070a0561",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T17:27:01.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 4,
+      "ticker": "MSTR",
+      "name": "MicroStrategy",
+      "sectorEtf": "XLK",
+      "prevClose": 64.4,
+      "priorityGroup": 3,
+      "streakType": "down",
+      "streakDays": 1,
+      "streakReturnPct": -1.03,
+      "drawdownPct": 47.36,
+      "rsi": 25.9,
+      "volumeRatio": 1.13,
+      "signalMet": false,
+      "reasonChart": "20일 고점 대비 47.36% 급락한 상태이며 RSI14는 25.9로 매우 극심한 과매도 수치를 기록 중입니다. 1일 연속 하락(-1.03%)에 거래량 비율은 1.13배를 기록했습니다.",
+      "reasonNews": "MSCI 지수 편입 제외 및 비트코인 약세, 양자 보안 우려 등으로 밸류에이션 압박을 받고 있습니다. 단기 급락 이후 장부가치와 관련한 저평가 논쟁도 동시에 이어지고 있습니다.",
+      "reasonFlow": "기술 섹터 ETF(XLK)는 5일간 -3.62%를 기록하며 자금 순유입이 발생하지 않았습니다.",
+      "summary": "RSI 25.9 과매도와 거래량 1.13배가 맞물린 고변동성 낙폭 과대주",
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "00:30~01:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.18
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.039
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.239
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.245
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.319
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.419
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.443
+        }
+      ],
+      "news": [
+        {
+          "headline": "Strategy (MSTR) Stock May Be Undervalued As Quantum Security Fears Bite",
+          "summary": "Strategy has been hit hard over the past year, and the slide is forcing investors to ask whether the current share price still lines up with the company’s book value. With the stock closely tied to Bitcoin sentiment and quantum security headlines, the question is how much of that risk is already reflected in the balance sheet based valuation. Over the past 12 months, Strategy’s share price has fallen 65.9%, which puts the focus squarely on whether the book value can still anchor an...",
+          "headlineKo": "스트래티지 주가, 양자 보안 우려 속 저평가 국면 진입했나",
+          "summaryKo": "스트래티지 주가가 지난 1년간 급락하면서 현재 주가가 장부가치를 밑돌고 있는지에 대한 의문이 커지고 있습니다. 지난 12개월간 주가가 65.9% 하락한 가운데 비트코인 심리와 양자 보안 관련 리스크가 밸류에이션에 얼마나 선반영되었는지가 관건입니다.",
+          "url": "https://finnhub.io/api/news?id=58799d6fc9266abbcf696e98a8a3c1621e00c342186aebac2141d152e1f61299",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T03:14:58.000Z"
+        },
+        {
+          "headline": "MSCI Just Removed Strategy Stock From Its Indexes. Here's the Contrarian Case for Buying MSTR Now.",
+          "summary": "Index removal and a Bitcoin crash have sent Strategy stock plummeting.",
+          "headlineKo": "MSCI 지수서 제외된 스트래티지…역발상 매수 기회일까",
+          "summaryKo": "지수 편입 제외와 비트코인 폭락 여파로 스트래티지 주가가 급락했습니다.",
+          "url": "https://finnhub.io/api/news?id=f964c8dab6b0328e0be9c20d9ea5c5ab1d2ad8e364a32ae13a39b3f7c54d5bed",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T01:39:55.000Z"
+        },
+        {
+          "headline": "Strategy (MSTR) Is Not an Easy Buy After Bitcoin’s Latest Sell-Off",
+          "summary": "Strategy, Inc. (MSTR) is not an easy Buy after Bitcoin’s (BTC-USD) latest sell-off, as the company faces mounting pressure on multiple fronts. Strategy, which primarily operates as a Bitcoin treasury company, lost 15% of its market value on December 3 as Bitcoin prices fell further. The latest crypto market rout followed an advisory from the U.S. National Security Agency (NSA) highlighting the need to adopt quantum-resistant encryption. This advisory led to roughly $2 billion in crypto liquidati",
+          "headlineKo": "비트코인 급락 여파에 스트래티지 매수 부담 가중",
+          "summaryKo": "비트코인의 최근 급락세로 복합적인 압박에 직면하면서 스트래티지에 대한 매수 판단이 쉽지 않은 상황입니다. NSA의 양자 내성 암호 도입 권고로 대규모 가상자산 청산이 발생하자 비트코인 보유 기업인 스트래티지 주가 역시 12월 3일 15% 하락했습니다.",
+          "url": "https://finnhub.io/api/news?id=1578b045c9de5de65464a31b204fb4d308af97b022f3aa165332f286b86e5181",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T21:33:00.000Z"
+        },
+        {
+          "headline": "Strive becomes the second-largest bitcoin holder",
+          "summary": "Strive becomes the world's second-largest bitcoin (BTC-USD) holder following its latest purchase of 758 bitcoin behind Strategy (MSTR). \"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.",
+          "headlineKo": "스트라이브, 비트코인 758개 추가 매수로 세계 2위 보유사 등극",
+          "summaryKo": "스트라이브가 최근 비트코인 758개를 추가 매수하며 스트래티지에 이어 세계에서 두 번째로 큰 비트코인 보유 기업이 되었습니다.",
+          "url": "https://finnhub.io/api/news?id=67b760d1c4761c51351193074b02b82ba75eeb52b0d166c5d379fb8feb33543d",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T21:00:00.000Z"
+        },
+        {
+          "headline": "Josh Brown Calls Nvidia “a Perfect Tax Loss Harvest Candidate.” That Selling Ends December 31",
+          "summary": "Key TakeawaysJosh Brown called Nvidia “a perfect tax loss harvest candidate” and expects pressure on the stock through December. Tax-loss sales have to happen by Dec.",
+          "headlineKo": "조시 브라운 \"엔비디아는 절세 매도 최적 후보…12월 31일 매도세 일단락\"",
+          "summaryKo": "조시 브라운은 엔비디아를 절세용 손실 확정 매도에 적합한 종목으로 지목하며 12월 내내 주가 압박이 이어질 것으로 전망했습니다. 세금 감면을 위한 손실 확정 매도는 12월 말까지 마무리되어야 합니다.",
+          "url": "https://finnhub.io/api/news?id=9dc8f5b477c8c81d14ed69f283c85e5f93e1ce46a57f41ab8a8517f07a292a7f",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T20:20:34.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 5,
+      "ticker": "ARM",
+      "name": "Arm Holdings",
+      "sectorEtf": "XLK",
+      "prevClose": 153.43,
+      "priorityGroup": 3,
+      "streakType": "down",
+      "streakDays": 3,
+      "streakReturnPct": -14.59,
+      "drawdownPct": 24.55,
+      "rsi": 38.5,
+      "volumeRatio": 0.68,
+      "signalMet": false,
+      "reasonChart": "3일 연속 하락하며 14.59% 조정을 겪었고 RSI14는 38.5까지 낮아졌습니다. 20일 고점 대비 24.55% 밀려 기술적 반등 시도가 나타날 수 있는 위치입니다.",
+      "reasonNews": "오픈AI 관련 우려와 함께 공매도 리포트가 제기한 소프트뱅크 의존도 이슈로 주가 하락 압력을 받았습니다. AI 칩 전반의 투자심리 위축 영향도 함께 반영되었습니다.",
+      "reasonFlow": "기술 섹터 ETF(XLK)는 최근 5일 -3.62% 하락하며 자금 유출세가 이어지고 있습니다.",
+      "summary": "3일간 14.59% 하락해 RSI 38.5를 기록 중인 AI 반도체 설계주",
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.333
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.313
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.189
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.159
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.255
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.358
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.387
+        }
+      ],
+      "news": [
+        {
+          "headline": "Advanced Micro Devices vs. Arm: Which Stock Is the Better Buy for 2027?",
+          "summary": "One of these chip companies sells the GPUs and racks driving AI data center growth, while the other collects royalties on nearly every smartphone.",
+          "headlineKo": "AMD vs Arm: 2027년 더 유망한 반도체 종목은?",
+          "summaryKo": "두 반도체 기업 중 한 곳은 AI 데이터센터 성장을 이끄는 GPU와 랙을 공급하고, 다른 한 곳은 거의 모든 스마트폰에서 로열티를 확보하고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=1be1516062191f3de63f84571a1155c249e36c2dc706f8339260154014c91729",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T20:37:02.000Z"
+        },
+        {
+          "headline": "How to Play the Selloff in Arm Stock as OpenAI Sends Tech Names Into a Spiral",
+          "summary": "OpenAI’s revenue numbers have sent tech stocks, including Arm Holdings, down.",
+          "headlineKo": "오픈AI 발 기술주 급락 속 Arm 주가 조정 대응법",
+          "summaryKo": "오픈AI의 실적 발표 여파로 Arm 홀딩스를 비롯한 기술주들이 동반 하락했습니다.",
+          "url": "https://finnhub.io/api/news?id=0c5f4d6196b5da15daaec2e9304321587f07aedfbec6c6b275c7b5cfb71c32f7",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T19:06:20.000Z"
+        },
+        {
+          "headline": "Arm Dropped 10% in a Week as Hunterbrook Claims SoftBank Is “Propping Up” Arm. Time to Sell, or Load Up?",
+          "summary": "Key TakeawaysArm Holdings fell 10% in the past week as OpenAI’s stalled revenue dragged down AI chip stocks, including Nvidia. Short seller Hunterbrook is right that SoftBank drove most of Arm’s growth last fiscal year.",
+          "headlineKo": "헌터브룩의 ‘소프트뱅크 부양설’에 일주일 새 10% 하락한 Arm, 매수 기회인가",
+          "summaryKo": "오픈AI의 매출 정체로 엔비디아 등 AI 칩 관련주가 동반 하락한 가운데 Arm 홀딩스도 지난 한 주간 10% 떨어졌습니다. 공매도 기관 헌터브룩의 지적대로 지난 회계연도 Arm의 성장은 대부분 소프트뱅크가 견인한 것으로 나타났습니다.",
+          "url": "https://finnhub.io/api/news?id=c33e16cc6c268eab9d2bc135c70f82f05ff10d15abe53be2fd246a8a02b55711",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T10:57:16.000Z"
+        },
+        {
+          "headline": "What Arm Holdings Short Seller Report Means For Shareholders",
+          "summary": "Arm Holdings recently faced scrutiny after a short seller report questioned its financial reporting and reliance on transactions with majority owner SoftBank, even as the business reported record quarterly revenue and growing AI and data center exposure. The core issue is not headline growth but how much of Arm’s reported expansion depends on SoftBank-linked activity versus independent customer demand. This question goes directly to the resilience of its royalty and licensing engine. We will...",
+          "headlineKo": "Arm 홀딩스 공매도 보고서, 주주들에게 미칠 영향은?",
+          "summaryKo": "Arm 홀딩스가 호실적을 발표했음에도 최대 주주인 소프트뱅크와의 거래 의존도를 문제 삼은 공매도 보고서로 인해 시장의 검증을 받고 있습니다. 핵심은 표면적인 성장률보다 자체적인 고객 수요와 소프트뱅크 관련 거래 비중이 얼마나 되는지 여부입니다.",
+          "url": "https://finnhub.io/api/news?id=2714c899c5f56ddf8d5269c8cc9519ca1ec65aea7208d1b26cf40af7f3b74318",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-07T21:10:24.000Z"
+        },
+        {
+          "headline": "Why Arm Stock Was Falling Today",
+          "summary": "Arm got caught up in the broader AI sell-off today.",
+          "headlineKo": "Arm 주가 하락 배경은?",
+          "summaryKo": "Arm은 오늘 전반적인 AI 관련주 매도세의 영향을 받았습니다.",
+          "url": "https://finnhub.io/api/news?id=d007f4067be9c958060e50b999678ae97ed1b6df2577fccad8acd7e2add6ca93",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-07T19:44:15.000Z"
+        }
+      ],
+      "result": null
+    }
+  ],
+  "topPickReason": "ROST는 우선 그룹 1 종목 중 유일하게 7일 연속 하락하여 RSI14가 29.4로 깊은 과매도에 도달했습니다. 거래량 비율이 0.59배에 불과하고 회계 보고서 지연 리스크가 있는 NVDA에 비해 1.11배의 안정적인 거래량을 동반하고 있습니다. 또한 극단적 변동성에 노출된 MSTR이나 추가 하락 압력을 받는 다른 기술주 대비 데이트레이딩 반등 탄력을 노리기에 가장 유리합니다.",
+  "sectorBonus": {
+    "etf": "XLV",
+    "sectorName": "헬스케어",
+    "ret5dPct": 2.38,
+    "volumeChangePct": -14.76,
+    "inflow": false,
+    "ticker": "DXCM",
+    "name": "DexCom",
+    "prevClose": 78.05,
+    "streakType": "up",
+    "streakDays": 3,
+    "streakReturnPct": 9.1,
+    "rsi": 45.4,
+    "volumeRatio": 1.2,
+    "reason": "3일 연속 상승(+9.1%), RSI 45, 거래량 1.2배",
+    "summary": "하락장 속에서도 3일 연속 상승하며 아시아 태평양 지역 제품 확장을 발표한 덱스콤입니다.",
+    "why": "시장 전체가 하락세인 상황에서도 헬스케어 업종 내에서 3일 연속 상승세를 기록하며 차별화된 흐름을 보이고 있습니다. RSI14 지표가 45.4로 과열권에 진입하지 않아 추가 상승 여력을 기대해 볼 수 있습니다. 또한 아시아 태평양 지역 내 연속혈당측정기 접근성 확대 발표 등 사업적 모멘텀도 긍정적입니다.",
+    "reasonChart": "최근 3일 연속 상승하며 해당 기간 9.1%의 상승률을 기록했고, 거래량 비율도 1.2로 평소보다 활발한 모습을 보였습니다. 전일 종가는 78.05달러이며 RSI14는 45.4로 과열 기준인 62 미만을 유지하고 있습니다.",
+    "reasonNews": "덱스콤은 ATTD-Asia 2026에서 아시아 태평양 지역 전역에 걸친 연속혈당측정기(CGM) 접근성 확대를 발표했습니다. 또한 지난 1년간 다른 헬스케어 종목 대비 부진했음에도 불구하고 애널리스트들의 긍정적인 평가를 받고 있다는 소식이 전해졌습니다.",
+    "reasonFlow": "헬스케어 업종 ETF인 XLV는 최근 5거래일 동안 2.38% 상승했으나 거래량은 14.76% 감소하는 흐름을 나타냈습니다.",
+    "buyWindow": "23:30~00:30",
+    "sellWindow": "01:30~02:30",
+    "news": [
+      {
+        "headline": "Dexcom Announces Expanded Access to Glucose Biosensing Across Asia Pacific at ATTD-Asia 2026",
+        "summary": "KYOTO, Japan, December 08, 2026--DexCom, Inc. (NASDAQ:DXCM), the global leader in glucose biosensing, today announced a series of product launches that will expand access to continuous glucose monitoring (CGM) across the Asia Pacific (APAC) region. Dexcom will present new findings that showcase the benefits of its CGM technology for people with all types of diabetes at the 3rd Asian Conference on Innovative Therapies and New Technologies for Diabetes Prevention and Management (ATTD-Asia) in Kyot",
+        "headlineKo": "덱스컴, ATTD-Asia 2026서 아시아·태평양 전역 연속혈당측정기 공급 확대 발표",
+        "summaryKo": "덱스컴은 일본 교토에서 열린 학술대회에서 아시아·태평양 전역으로 연속혈당측정기 공급을 확대하는 신제품 출시 계획을 발표했습니다. 아울러 모든 유형의 당뇨병 환자에게 자사 기술이 제공하는 이점을 입증한 연구 결과를 함께 공개할 예정입니다.",
+        "url": "https://finnhub.io/api/news?id=4defc464484425ffc887f7ab6d8851fb5c331ca156b89210c04452febbaa7d36",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-08T23:00:00.000Z"
+      },
+      {
+        "headline": "How Is DexCom's Stock Performance Compared to Other Healthcare Stocks",
+        "summary": "DexCom has underperformed other healthcare stocks over the past year, yet analysts remain highly bullish on the stock.",
+        "headlineKo": "덱스컴 주가, 다른 헬스케어 종목 대비 부진한가",
+        "summaryKo": "덱스컴은 지난 1년간 다른 헬스케어 종목 대비 부진한 흐름을 보였으나, 전문가들은 여전히 주가 전망을 매우 낙관하고 있습니다.",
+        "url": "https://finnhub.io/api/news?id=d03b352a20c57229fd1585a6b6456df4354af877fd5e103741837d6410e53c3b",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-08T10:31:00.000Z"
+      },
+      {
+        "headline": "S&P 500 Top Movers: Today's US Session Gainers and Losers",
+        "summary": "S&P 500 top movers for today's US session, featuring COIN as the largest gainer at 7.17% and SNDK as the steepest loser at 11.8%.",
+        "headlineKo": "오늘 미 증시 S&P 500 등락 상하위 종목",
+        "summaryKo": "오늘 미국 정규장에서 코인베이스(COIN)가 7.17% 상승하며 최대 상승폭을 기록한 반면, 샌디스크(SNDK)는 11.8% 하락해 가장 큰 낙폭을 보였습니다.",
+        "url": "https://finnhub.io/api/news?id=b12773636dca0662a33e9a9cacc9202545ea67c2b354ae2dd4487c345dad0173",
+        "source": "ChartMill",
+        "publishedAt": "2026-12-07T20:05:52.000Z"
+      },
+      {
+        "headline": "S&P 500 Top Movers: Gainers and Losers for Dec. 7, 2026",
+        "summary": "S&P 500 top movers for Dec. 7, 2026: COIN led gainers at 6.71%, while SNDK fell 11.77% and TSLA dropped 10.73% in the US session.",
+        "headlineKo": "2026년 12월 7일 미 증시 S&P 500 등락 상하위 종목",
+        "summaryKo": "2026년 12월 7일 미국 정규장에서 코인베이스(COIN)가 6.71% 오르며 상승세를 주도했고, 샌디스크(SNDK)는 11.77%, 테슬라(TSLA)는 10.73% 급락했습니다.",
+        "url": "https://finnhub.io/api/news?id=742d6e5ea5144ce77f45231cd00d715fb2fff87154db1bc5f96778aaa76d20fd",
+        "source": "ChartMill",
+        "publishedAt": "2026-12-07T17:35:52.000Z"
+      }
+    ]
+  }
+}

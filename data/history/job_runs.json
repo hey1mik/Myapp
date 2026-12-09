@@ -34,5 +34,11 @@
     "finishedAt": "2026-12-09T06:05:43.093Z",
     "status": "success",
     "message": "2026-12-09 추천 생성: ROST, NVDA, MSTR, INTU, NBIS. 뉴스 번역 25건."
+  },
+  {
+    "startedAt": "2026-12-09T06:21:59.890Z",
+    "finishedAt": "2026-12-09T06:25:47.387Z",
+    "status": "success",
+    "message": "2026-12-09 추천 생성: ROST, NVDA, INTU, MSTR, ARM. 뉴스 번역 29건."
   }
 ]
