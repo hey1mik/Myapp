@@ -1,1 +1,8 @@
-[]
+[
+  {
+    "startedAt": "2026-12-09T04:44:33.511Z",
+    "finishedAt": "2026-12-09T04:44:36.004Z",
+    "status": "success",
+    "message": "2026-12-09 추천 생성: ROST, NVDA, MSTR, NBIS, SNDK (AI 근거 생성 실패, 규칙 기반 대체)."
+  }
+]
