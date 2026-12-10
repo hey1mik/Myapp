@@ -192,7 +192,14 @@
           "publishedAt": "2026-12-07T16:05:33.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-09",
+        "open": 194,
+        "close": 194.99,
+        "returnPct": 0.51,
+        "isHit": false,
+        "judgedAt": "2026-12-10T09:53:07.950Z"
+      }
     },
     {
       "rank": 2,
@@ -298,7 +305,14 @@
           "publishedAt": "2026-12-09T04:21:08.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-09",
+        "open": 129.96,
+        "close": 132.82,
+        "returnPct": 2.2,
+        "isHit": true,
+        "judgedAt": "2026-12-10T09:53:07.950Z"
+      }
     },
     {
       "rank": 3,
@@ -404,7 +418,14 @@
           "publishedAt": "2026-12-08T17:27:01.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-09",
+        "open": 285.26,
+        "close": 284.44,
+        "returnPct": -0.29,
+        "isHit": false,
+        "judgedAt": "2026-12-10T09:53:07.950Z"
+      }
     },
     {
       "rank": 4,
@@ -510,7 +531,14 @@
           "publishedAt": "2026-12-08T20:20:34.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-09",
+        "open": 67.63,
+        "close": 70.1,
+        "returnPct": 3.65,
+        "isHit": true,
+        "judgedAt": "2026-12-10T09:53:07.950Z"
+      }
     },
     {
       "rank": 5,
@@ -616,7 +644,14 @@
           "publishedAt": "2026-12-07T19:44:15.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-09",
+        "open": 152.61,
+        "close": 161.14,
+        "returnPct": 5.59,
+        "isHit": true,
+        "judgedAt": "2026-12-10T09:53:07.950Z"
+      }
     }
   ],
   "topPickReason": "ROST는 우선 그룹 1 종목 중 유일하게 7일 연속 하락하여 RSI14가 29.4로 깊은 과매도에 도달했습니다. 거래량 비율이 0.59배에 불과하고 회계 보고서 지연 리스크가 있는 NVDA에 비해 1.11배의 안정적인 거래량을 동반하고 있습니다. 또한 극단적 변동성에 노출된 MSTR이나 추가 하락 압력을 받는 다른 기술주 대비 데이트레이딩 반등 탄력을 노리기에 가장 유리합니다.",

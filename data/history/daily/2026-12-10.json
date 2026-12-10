@@ -1,0 +1,693 @@
+{
+  "recDate": "2026-12-10",
+  "sessionDate": "2026-12-09",
+  "generatedAt": "2026-12-10T09:55:24.760Z",
+  "aiStatus": "failed",
+  "market": {
+    "regime": "down",
+    "qqqClose": 653.69,
+    "qqqMa20": 656.64
+  },
+  "sectorFlows": [
+    {
+      "etf": "XLK",
+      "sectorName": "기술",
+      "ret5dPct": -1.95,
+      "volumeChangePct": -28.97,
+      "inflow": false
+    },
+    {
+      "etf": "XLC",
+      "sectorName": "커뮤니케이션",
+      "ret5dPct": 0.7,
+      "volumeChangePct": -10.98,
+      "inflow": false
+    },
+    {
+      "etf": "XLY",
+      "sectorName": "경기소비재",
+      "ret5dPct": -3.83,
+      "volumeChangePct": -23.6,
+      "inflow": false
+    },
+    {
+      "etf": "XLP",
+      "sectorName": "필수소비재",
+      "ret5dPct": -0.31,
+      "volumeChangePct": -35.45,
+      "inflow": false
+    },
+    {
+      "etf": "XLV",
+      "sectorName": "헬스케어",
+      "ret5dPct": -0.02,
+      "volumeChangePct": -18.77,
+      "inflow": false
+    },
+    {
+      "etf": "XLI",
+      "sectorName": "산업재",
+      "ret5dPct": -1.35,
+      "volumeChangePct": -8.76,
+      "inflow": false
+    },
+    {
+      "etf": "XLE",
+      "sectorName": "에너지",
+      "ret5dPct": -1.29,
+      "volumeChangePct": -35.59,
+      "inflow": false
+    },
+    {
+      "etf": "XLF",
+      "sectorName": "금융",
+      "ret5dPct": -1.77,
+      "volumeChangePct": -12.09,
+      "inflow": false
+    },
+    {
+      "etf": "XLB",
+      "sectorName": "소재",
+      "ret5dPct": 0.43,
+      "volumeChangePct": -0.5,
+      "inflow": false
+    },
+    {
+      "etf": "XLU",
+      "sectorName": "유틸리티",
+      "ret5dPct": -1.75,
+      "volumeChangePct": -10.79,
+      "inflow": false
+    },
+    {
+      "etf": "XLRE",
+      "sectorName": "부동산",
+      "ret5dPct": 0.94,
+      "volumeChangePct": -16.5,
+      "inflow": false
+    }
+  ],
+  "picks": [
+    {
+      "rank": 1,
+      "ticker": "PEP",
+      "name": "PepsiCo",
+      "sectorEtf": "XLP",
+      "prevClose": 136.46,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 5,
+      "streakReturnPct": -3.47,
+      "drawdownPct": 6.81,
+      "rsi": 41.2,
+      "volumeRatio": 0.72,
+      "signalMet": false,
+      "reasonChart": "5일 연속 하락, 20일 고점 대비 6.8% 하락, RSI 41",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "04:30~05:30",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.013
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.036
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.002
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.029
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.055
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.071
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.034
+        }
+      ],
+      "news": [
+        {
+          "headline": "A 70-Year-Old With $1,000,000 in PepsiCo, STAG Industrial and McCormick Collects $3,566 a Month in Dividends. How Safe Is Each Check?",
+          "summary": "Key TakeawaysA hypothetical $1,000,000 split evenly across PepsiCo, STAG Industrial and McCormick pays about $42,800 a year in dividends at today’s prices, or $3,566 a month. McCormick’s dividend took 55% of its free cash flow over the last twelve months, and STAG Industrial’s took 69% of its AFFO in fiscal 2025.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=c3bb80deb1e17c116f9252717c139e3d7e0f780da45bc6e3776a95ae7c801235",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T23:35:58.000Z"
+        },
+        {
+          "headline": "PepsiCo Stock And 2 Consumer Staples Picks For Higher Rates",
+          "summary": "Interest rates are climbing, inflation is easing only gradually, and the Fed is signaling higher for longer, which puts every cash flow under a harsher spotlight. That kind of backdrop often pushes investors to rethink what feels comfortable in a portfolio. This article walks through three consumer staples stocks from a defensive screener that appear closely exposed to the latest Fed move and explains how that exposure could matter for you. The three stocks profiled below are simply an...",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=81680582b5a7c205dd72be475a4ba84ee282cec8f1792d900e3147a425eab669",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T21:12:04.000Z"
+        },
+        {
+          "headline": "PepsiCo overhauls U.S. leadership and halts supply chain integration - CNBC",
+          "summary": "Investing.com -- PepsiCo Inc (NASDAQ:PEP) is overhauling its U.S. executive leadership and halting plans to integrate its North American food and beverage supply chains as the consumer staples giant works to stabilize its domestic business. The strategic pivot underscores the operational challenges facing the company as persistent inflation continues to weigh on consumer demand across its core snack and drink portfolios.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=862ee31f433452665c5aad62ba789ce5fcb7e93bfa059c6e0be8721051d50547",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T18:44:41.000Z"
+        },
+        {
+          "headline": "Leading Belgian Non-Alcoholic Elixir Company Opius Announces $3.3 Million Equity Financing Round Led by Albert Baladi",
+          "summary": "MIAMI & GHENT, Belgium, December 09, 2026--Belgian 0.0% elixir brand Opius, now in 14 countries, raises $3.3M seed round led by Albert Baladi and Wim Destoop to accelerate U.S. + UK expansion.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=03dcb97115564f0907876373a88023be60e08584c21596298118c4f9ec443a95",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T16:01:00.000Z"
+        },
+        {
+          "headline": "Campbell’s Earnings Show Its Snack Problem Goes Beyond Falling Goldfish Sales",
+          "summary": "Campbell’s beats Wall Street’s earnings expectations and reaffirms its fiscal-year outlook even as operating profit from its snacks division plunges 60%.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=167d37eb2f9ada0095330bc0e18a9e0207f737ad7f519453779ae5533e570b05",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T14:20:00.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 2,
+      "ticker": "SBUX",
+      "name": "Starbucks",
+      "sectorEtf": "XLY",
+      "prevClose": 108.08,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 5,
+      "streakReturnPct": -1.75,
+      "drawdownPct": 1.75,
+      "rsi": 54.1,
+      "volumeRatio": 0.78,
+      "signalMet": false,
+      "reasonChart": "5일 연속 하락, 20일 고점 대비 1.8% 하락, RSI 54",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.031
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.015
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.021
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.113
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.001
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.034
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.062
+        }
+      ],
+      "news": [
+        {
+          "headline": "Rivian (RIVN) Unveils Driverless Rideshare Vehicle And New In Car AI Features",
+          "summary": "Rivian Automotive (NasdaqGS:RIVN) used its recent Autonomy & AI Day to showcase new self driving and software initiatives. The company introduced supervised Point to Point driving features for Autonomy+ subscribers, expanding its subscription based autonomy offering. Management previewed D2, a purpose built driverless rideshare vehicle planned with Uber, alongside in vehicle Starbucks and GPT Live integrations. Rivian's D2 robotaxi plans and new AI partnerships matter, but investors need a...",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=3f9aa3cb8bf4a811f9c7a505d4a3f5a904aa7ea30c1be6a8502b171b7c50209e",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-10T04:29:52.000Z"
+        },
+        {
+          "headline": "Starbucks rival coffee franchisee enters Chapter 11 bankruptcy",
+          "summary": "Sweetwaters Coffee & Tea franchisee hasn’t recovered from the Covid-19 downturn.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=d8d33a6505d50297681d2014921ca00ba0421654b8870748c5f32b36fd94f440",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-10T04:12:00.000Z"
+        },
+        {
+          "headline": "Starbucks (SBUX), The Latest Update Raises A Bigger Question",
+          "summary": "Recent performance at Starbucks (SBUX) has been shaped by a mix of strong share returns and steady operating progress, highlighted by five consecutive quarters of global same store sales growth through the September period. At a share price of US$108.55, Starbucks has eased slightly over the past week but still carries a 30 day share price return of about 3% and an 8.5% gain over 90 days, while the 1 year total shareholder return of roughly 35% points to momentum that has built rather than...",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=3322bc974ed45b3aa44124bd3e84e1f4e29fb4ef1d1cfe9406c8ff1e229d1b48",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T19:09:04.000Z"
+        },
+        {
+          "headline": "Rivian Advances Autonomy+ with Point to Point, Reveals Driverless Rideshare Vehicle, Enhanced Rivian Intelligence and Expanded Hardware Capabilities at 2026 Autonomy & AI Day",
+          "summary": "PALO ALTO, Calif., December 09, 2026--Today American automotive and technology company Rivian (NASDAQ: RIVN) demonstrated the enormous potential of its vertically integrated technology stack, introducing Point to Point driving for Autonomy+ subscribers, a driverless vehicle built for rideshare, new capabilities for its purpose-built silicon, and a massively upgraded Rivian Intelligence platform. At Rivian’s Palo Alto offices today, the announcements spotlight a new vision for the future of mobil",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=79b600dc9e189877218f08b43619889108af075b439cecef5587ecb4aa38d6c4",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T18:15:00.000Z"
+        },
+        {
+          "headline": "Starbucks Stock Just Hit a 20-Month High. Is Wall Street Getting Ahead of Itself?",
+          "summary": "The coffee giant’s turnaround is working, but the stock now prices in a lot of good news.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=22dfa739393b58a0de1a342c292f580608476c7f5b2ddf3278f2b72ce69f9a41",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T17:44:01.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 3,
+      "ticker": "MSTR",
+      "name": "MicroStrategy",
+      "sectorEtf": "XLK",
+      "prevClose": 70.1,
+      "priorityGroup": 2,
+      "streakType": "up",
+      "streakDays": 1,
+      "streakReturnPct": 8.85,
+      "drawdownPct": 42.71,
+      "rsi": 32.3,
+      "volumeRatio": 1.47,
+      "signalMet": true,
+      "reasonChart": "1일 연속 상승, 20일 고점 대비 42.7% 하락, RSI 32",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "04:30~05:30",
+      "sellWindow": "00:30~01:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.152
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.005
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.207
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.216
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.325
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.413
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.392
+        }
+      ],
+      "news": [
+        {
+          "headline": "BTC, COIN, MSTR, ASST, HOOD Jump: Google Research Says Bitcoin Quantum Threat Requires 13 Machines Yet To Be Developed",
+          "summary": "RResearchers said in a report that it would take 13 quantum computers operating simultaneously and powered by technology yet to be developed to crack a single Bitcoin private key in about 21 seconds.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=f1a007cfb588f4dd094ab246a6e8f3905fbf01963656d1529ae5ad6264ead37d",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-10T01:26:52.000Z"
+        },
+        {
+          "headline": "Top Research Reports for ASML, AbbVie & Tencent",
+          "summary": "New research reports on ASML, AbbVie and Tencent highlight AI-driven demand, promising drug portfolios and profitability challenges shaping their growth outlooks.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=ba5ffd32efce5c7712f360413220007d1796a81863b5d8ec521be225e840dfaf",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T21:55:00.000Z"
+        },
+        {
+          "headline": "Michael Burry Called Bitcoin ‘Rat Poison.’ A 60-Year-Old Who Bought 1,000 Strategy Shares at $59 Just Watched It Jump 8% Anyway. Here’s How Much His Gain Has Grown",
+          "summary": "Michael Burry called Bitcoin rat poison, then Bitcoin and its biggest corporate backer bounced within a day. A five-year Strategy holder watched his paper gain double, but one year-old buyer sits on a deep loss. Who is really exposed here?",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=305306f5ccda4337072dab83fbfdef9e4a933545f732504be556362fed64c61d",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T17:58:07.000Z"
+        },
+        {
+          "headline": "Stock Market Today: Nasdaq Leads Charge As Fed Decision, Warsh Comments Loom; AI Stock Surges (Live Coverage)",
+          "summary": "The Dow Jones index wavers Wednesday ahead of the Fed's rate decision and Warsh's comments. Nvidia's 10-Q report is due today.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=b032fd067dcdbb0c6544f600b9d2a7e935f746dd69ad9ef737650d1b9736991a",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T17:50:02.000Z"
+        },
+        {
+          "headline": "Google says 13 quantum computers could break a bitcoin key in 21 seconds — the trick is when those machines will exist",
+          "summary": "If you own bitcoin, here's how far away the quantum threat really is.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=fd1b11c5b0356537ea0df3bd73b29c5e24a641402d2895646f7907a63248d8ce",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T16:59:04.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 4,
+      "ticker": "ADBE",
+      "name": "Adobe",
+      "sectorEtf": "XLK",
+      "prevClose": 208.1,
+      "priorityGroup": 3,
+      "streakType": "down",
+      "streakDays": 1,
+      "streakReturnPct": -5.66,
+      "drawdownPct": 15.41,
+      "rsi": 32.8,
+      "volumeRatio": 3.27,
+      "signalMet": false,
+      "reasonChart": "1일 연속 하락, 20일 고점 대비 15.4% 하락, RSI 33",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "04:30~05:30",
+      "sellWindow": "01:30~02:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.041
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.011
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.008
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.066
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.061
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.127
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.087
+        }
+      ],
+      "news": [
+        {
+          "headline": "Stock Market Today: Hawkish Fed Hike Meets a Blowout Broadcom Quarter (AVGO)",
+          "summary": "The Fed raised rates to 4–4.25% and penciled in two more hikes for 2027, yet stocks barely flinched. Broadcom lifted its AI chip outlook to $125B, Nvidia filed its 10-Q just in time, TSMC's growth accelerated and Adobe fell on soft guidance.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=a930eebd9f63d449b4c2757225e3d74f0c4e64954d0d868c4764a15942f5422d",
+          "source": "ChartMill",
+          "publishedAt": "2026-12-10T08:20:28.000Z"
+        },
+        {
+          "headline": "AI Is Both Headwind And Catalyst: Adobe CEO Pushes Back On AI-Led Disruption After Dull Outlook — But This Analyst Feels Otherwise",
+          "summary": "Adobe’s fiscal 2027 revenue forecast was $1 billion short of analysts’ consensus view.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=654e6342b1f43971844edbb9a690a71a4d78d9ab7ac7700c3999557bd4c6caf8",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-10T05:56:45.000Z"
+        },
+        {
+          "headline": "Michael Burry Says Adobe’s Weak Revenue Outlook Is ‘Feeding The Doom Loop’ – But Sees A ‘Competitive Advantage In All That Complexity’",
+          "summary": "Michael Burry defended Adobe’s results despite weak guidance, saying its business could remain resilient against AI competition.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=3a0b271fdcea179a94acf61f431cd6f7830c1e3a42de0e802c26cb6f95ecd84b",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-10T04:40:39.000Z"
+        },
+        {
+          "headline": "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus",
+          "summary": "The Federal Open Market Committee (FOMC) unanimously voted 12–0 to hike benchmark interest rates by 25 basis points, citing elevated inflation and a strong job market.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=5cc6310d164316f0f83c2319d7e08556597c807718c715c659581d8d3206706d",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-10T04:24:57.000Z"
+        },
+        {
+          "headline": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+          "summary": "The Fed signaled more rate hikes but stocks erased losses. Nvidia filed its 10-Q late and Broadcom reported earnings.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=82be345fd6f7ebb3d41352983ddd38481f6ff453251d938a75f6b6ebc99a090e",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-10T01:51:12.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 5,
+      "ticker": "ROST",
+      "name": "Ross Stores",
+      "sectorEtf": "XLY",
+      "prevClose": 194.99,
+      "priorityGroup": 3,
+      "streakType": "up",
+      "streakDays": 1,
+      "streakReturnPct": 0.16,
+      "drawdownPct": 19.18,
+      "rsi": 29.9,
+      "volumeRatio": 0.98,
+      "signalMet": false,
+      "reasonChart": "1일 연속 상승, 20일 고점 대비 19.2% 하락, RSI 30",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "04:30~05:30",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.38
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.354
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.243
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.207
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.339
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.453
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.451
+        }
+      ],
+      "news": [
+        {
+          "headline": "Dollar Tree vs. Ross Stores: Which Retail Stock Has the Edge?",
+          "summary": "DLTR and ROST are gaining traction in discount retail, with stock momentum, valuation and earnings prospects shaping their investment appeal.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=c3f33886c7ccf965694d94ac77eb9c0d1997bc7ae9818e440d4940a26f03671a",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T17:56:00.000Z"
+        },
+        {
+          "headline": "Is Ross Stores Stock Outperforming the S&P 500?",
+          "summary": "Ross Stores has significantly outpaced the broader market over the past year, while analysts remain strongly optimistic about its prospects.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=220e10ce3e869d75a23bf4353384c385ff3359a87ceb9884d329b0537fbd47f8",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T15:30:56.000Z"
+        },
+        {
+          "headline": "TJX's HomeGoods Outperforms Marmaxx: What's Driving the Momentum?",
+          "summary": "TJX's HomeGoods outpaces Marmaxx in comparable sales growth and profitability, fueled by stronger customer activity, tariff savings and favorable markdown timing.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=8a8ddcf8703d5c9fac931df578701e362d6b39e4fb8e16871927ffa135aa2112",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T13:44:00.000Z"
+        },
+        {
+          "headline": "Five Below: I Expect Increased Revenue And Gross Profit Percentages Through The Holidays",
+          "summary": null,
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=73e423f82a1cf4f3d1d96519b1d83d1bf77ecc542f746d97d2041665d678e5f2",
+          "source": "SeekingAlpha",
+          "publishedAt": "2026-12-08T01:33:37.000Z"
+        },
+        {
+          "headline": "Wells Fargo Maintains Equal-Weight on Ross Stores, Lowers Price Target to $210",
+          "summary": "Wells Fargo  analyst Ike Boruchow   maintains Ross Stores (NASDAQ:ROST) with a Equal-Weight and lowers the price target from $215 to $210.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=cd1beac2a66d4ab2ed45fdc6ea80bbd7cad2e0b38187e97d8944240ba30e8d79",
+          "source": "Benzinga",
+          "publishedAt": "2026-12-07T16:05:33.000Z"
+        }
+      ],
+      "result": null
+    }
+  ],
+  "topPickReason": null,
+  "sectorBonus": {
+    "etf": "XLC",
+    "sectorName": "커뮤니케이션",
+    "ret5dPct": 0.7,
+    "volumeChangePct": -10.98,
+    "inflow": false,
+    "ticker": "NFLX",
+    "name": "Netflix",
+    "prevClose": 59.94,
+    "streakType": "up",
+    "streakDays": 3,
+    "streakReturnPct": 3.38,
+    "rsi": 44.2,
+    "volumeRatio": 0.74,
+    "reason": "3일 연속 상승(+3.4%), RSI 44, 거래량 0.74배",
+    "summary": null,
+    "why": null,
+    "reasonChart": null,
+    "reasonNews": null,
+    "reasonFlow": null,
+    "buyWindow": "04:30~05:30",
+    "sellWindow": "23:30~00:30",
+    "news": [
+      {
+        "headline": "Bill Ackman Recently Bought Netflix (NFLX) Stock. Should You?",
+        "summary": "Netflix stock has grown like gangbusters in the past, but the past few years have been very volatile.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=3e16577da89280097e12723637a9c6ce66a9ecadf899b61ea349c7e7eca3e63e",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-10T05:50:02.000Z"
+      },
+      {
+        "headline": "Netflix CEO sees massive opportunity for growth, profits",
+        "summary": "The streaming giant expects continued subscriber and revenue growth, alongside expanding profitability.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=771e1c1c37d6501cde7aa3d00f3e3e1026c73c71a0ddc75f58982bf67c0166b1",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-10T03:03:00.000Z"
+      },
+      {
+        "headline": "Netflix Trades at 17x Forward Earnings. Is It a Buy Before 2027?",
+        "summary": "Key TakeawaysNetflix trades at 17x forward earnings and 16x the $3. 77 a share analysts expect for 2027, just above its lowest quarter-end multiple since 2014.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=0384f4305636efb0e7bee132967bc660c93f6fd365b25fc8f965546d2c90cf06",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-09T19:15:59.000Z"
+      },
+      {
+        "headline": "Most Active S&P 500 Stocks Today: INTC, BAC and T Lead Volume",
+        "summary": "S&P 500 most active stocks today include INTC, BAC, T, F, SMCI, UBER, RKT, ORCL, CSCO and NFLX, with volume versus 50-day averages and price moves.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=be442ae1a0233555d23da9ef4891ac7d76067dd04cfc83f885082917b8a21c32",
+        "source": "ChartMill",
+        "publishedAt": "2026-12-09T19:05:53.000Z"
+      },
+      {
+        "headline": "Is Netflix Stock Riskier Than It Looks?",
+        "summary": "Netflix stock closed on Tuesday about 45% below its mid-April high. The business is still growing and still profitable, but on its October 20 call management said one of the main sources of its future growth is running behind plan. For an owner, the question is what that problem is and how much of the business it could touch.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=c058e36b57612fbdca2b2fdb952ec179ba093599d9719ad53cd4198a7ce285c7",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-09T18:44:49.000Z"
+      }
+    ]
+  }
+}
