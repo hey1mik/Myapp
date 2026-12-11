@@ -46,5 +46,11 @@
     "finishedAt": "2026-12-10T09:55:24.761Z",
     "status": "success",
     "message": "2026-12-10 추천 생성: PEP, SBUX, MSTR, ADBE, ROST (AI 근거 생성 실패, 규칙 기반 대체). [AI 실패: AI 추천 HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. / 번외편 근거 실패: 번외편 근거 HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. / 번역 실패: 뉴스 번역 HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.] 적중 판정 5건."
+  },
+  {
+    "startedAt": "2026-12-11T11:02:40.903Z",
+    "finishedAt": "2026-12-11T11:04:57.109Z",
+    "status": "success",
+    "message": "2026-12-11 추천 생성: TSLA, CSX, PEP, XEL, SBUX (AI 근거 생성 실패, 규칙 기반 대체). [AI 실패: AI 추천 HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. / 번외편 근거 실패: 번외편 근거 HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. / 번역 실패: 뉴스 번역 HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.] 적중 판정 5건."
   }
 ]

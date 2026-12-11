@@ -1,0 +1,684 @@
+{
+  "recDate": "2026-12-11",
+  "sessionDate": "2026-12-10",
+  "generatedAt": "2026-12-11T11:04:57.108Z",
+  "aiStatus": "failed",
+  "market": {
+    "regime": "down",
+    "qqqClose": 632.6,
+    "qqqMa20": 653.75
+  },
+  "sectorFlows": [
+    {
+      "etf": "XLK",
+      "sectorName": "기술",
+      "ret5dPct": -7.71,
+      "volumeChangePct": -23.32,
+      "inflow": false
+    },
+    {
+      "etf": "XLC",
+      "sectorName": "커뮤니케이션",
+      "ret5dPct": 0.83,
+      "volumeChangePct": 1.06,
+      "inflow": true
+    },
+    {
+      "etf": "XLY",
+      "sectorName": "경기소비재",
+      "ret5dPct": -5.31,
+      "volumeChangePct": -13.4,
+      "inflow": false
+    },
+    {
+      "etf": "XLP",
+      "sectorName": "필수소비재",
+      "ret5dPct": -1.95,
+      "volumeChangePct": -28.14,
+      "inflow": false
+    },
+    {
+      "etf": "XLV",
+      "sectorName": "헬스케어",
+      "ret5dPct": -1.58,
+      "volumeChangePct": -18.88,
+      "inflow": false
+    },
+    {
+      "etf": "XLI",
+      "sectorName": "산업재",
+      "ret5dPct": -5.71,
+      "volumeChangePct": 5.69,
+      "inflow": false
+    },
+    {
+      "etf": "XLE",
+      "sectorName": "에너지",
+      "ret5dPct": -1.66,
+      "volumeChangePct": -25.87,
+      "inflow": false
+    },
+    {
+      "etf": "XLF",
+      "sectorName": "금융",
+      "ret5dPct": -3.41,
+      "volumeChangePct": -4.54,
+      "inflow": false
+    },
+    {
+      "etf": "XLB",
+      "sectorName": "소재",
+      "ret5dPct": -4.69,
+      "volumeChangePct": 18.94,
+      "inflow": false
+    },
+    {
+      "etf": "XLU",
+      "sectorName": "유틸리티",
+      "ret5dPct": -3.96,
+      "volumeChangePct": -6.41,
+      "inflow": false
+    },
+    {
+      "etf": "XLRE",
+      "sectorName": "부동산",
+      "ret5dPct": -1.18,
+      "volumeChangePct": -9.15,
+      "inflow": false
+    }
+  ],
+  "picks": [
+    {
+      "rank": 1,
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "sectorEtf": "XLY",
+      "prevClose": 347.87,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 5,
+      "streakReturnPct": -18.1,
+      "drawdownPct": 18.1,
+      "rsi": 38,
+      "volumeRatio": 0.94,
+      "signalMet": false,
+      "reasonChart": "5일 연속 하락, 20일 고점 대비 18.1% 하락, RSI 38",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "23:30~00:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.091
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.069
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.001
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.011
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.065
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.059
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.072
+        }
+      ],
+      "news": [
+        {
+          "headline": "Rivian and Tesla Are Gaining Ground. Lucid Is Going in the Wrong Direction.",
+          "summary": "Glancing at November sales estimates, Lucid appears stuck in reverse, and the data might even be worse than it looks.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=a93dcb2ae278f7a91e680615aff3d97f77b7fb10764876043c6ce4b8dbbb1801",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-11T09:50:01.000Z"
+        },
+        {
+          "headline": "Market Chatter: Europeans Split on Tesla's Self-Driving Software Ahead of EU Vote",
+          "summary": "About 52% of Europeans surveyed support allowing Tesla's (TSLA) full self-driving software across Eu",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=080d84b07b9ce4a04919b0531afb5d431bb95a114191d35209f2df835a826333",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-11T09:30:17.000Z"
+        },
+        {
+          "headline": "SpaceX and Tesla Call Off Merger. This is the Stock I'd Want to Own Now (the Answer Might Surprise You)",
+          "summary": "In a securities filing, Tesla reported that the special committees of both Tesla and SpaceX were unable to come to terms.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=12018644fea91ae72b8b41fdffe2d3f0b86019fea6ff4a45e8d19f780ec3ae92",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-11T09:26:01.000Z"
+        },
+        {
+          "headline": "SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally",
+          "summary": "SpaceX won a permit for a $50 billion AI campus, while Planet Labs announced its biggest contract yet and still gave back its lead after earnings.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=57d6d76e22fe8ca4a73e9823527e5d7a91756aee2e3d915cbf066976f042d277",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-11T04:17:55.000Z"
+        },
+        {
+          "headline": "As the Tesla-SpaceX Merger Talks End, Only One of the Stocks Is a Buy",
+          "summary": "SpaceX stock looks like the much better buy right now.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=3dc3aeba7dbe45bc39466418a9eacd04e72e7df872797c9f3808b95801b7131c",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-11T03:21:02.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 2,
+      "ticker": "CSX",
+      "name": "CSX",
+      "sectorEtf": "XLI",
+      "prevClose": 48.21,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 5,
+      "streakReturnPct": -8.49,
+      "drawdownPct": 8.49,
+      "rsi": 35.9,
+      "volumeRatio": 1.23,
+      "signalMet": false,
+      "reasonChart": "5일 연속 하락, 20일 고점 대비 8.5% 하락, RSI 36",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.186
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.121
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.052
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.004
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.025
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.053
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.084
+        }
+      ],
+      "news": [
+        {
+          "headline": "Deutsche Bank downgrades 2 transportation stocks ahead of 2027",
+          "summary": "Investing.com -- Deutsche Bank downgraded CSX and XPO to Hold from Buy, saying 2027 will favor stock selection over a broad call on the transportation sector.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=3bbac337a98374b108563f935692582ed218d21abf9f82ef6b4f50e3819bb9ba",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-10T14:39:48.000Z"
+        },
+        {
+          "headline": "Why You Should See CSX Stock Differently Now?",
+          "summary": "If you own CSX stock, you are paying about 26 times the railroad's earnings over the past year, against about 22 times for the S&P 500. At that price you want to know what you are buying, and what CSX's managers talk about has changed. Through 2025 they talked about getting the railroad running properly again. On the October 2026 call they talked up productivity. Is that change good news for you.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=6d36bac2e68abf3de8098d903b699a94ce3c8047e9655307fe651f68b7248c11",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T12:50:54.000Z"
+        },
+        {
+          "headline": "Jefferies cuts CSX, Canadian Pacific Kansas City to Hold, upgrades Landstar",
+          "summary": "Investing.com -- Jefferies downgraded CSX and Canadian Pacific Kansas City to Hold and upgraded Landstar System to Buy in its 2027 transportation and logistics outlook note, telling investors it expects stock selection to matter more as the freight recovery continues.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=2b4f7a26cc78b3dfb55880fa384c1194d6484c1d1be38cec2b2f7db7f396069d",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-08T16:32:25.000Z"
+        },
+        {
+          "headline": "This Keysight Analyst Is No Longer Bullish; Here Are Top 5 Downgrades For Tuesday",
+          "summary": "Analysts downgraded Keysight, Zoetis, Hormel Foods, Chord Energy and CSX, adjusting ratings and/or price targets.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=269d10a9004c8ba3e8a5041a95ab37d380e393ebf43026bd1c5fba99dd92ae95",
+          "source": "Benzinga",
+          "publishedAt": "2026-12-08T09:28:24.000Z"
+        },
+        {
+          "headline": "Guardant Health To Rally Around 39%? Here Are 10 Top Analyst Forecasts For Tuesday",
+          "summary": "Analysts downgraded Keysight, while upgrading Rocket, Elanco and Landstar; price targets rose for Vicore Pharma, Balchem and Navan.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=4ed6a30a1c2f8bf38ad69849da2dfefb01e9261c3b4bd48b5d43be7532b3771d",
+          "source": "Benzinga",
+          "publishedAt": "2026-12-08T09:09:07.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 3,
+      "ticker": "PEP",
+      "name": "PepsiCo",
+      "sectorEtf": "XLP",
+      "prevClose": 134.17,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 6,
+      "streakReturnPct": -5.09,
+      "drawdownPct": 8.37,
+      "rsi": 36.6,
+      "volumeRatio": 1.29,
+      "signalMet": false,
+      "reasonChart": "6일 연속 하락, 20일 고점 대비 8.4% 하락, RSI 37",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "04:30~05:30",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.008
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.04
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.023
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.011
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.055
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.072
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.03
+        }
+      ],
+      "news": [
+        {
+          "headline": "Better Dividend Stock to Buy With $5,000 Before the End of 2026: Altria or PepsiCo?",
+          "summary": "Two iconic high-yield stocks with impressive dividend streaks, but one is facing a fundamental weakness that shouldn't be ignored.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=3ee3baa9bf2c200347b454ac0d1b3729e8d11ca045a95ed8de0f6fafb84b7b82",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-11T01:35:02.000Z"
+        },
+        {
+          "headline": "PepsiCo (PEP) Stock Moves -1.71%: What You Should Know",
+          "summary": "PepsiCo (PEP) reached $134.12 at the closing of the latest trading day, reflecting a -1.71% change compared to its last close.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=b31e3276423d8ec67b2ccd391cd0fb3d8217454e0e4f11bcac4f5932ae06ba34",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-10T21:50:05.000Z"
+        },
+        {
+          "headline": "PepsiCo puts food, beverage supply chain combination on ice",
+          "summary": "North America CEO Ram Krishnan said the complexity and resource strain of a unified distribution model pilot across the two units in Texas outweighed the benefits.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=f3085ac7688ca56e643722438719bf3b42d897f6bee58221afaaca49c32bf95c",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-10T21:30:00.000Z"
+        },
+        {
+          "headline": "Costco Takes Aim at PepsiCo With Bold New Product(edit1)",
+          "summary": "Costco Takes Aim at PepsiCo With Bold New Product",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=174ff677ac0c2d05060a2b39ca13bdb66bb84013a396b5d1525773b2853dfcd0",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-10T18:22:56.000Z"
+        },
+        {
+          "headline": "Why Is PepsiCo (PEP) Replacing U.S. Leaders And Halting A Supply Chain Pilot?",
+          "summary": "PepsiCo (NasdaqGS:PEP) is reshaping its U.S. operations, replacing several divisional leaders as consumer habits and demand patterns evolve. The group has paused a major U.S. supply chain integration pilot and is reassessing how tightly to link production and distribution activities. Management is refocusing the domestic portfolio toward healthier choices and value offerings as shoppers moderate spending on drinks and snacks. The leadership reshuffle and halted supply chain pilot are only...",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=9e407cdb535049504ad96c8f04cfe0d1ab9f480b524d24ff90901d81c635d802",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-10T18:12:16.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 4,
+      "ticker": "XEL",
+      "name": "Xcel Energy",
+      "sectorEtf": "XLU",
+      "prevClose": 77.9,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 5,
+      "streakReturnPct": -5.47,
+      "drawdownPct": 5.47,
+      "rsi": 38.5,
+      "volumeRatio": 1.07,
+      "signalMet": false,
+      "reasonChart": "5일 연속 하락, 20일 고점 대비 5.5% 하락, RSI 38",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.067
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.058
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.021
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.049
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.01
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.002
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.008
+        }
+      ],
+      "news": [
+        {
+          "headline": "A $2.2 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+          "summary": "Key TakeawaysA firm managing $2. 2 billion added to its stakes in Portland General Electric, Xcel Energy and American Electric Power in the third quarter.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=e8106296a0c63c425f9af3700dabf47834b2cc59452d922eb057eb10ceaa81cc",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-10T16:13:24.000Z"
+        },
+        {
+          "headline": "ERH: Data Center Worries And Rising Rates Could Weigh On Fund",
+          "summary": null,
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=d4fefe9d54b92ba16cde687aac89f5bce138efd7f64245bbe965f145fc0df2f2",
+          "source": "SeekingAlpha",
+          "publishedAt": "2026-12-09T14:46:37.000Z"
+        },
+        {
+          "headline": "DNP: 8% Yielding Fund Lost Every Major Battle Over The Last 5 Years (Rating Upgrade)",
+          "summary": null,
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=ad03c54ade0ed904bd52d2da060108e2867916e018e80fca1fff9f9a8ec21826",
+          "source": "SeekingAlpha",
+          "publishedAt": "2026-12-09T12:06:18.000Z"
+        },
+        {
+          "headline": "Keybanc Maintains Overweight on Xcel Energy, Raises Price Target to $88",
+          "summary": "Keybanc  analyst Sophie Karp   maintains Xcel Energy (NASDAQ:XEL) with a Overweight and raises the price target from $87 to $88.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=e75b64a851a79ff8245e0b166a41dacc7e28c9dcc1cc13bc0a0fec842859eb37",
+          "source": "Benzinga",
+          "publishedAt": "2026-12-09T09:39:58.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 5,
+      "ticker": "SBUX",
+      "name": "Starbucks",
+      "sectorEtf": "XLY",
+      "prevClose": 104.19,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 6,
+      "streakReturnPct": -5.29,
+      "drawdownPct": 5.29,
+      "rsi": 42.5,
+      "volumeRatio": 0.94,
+      "signalMet": false,
+      "reasonChart": "6일 연속 하락, 20일 고점 대비 5.3% 하락, RSI 42",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.029
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.019
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.004
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.092
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.027
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.051
+        }
+      ],
+      "news": [
+        {
+          "headline": "Bear of the Day: Dutch Bros (BROS)",
+          "summary": "Despite being one of the fastest-growing coffee chains in the U.S., Dutch Bros has fallen out of favor with investors.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=297122fe3e50a7d0d2dc241eddac36f9dd4ae17b16744d7c738db9868f8ea4cb",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-11T08:00:00.000Z"
+        },
+        {
+          "headline": "Top 50 High-Quality Dividend Growth Stocks For December 2026",
+          "summary": "The bull case for 50 dividend-growth stocks: all projects at least 10% returns, and 30 appear undervalued; the group trails SCHD since January 2025.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=3bbddccdd3636ba244a3bf482ace73f017ce196fb15892857cddb260a2dde586",
+          "source": "SeekingAlpha",
+          "publishedAt": "2026-12-11T01:05:48.000Z"
+        },
+        {
+          "headline": "Starbucks (SBUX) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+          "summary": "Starbucks (SBUX) reached $104.19 at the closing of the latest trading day, reflecting a -3.6% change compared to its last close.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=9aeb9a0cc05db03c344a363cd9acaae42328b99b01e780a6040a16a1bf08db01",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-10T21:45:04.000Z"
+        },
+        {
+          "headline": "Beerman joins PPG Board of Directors; Smith to retire from the PPG Board",
+          "summary": "PITTSBURGH, December 10, 2026--PPG (NYSE: PPG) today announced that Molly S. Beerman, executive vice president and chief financial officer of Alcoa Corporation, has been elected to join its board of directors, effective Jan. 1, 2027. Beerman will serve on the board's Audit Committee and the Sustainability and Innovation Committee.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=c971f13b8275ceb423819e3d869da5623d78d51ec35b0fd27ccd18a33c864cfe",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-10T21:30:00.000Z"
+        },
+        {
+          "headline": "Investor HumanCo to acquire True Food Kitchen out of bankruptcy",
+          "summary": "No other bidders stepped up to buy the casual-dining chain following its Chapter 11 filing in October.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=30c116213ee10adf44c31245c4d2aad7db8dc8aabb75b5760ae1260b4bf96e31",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-10T17:55:01.000Z"
+        }
+      ],
+      "result": null
+    }
+  ],
+  "topPickReason": null,
+  "sectorBonus": {
+    "etf": "XLC",
+    "sectorName": "커뮤니케이션",
+    "ret5dPct": 0.83,
+    "volumeChangePct": 1.06,
+    "inflow": true,
+    "ticker": "SPCX",
+    "name": "SpaceX",
+    "prevClose": 139.22,
+    "streakType": "up",
+    "streakDays": 3,
+    "streakReturnPct": 8.6,
+    "rsi": 51.6,
+    "volumeRatio": 1,
+    "reason": "3일 연속 상승(+8.6%), RSI 52, 거래량 1배",
+    "summary": null,
+    "why": null,
+    "reasonChart": null,
+    "reasonNews": null,
+    "reasonFlow": null,
+    "buyWindow": "04:30~05:30",
+    "sellWindow": "23:30~00:30",
+    "news": [
+      {
+        "headline": "SpaceX and Tesla Call Off Merger. This is the Stock I'd Want to Own Now (the Answer Might Surprise You)",
+        "summary": "In a securities filing, Tesla reported that the special committees of both Tesla and SpaceX were unable to come to terms.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=12018644fea91ae72b8b41fdffe2d3f0b86019fea6ff4a45e8d19f780ec3ae92",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-11T09:26:01.000Z"
+      },
+      {
+        "headline": "Wall Street Drops 3% on a Hawkish Fed and AI Funding Fears as Birkenstock (BIRK) Loses a Fifth of Its Value",
+        "summary": "US stocks fell about 3% on Thursday as the Fed signaled more hikes, banks slid into a bear market, Nvidia's 10-Q raised fresh questions and a $45 billion data center project was put on hold.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=94430d5dfaffbd100bfb4e51592b56e8e157febd890231bdaa6f0b9be447d028",
+        "source": "ChartMill",
+        "publishedAt": "2026-12-11T08:24:21.000Z"
+      },
+      {
+        "headline": "The unlikely French revival of Dominic Cummings’ satellite empire",
+        "summary": "On Ukraine’s frontline, soldiers operating the country’s arsenal of high-speed interceptor drones noticed something strange.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=2d6429e0d2b6577ad89606cc962071b44e745c75d94102090d617f0cd1f8765b",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-11T06:30:00.000Z"
+      },
+      {
+        "headline": "Anthropic's $1.5 trillion debut raises new retirement concern",
+        "summary": "Financial officials from five states are questioning a major change affecting passive investors.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=aaf8baea04b6bd79a9949276654c09d2b9b611175ae6932b0dff676811aff75b",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-11T04:33:00.000Z"
+      },
+      {
+        "headline": "SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally",
+        "summary": "SpaceX won a permit for a $50 billion AI campus, while Planet Labs announced its biggest contract yet and still gave back its lead after earnings.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=57d6d76e22fe8ca4a73e9823527e5d7a91756aee2e3d915cbf066976f042d277",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-11T04:17:55.000Z"
+      }
+    ]
+  }
+}
