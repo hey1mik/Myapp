@@ -1,0 +1,675 @@
+{
+  "recDate": "2026-12-12",
+  "sessionDate": "2026-12-11",
+  "generatedAt": "2026-12-12T11:24:56.182Z",
+  "aiStatus": "ok",
+  "market": {
+    "regime": "down",
+    "qqqClose": 640.57,
+    "qqqMa20": 651.37
+  },
+  "sectorFlows": [
+    {
+      "etf": "XLK",
+      "sectorName": "기술",
+      "ret5dPct": -2.95,
+      "volumeChangePct": -19.7,
+      "inflow": false
+    },
+    {
+      "etf": "XLC",
+      "sectorName": "커뮤니케이션",
+      "ret5dPct": 2.73,
+      "volumeChangePct": 21.19,
+      "inflow": true
+    },
+    {
+      "etf": "XLY",
+      "sectorName": "경기소비재",
+      "ret5dPct": -3.9,
+      "volumeChangePct": -3.67,
+      "inflow": false
+    },
+    {
+      "etf": "XLP",
+      "sectorName": "필수소비재",
+      "ret5dPct": -3.61,
+      "volumeChangePct": -24,
+      "inflow": false
+    },
+    {
+      "etf": "XLV",
+      "sectorName": "헬스케어",
+      "ret5dPct": -3.19,
+      "volumeChangePct": -15.23,
+      "inflow": false
+    },
+    {
+      "etf": "XLI",
+      "sectorName": "산업재",
+      "ret5dPct": -4.17,
+      "volumeChangePct": 9.35,
+      "inflow": false
+    },
+    {
+      "etf": "XLE",
+      "sectorName": "에너지",
+      "ret5dPct": -6.5,
+      "volumeChangePct": 4.71,
+      "inflow": false
+    },
+    {
+      "etf": "XLF",
+      "sectorName": "금융",
+      "ret5dPct": -3.79,
+      "volumeChangePct": 2.82,
+      "inflow": false
+    },
+    {
+      "etf": "XLB",
+      "sectorName": "소재",
+      "ret5dPct": -5.19,
+      "volumeChangePct": 25.64,
+      "inflow": false
+    },
+    {
+      "etf": "XLU",
+      "sectorName": "유틸리티",
+      "ret5dPct": -5.85,
+      "volumeChangePct": 7.31,
+      "inflow": false
+    },
+    {
+      "etf": "XLRE",
+      "sectorName": "부동산",
+      "ret5dPct": -1.78,
+      "volumeChangePct": 4.74,
+      "inflow": false
+    }
+  ],
+  "picks": [
+    {
+      "rank": 1,
+      "ticker": "XEL",
+      "name": "Xcel Energy",
+      "sectorEtf": "XLU",
+      "prevClose": 75.51,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 6,
+      "streakReturnPct": -8.37,
+      "drawdownPct": 8.37,
+      "rsi": 30.5,
+      "volumeRatio": 1.03,
+      "signalMet": false,
+      "reasonChart": "하락장 속에서 6일 연속 하락하며 누적 8.37% 밀려 RSI14가 30.5까지 내려왔습니다. 과매도권 진입과 함께 직전 거래량 비율 1.03을 기록해 단기 기술적 반등 가능성이 열려 있습니다.",
+      "reasonNews": "데이터센터 계약 확대와 인프라 투자가 2031년까지 성장을 뒷받침할 수 있다는 분석이 전해졌습니다. 또한 지난 분기 47억 9천만 달러 규모 펀드의 지분 추가 매수 소식도 확인됩니다.",
+      "reasonFlow": "유틸리티 섹터 ETF(XLU)는 5일 수익률 -5.85%를 기록하며 자금 유출 상태입니다.",
+      "summary": "6일 연속 하락에 따른 RSI 30.5의 과매도 상태와 장기 인프라 성장성이 돋보이는 단기 반등 후보",
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.086
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.084
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.009
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.012
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.033
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.051
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.067
+        }
+      ],
+      "news": [
+        {
+          "headline": "How Many Shares of Ameren, AEP or Xcel Energy Pay $1,000 a Month in Dividends?",
+          "summary": "Key TakeawaysAt today’s prices, $1,000 a month in dividends takes 4,000 shares of Ameren (about $423,000), 3,093 shares of American Electric Power (about $379,300) or 5,064 shares of Xcel Energy (about $386,200). AEP’s higher yield saves about $43,700 against Ameren, but management expects to grow its dividend roughly 2% a year over the next four or five years.",
+          "headlineKo": "아메렌·AEP·엑셀에너지, 월 배당 1,000달러 받으려면 몇 주 필요할까",
+          "summaryKo": "현재 주가 기준 월 1,000달러 배당을 받으려면 아메렌 4,000주, AEP 3,093주, 엑셀에너지 5,064주가 필요합니다. AEP는 상대적으로 배당수익률이 높아 투자금을 아낄 수 있으나, 향후 수년간 연 2% 안팎의 배당 성장이 예상됩니다.",
+          "url": "https://finnhub.io/api/news?id=34966e66fe2d85518a833f827defad3664d4a8bed63eb0d5c15dddbe77f6db1f",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-11T19:51:37.000Z"
+        },
+        {
+          "headline": "A $4.8 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+          "summary": "Key TakeawaysA fund whose firm manages $4. 79 billion added to its stakes in DT Midstream, Xcel Energy and a third stock in the third quarter, its latest 13F shows.",
+          "headlineKo": "48억달러 규모 펀드가 지난 분기 매수한 배당주 3선",
+          "summaryKo": "47억 9,000만 달러를 굴리는 운용사가 지난 3분기에 DT 미드스트림과 엑셀에너지 등의 지분을 확대한 것으로 나타났습니다.",
+          "url": "https://finnhub.io/api/news?id=9c5d06f5df7aecaef437dafe6543cf98b34e4597de7262a18848ae1d31112665",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-11T16:34:33.000Z"
+        },
+        {
+          "headline": "Can Xcel Energy's Data Center Contracts Accelerate Long-Term Growth?",
+          "summary": "XEL's expanding data center contracts and planned infrastructure investments could support growth through 2031.",
+          "headlineKo": "데이터센터 계약, 엑셀에너지 장기 성장 견인할까",
+          "summaryKo": "엑셀에너지의 데이터센터 계약 확대와 계획된 인프라 투자가 2031년까지의 성장을 뒷받침할 수 있습니다.",
+          "url": "https://finnhub.io/api/news?id=91fd160c1477a780c346bd38e421952bd42a75b53a315cc49e40c92e60c80bdf",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-11T15:49:00.000Z"
+        },
+        {
+          "headline": "Utility Stocks Have Paid Retirees for Decades. What $400,000 Across Five of Them Pays a Month Now",
+          "summary": "Five regulated utilities, $80,000 each, and a paycheck that arrives in lumps instead of every month. Before you count on that income, see which holding carries the biggest catch and how a rival 10% yield compares.",
+          "headlineKo": "퇴직자 지탱해온 유틸리티주, 40만달러 분산 투자 시 월 수익은?",
+          "summaryKo": "5개 규제 유틸리티 종목에 8만 달러씩 분산 투자할 경우 배당이 매달이 아닌 일괄 지급될 수 있습니다. 안정적인 수입을 기대하기 전에 각 종목의 위험 요소와 다른 고수익 대체 자산을 비교해볼 필요가 있습니다.",
+          "url": "https://finnhub.io/api/news?id=c8bc63bfc05ea8113aefb15fe129f8a2afc1473e85048d26b332508959aa47be",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-11T14:47:52.000Z"
+        },
+        {
+          "headline": "Is Duke Energy (DUK) Outperforming Other Utilities Stocks This Year?",
+          "summary": "Here is how Duke Energy (DUK) and Xcel Energy (XEL) have performed compared to their sector so far this year.",
+          "headlineKo": "듀크에너지, 올해 다른 유틸리티 종목 앞서고 있나",
+          "summaryKo": "올해 들어 현재까지 듀크에너지와 엑셀에너지가 속한 유틸리티 섹터 대비 어떤 성과를 기록했는지 비교 분석합니다.",
+          "url": "https://finnhub.io/api/news?id=f6e6ff8f0da49df4497536e591c3989428db8f74bb0f4a6183df5aa9dcd30ade",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-11T13:40:04.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 2,
+      "ticker": "PEP",
+      "name": "PepsiCo",
+      "sectorEtf": "XLP",
+      "prevClose": 133.97,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 7,
+      "streakReturnPct": -5.23,
+      "drawdownPct": 8.51,
+      "rsi": 36.4,
+      "volumeRatio": 1.17,
+      "signalMet": false,
+      "reasonChart": "시장 전반의 하락세 속에서 7일 연속 하락해 5.23%의 낙폭을 보이고 있습니다. 거래량 비율이 1.17로 증가하며 거래가 동반된 가운데 RSI14는 36.4를 기록 중입니다.",
+      "reasonNews": "월마트와의 도리토스 프로틴 단독 선주문 출시 등 파트너십 소식이 전해졌습니다. 더불어 4% 수준의 배당 수익률에 대한 비교 분석이 이어졌습니다.",
+      "reasonFlow": "필수소비재 섹터 ETF(XLP)는 5일 수익률 -3.61%로 자금 유입이 부재합니다.",
+      "summary": "7일 연속 하락 후 거래량 비율 1.17이 수반되며 저점 매수세 유입이 기대되는 필수소비재",
+      "buyWindow": "04:30~05:30",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.008
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.033
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.017
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.017
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.055
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.072
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.037
+        }
+      ],
+      "news": [
+        {
+          "headline": "Walmart (WMT) Just Gave Investors Something To Think About",
+          "summary": "Walmart (WMT) just secured another exclusive with PepsiCo’s Doritos Protein Spicy Sweet Chili, with pre orders on Walmart.com now live ahead of a broader retail rollout in early 2027. Walmart’s recent flurry of announcements, from exclusive product launches to new energy storage and real-time payments partnerships, comes as the share price trades at US$124.62 with a 90 day share price return of 16.3% and a 5 year total shareholder return of 177.08%. This suggests momentum has picked up again...",
+          "headlineKo": "월마트, 펩시코와 독점 계약 등 잇단 호재로 주가 모멘텀 주목",
+          "summaryKo": "월마트는 펩시코의 도리토스 프로틴 신제품을 독점 사전 주문받기 시작했으며 신규 파트너십을 연이어 발표했습니다. 최근 주가 상승세가 이어지는 가운데 성장 모멘텀이 다시 살아나고 있다는 평가가 나옵니다.",
+          "url": "https://finnhub.io/api/news?id=7e6588646f4d9ab3d85f97ed6bf677ec12d1f700a656dd6753fee8ee90ee5236",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-11T22:10:25.000Z"
+        },
+        {
+          "headline": "Better High-Yield Dividend Stock: PepsiCo vs. Energy Transfer",
+          "summary": "Key TakeawaysEnergy Transfer yields 7. 3% after raising its distribution for the 20th straight quarter in October, while PepsiCo yields 4.",
+          "headlineKo": "고배당주 맞대결: 펩시코 vs 에너지 트랜스퍼",
+          "summaryKo": "에너지 트랜스퍼는 20분기 연속 배당을 인상하며 7.3%의 배당수익률을 기록 중이며, 펩시코는 4%대를 보이고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=3efa0410c70bdd91741005565dea3eec8df5a14a129559f37e94dcdc61327613",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-11T21:21:18.000Z"
+        },
+        {
+          "headline": "A Couple Will Sell Their Rental House at 66 and Net $500,000. Here’s the Monthly Dividend Paycheck That Replaces the Rent Without the Repair Calls",
+          "summary": "A midnight water heater call is the last one this couple plans to answer. Their $500,000 sale could buy a quieter paycheck, but the bigger check isn't always the winner, and the tax bill hides a few surprises.",
+          "headlineKo": "50만달러 임대주택 처분 후 배당금으로 월세 대체하는 법",
+          "summaryKo": "임대주택을 매각해 마련한 50만 달러로 관리 부담 없는 월 배당 수입을 구축할 수 있습니다. 다만 높은 배당금만이 최선은 아니며 예상치 못한 세금 문제도 고려해야 합니다.",
+          "url": "https://finnhub.io/api/news?id=94af187636150303d6b661278bccf9832242517ac6843bac24b4b246c008552b",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-11T16:11:12.000Z"
+        },
+        {
+          "headline": "IGA: Low Tech Exposure Makes This Fund Worth Considering",
+          "summary": null,
+          "headlineKo": "IGA: 기술주 비중 낮아 주목할 만한 펀드",
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=b3cd30261197ea2693aae5fd20825f7682a295ed04ee3e9520205161b3496abb",
+          "source": "SeekingAlpha",
+          "publishedAt": "2026-12-11T14:00:53.000Z"
+        },
+        {
+          "headline": "A Retiree Who Bought 1,000 Coca-Cola Shares in 2000 Now Owns 2,000 and Collects $4,240 a Year Without Selling",
+          "summary": "Margaret never sold a single Coca-Cola share, and a quiet decision about her heirs may matter more than the stock's big run this year. Before you cash out an old holding, see what selling would really cost her.",
+          "headlineKo": "2000년 코카콜라 1,000주 사둔 은퇴자, 매도 없이 연 4,240달러 배당 수령",
+          "summaryKo": "주식을 한 주도 팔지 않고 2,000주까지 늘려 배당을 챙기는 한 투자자의 보유 전략이 주목받고 있습니다. 오래된 보유 주식을 현금화하기 전에 매도에 따르는 실질적 비용을 따져볼 필요가 있습니다.",
+          "url": "https://finnhub.io/api/news?id=dd6ef9d6d298058569467247927bfbcdb3985edcd006dfe7f5905cfca9e0caac",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-11T13:32:22.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 3,
+      "ticker": "SBUX",
+      "name": "Starbucks",
+      "sectorEtf": "XLY",
+      "prevClose": 102.76,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 7,
+      "streakReturnPct": -6.59,
+      "drawdownPct": 6.59,
+      "rsi": 39.2,
+      "volumeRatio": 1,
+      "signalMet": false,
+      "reasonChart": "하락장 분위기에서 7일 연속 하락하며 직전 20일 고점 대비 6.59% 하락했습니다. RSI14는 39.2로 낮아졌고 거래량 비율은 1.00 수준을 유지하고 있습니다.",
+      "reasonNews": "향후 인수를 추진할 수 있는 자산 목록을 CFO가 언급했다는 소식과 분기 배당 인상 소식이 전해졌습니다. 또한 최고기술책임자가 베스트바이 이사회 후보로 지명되었습니다.",
+      "reasonFlow": "경기소비재 섹터 ETF(XLY)는 5일 수익률 -3.90%로 자금 유출 흐름을 나타냅니다.",
+      "summary": "7일간 연속 조정을 거치며 단기 낙폭 과대 인식에 따른 기술적 반등 대기",
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.039
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.023
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.005
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.076
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.022
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.004
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.016
+        }
+      ],
+      "news": [
+        {
+          "headline": "Best Buy Nominates Anand Varadarajan to Board of Directors",
+          "summary": "MINNEAPOLIS, December 11, 2026--Best Buy Co., Inc. (NYSE: BBY) today announced that it has nominated Anand Varadarajan, executive vice president and chief technology officer at Starbucks, for election to its Board of Directors at the company's Annual Shareholder Meeting in June 2027.",
+          "headlineKo": "베스트바이, 스타벅스 CTO 아난드 바라다라잔 사외이사 후보 지명",
+          "summaryKo": "베스트바이는 스타벅스의 총괄부사장 겸 최고기술책임자(CTO)인 아난드 바라다라잔을 이사회 이사 후보로 지명했다고 밝혔습니다.",
+          "url": "https://finnhub.io/api/news?id=9b5b6a361ff5c5e7f75940d127f6dca68bd3ce0a22a1a9f01dd7c436268e2be3",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-11T21:10:00.000Z"
+        },
+        {
+          "headline": "Johnson & Johnson or Starbucks: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine",
+          "summary": "Key TakeawaysStarbucks yields 2. 4% after raising its quarterly dividend to $0.",
+          "headlineKo": "존슨앤드존슨 vs 스타벅스, 향후 20년을 이끌 배당주 선택은?",
+          "summaryKo": "스타벅스는 분기 배당금을 인상한 뒤 2.4%의 배당수익률을 기록하고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=9dfb9c9778c27c105cdf2526bc54b0cf56aa1b315e8b3d84ea8db0232f259239",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-11T16:37:40.000Z"
+        },
+        {
+          "headline": "Starbucks Has 3 Assets That Could Power a Future Acquisition",
+          "summary": "Starbucks' CFO says an M&A deal is \"nothing we need to do today,\" yet she took care to list the assets that could fund one. Two possible targets fit her description, but the balance sheet may have the final word.",
+          "headlineKo": "스타벅스, 향후 M&A 추진할 수 있는 '3대 자산' 보유",
+          "summaryKo": "스타벅스 CFO는 당장 인수가 필요한 것은 아니지만 자금 조달에 활용할 수 있는 핵심 자산들을 언급했습니다. 두 곳의 잠재적 인수 후보가 거론되나 최종 추진 여부는 재무 구조에 달려 있습니다.",
+          "url": "https://finnhub.io/api/news?id=a23d178fc302fb5542d011230e5f047f8055950e2436925809525588c2bd6f50",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-11T14:18:16.000Z"
+        },
+        {
+          "headline": "Bear of the Day: Dutch Bros (BROS)",
+          "summary": "Despite being one of the fastest-growing coffee chains in the U.S., Dutch Bros has fallen out of favor with investors.",
+          "headlineKo": "오늘의 약세주: 더치 브로스(BROS)",
+          "summaryKo": "미국에서 가장 빠르게 성장하는 커피 체인 중 하나임에도 불구하고 더치 브로스는 투자자들의 신뢰를 얻지 못하고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=297122fe3e50a7d0d2dc241eddac36f9dd4ae17b16744d7c738db9868f8ea4cb",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-11T08:00:00.000Z"
+        },
+        {
+          "headline": "Top 50 High-Quality Dividend Growth Stocks For December 2026",
+          "summary": "The bull case for 50 dividend-growth stocks: all projects at least 10% returns, and 30 appear undervalued; the group trails SCHD since January 2025.",
+          "headlineKo": "2026년 12월 주목할 우량 배당성장주 50선",
+          "summaryKo": "선정된 50개 배당성장주는 모두 10% 이상의 수익률이 기대되며 그중 30개 종목은 저평가된 것으로 나타났습니다. 다만 이들 종목군은 2025년 1월 이후 SCHD 대비 부진한 흐름을 이어가고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=3bbddccdd3636ba244a3bf482ace73f017ce196fb15892857cddb260a2dde586",
+          "source": "SeekingAlpha",
+          "publishedAt": "2026-12-11T01:05:48.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 4,
+      "ticker": "COST",
+      "name": "Costco",
+      "sectorEtf": "XLP",
+      "prevClose": 1048.88,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 5,
+      "streakReturnPct": -5.08,
+      "drawdownPct": 5.82,
+      "rsi": 42.2,
+      "volumeRatio": 0.97,
+      "signalMet": false,
+      "reasonChart": "전반적인 시장 약세 국면에서 5일 연속 하락해 직전 고점 대비 5.82%의 조정을 받았습니다. RSI14는 42.2이며 거래량 비율 0.97로 거래량 급감 없이 조정을 소화 중입니다.",
+      "reasonNews": "회계연도 1분기 EPS 5.66달러 및 매출 757.7억 달러로 예상치를 상회하는 실적을 달성했습니다. 견조한 실적 발표 이후 단기 밸류에이션 부담 완화에 대한 분석이 다뤄졌습니다.",
+      "reasonFlow": "필수소비재 섹터 ETF(XLP)는 5일 수익률 -3.61%로 자금 유출세를 보이고 있습니다.",
+      "summary": "호실적 발표 후 5일 연속 하락 조정을 받으며 가격 매력이 개선된 대형 유통주",
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.089
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.177
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.204
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.211
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.204
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.132
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.118
+        }
+      ],
+      "news": [
+        {
+          "headline": "Jim Cramer gives Costco investors blunt advice after $30 payout",
+          "summary": "Pocketing the holiday bonus might be a mistake.",
+          "headlineKo": "짐 크레이머, 30달러 특별배당 발표한 코스트코 주주들에 '직설 조언'",
+          "summaryKo": "특별 배당금을 그대로 챙겨두기만 하는 것은 현명한 선택이 아닐 수 있습니다.",
+          "url": "https://finnhub.io/api/news?id=1f32de4836a55536b255e71ba8a8e9bdb11140d5e3d3ffc9d45ad1b2ae790348",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-12T02:03:00.000Z"
+        },
+        {
+          "headline": "Costco (COST) Stock Cools As Q1 Results Meet Tariff And Valuation Risks",
+          "summary": "Costco stock slipped 1.6% on Friday to about US$1,048, cooling after a powerful multi-month run just as fresh Q1 2027 results hit the tape. That reaction underplays what actually landed. The warehouse giant put up US$75.8b in revenue and US$5.66 in earnings per share, while comparable sales excluding gas and foreign exchange rose 7.7% and traffic continued to build. Short-term traders are fixating on a small pullback in a rich P/E of 47.8x. Long-term holders are more likely staring at a still...",
+          "headlineKo": "코스트코, 1분기 호실적에도 관세·밸류에이션 부담에 주가 숨고르기",
+          "summaryKo": "코스트코는 1분기 호실적을 발표했음에도 불구하고 주가가 1.6% 하락하며 숨고르기에 들어갔습니다. 시장에서는 높은 밸류에이션 부담과 관세 위험을 주목하고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=22ba68aa46570ef61a3187b5aba500e7bad37a7af00c1f89adae832ca27d7191",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-11T23:10:22.000Z"
+        },
+        {
+          "headline": "AI models keep getting smarter, but 'customers don't really care'",
+          "summary": "BOND General Partner Daegwon Chae joins Yahoo Finance's Deirdre Bosa to discuss  how AI customers aren't paying for accelerating frontier AI and the gap between model capability and customer need.",
+          "headlineKo": "똑똑해지는 AI 모델, 그러나 '지갑 닫은 고객들'",
+          "summaryKo": "벤처캐피털 BOND의 채대권 제너럴 파트너는 AI 모델의 성능 발전 속도와 고객의 실제 필요 사이에 격차가 존재한다고 지적했습니다. 이에 따라 고객들이 최첨단 AI 기술에 선뜻 비용을 지불하지 않고 있는 상황을 전했습니다.",
+          "url": "https://finnhub.io/api/news?id=2cd8d283daf817188bfe8cb987b6b82b3100d69178e73ee9c249f6617bd5c766",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-11T22:00:25.000Z"
+        },
+        {
+          "headline": "Costco Turned $1,000 Into $6,943 in 10 Years, 2.1x What the S&P 500 Did",
+          "summary": "Key Takeaways$1,000 put into Costco 10 years ago is worth $6,943 now, against $3,324 in the S&P 500, both before dividends. Earnings per share nearly quadrupled over the decade, and Costco’s sales are still growing faster than those of Walmart’s Sam’s Club and BJ’s Wholesale Club.",
+          "headlineKo": "코스트코, 10년간 1,000달러를 6,943달러로 불려…S&P 500의 2.1배",
+          "summaryKo": "10년 전 코스트코에 1,000달러를 투자했다면 현재 6,943달러로 불어나 S&P 500 대비 두 배 이상의 성과를 기록했습니다. 주당순이익은 10년간 4배 가까이 증가했으며 매출 성장세도 경쟁사들을 앞서고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=5634c9eaaa489a87ea7c4e5b0b8fd3a6d79d20e59ecd1e11bc4e7c076776ffc7",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-11T20:37:13.000Z"
+        },
+        {
+          "headline": "Costco earnings analysis: questions answered and next catalysts",
+          "summary": "Investing.com -- Costco Wholesale (COST) reported fiscal Q1 2027 on Dec 10, 2026. EPS was $5.66 against a $4.92 estimate, a 15.0% beat. Revenue was $75.77B against $74.54B expected. The stock traded at $1,061.66 (-0.44%) as of Dec 11, 2:56 PM EST, with a market cap of about $473.25B (as of Dec 11, 2026).",
+          "headlineKo": "코스트코 1분기 실적 분석: 시장 예상치 상회 및 향후 모멘텀",
+          "summaryKo": "코스트코의 1분기 주당순이익은 5.66달러로 시장 전망치를 15% 웃돌았으며 매출 역시 예상치를 넘어섰습니다.",
+          "url": "https://finnhub.io/api/news?id=2bc293f1daaf780b76ebbd24b14f664ccab978d89dbac50a798c0e85aec9c1ad",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-11T20:29:39.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 5,
+      "ticker": "PAYX",
+      "name": "Paychex",
+      "sectorEtf": "XLI",
+      "prevClose": 110.62,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 5,
+      "streakReturnPct": -4.88,
+      "drawdownPct": 6.64,
+      "rsi": 39.7,
+      "volumeRatio": 1.2,
+      "signalMet": false,
+      "reasonChart": "하락장 속 5일 연속 하락하며 4.88% 밀렸으나 거래량 비율이 1.20으로 늘어났습니다. 20일 고점 대비 6.64% 하락했고 RSI14는 39.7을 가리키고 있습니다.",
+      "reasonNews": "배당 성장주 목록에 포함되었으나 나스닥 대비 상대적 부진으로 인해 신중한 시각이 공존한다는 분석이 있습니다.",
+      "reasonFlow": "산업재 섹터 ETF(XLI)는 5일 수익률 -4.17%로 자금 유입이 없는 상태입니다.",
+      "summary": "5일 연속 하락 후 거래량 비율 1.20을 동반하며 단기 지지선 테스트가 진행 중인 종목",
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "01:30~02:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.167
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.037
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.036
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.003
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.031
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.058
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.086
+        }
+      ],
+      "news": [
+        {
+          "headline": "Top 50 High-Quality Dividend Growth Stocks For December 2026",
+          "summary": "The bull case for 50 dividend-growth stocks: all projects at least 10% returns, and 30 appear undervalued; the group trails SCHD since January 2025.",
+          "headlineKo": "2026년 12월 주목할 우량 배당성장주 50선",
+          "summaryKo": "50개 배당성장주 모두 최소 10%의 수익률이 전망되며 30개 종목이 저평가된 상태로 평가받고 있습니다. 해당 종목군은 2025년 1월 이후 SCHD의 수익률을 밑돌고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=3bbddccdd3636ba244a3bf482ace73f017ce196fb15892857cddb260a2dde586",
+          "source": "SeekingAlpha",
+          "publishedAt": "2026-12-11T01:05:48.000Z"
+        },
+        {
+          "headline": "Is Paychex Stock Underperforming the Nasdaq?",
+          "summary": "As Paychex has lagged behind the broader Nasdaq Composite over the past year, Wall Street analysts remain cautious about the stock’s prospects.",
+          "headlineKo": "페이첵스, 나스닥 대비 부진한 흐름 지속되나",
+          "summaryKo": "페이첵스가 지난 1년간 나스닥 지수 대비 부진한 주가 흐름을 보이자 월가 애널리스트들도 신중한 태도를 유지하고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=49fa8d29901ffa4baafd2465877ce528e9802c913b11f009ed60ee86c6fcb428",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T16:42:19.000Z"
+        },
+        {
+          "headline": "Photronics (PLAB) Q4 Earnings and Revenues Top Estimates",
+          "summary": "Photronics (PLAB) delivered earnings and revenue surprises of +17.02% and +1.12%, respectively, for the quarter ended October 2026. Do the numbers hold clues to what lies ahead for the stock?",
+          "headlineKo": "포트로닉스(PLAB), 4분기 실적 및 매출 예상치 상회",
+          "summaryKo": "포트로닉스는 지난 10월 마감된 분기에서 주당순이익과 매출 모두 시장 전망치를 웃도는 깜짝 실적을 냈습니다.",
+          "url": "https://finnhub.io/api/news?id=e7646b63156d3189b9857aa3856e16c2e64cc75eaa42ef60bdcc16f19bdfe7dc",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-09T12:10:02.000Z"
+        }
+      ],
+      "result": null
+    }
+  ],
+  "topPickReason": "XEL은 5개 후보 종목 중 RSI14가 30.5로 가장 낮아 과매도 국면에 가장 근접해 있습니다. PEP나 SBUX의 7일 연속 하락에 못지않게 6일 연속 하락하며 누적 -8.37%로 단기 낙폭이 가장 큽니다. 데이터센터 관련 성장 모멘텀과 대형 펀드의 지분 확대라는 뉴스 재료도 뒷받침되어 기술적 반등 탄력이 가장 기대됩니다.",
+  "sectorBonus": {
+    "etf": "XLC",
+    "sectorName": "커뮤니케이션",
+    "ret5dPct": 2.73,
+    "volumeChangePct": 21.19,
+    "inflow": true,
+    "ticker": "SPCX",
+    "name": "SpaceX",
+    "prevClose": 144.76,
+    "streakType": "up",
+    "streakDays": 4,
+    "streakReturnPct": 12.92,
+    "rsi": 56.3,
+    "volumeRatio": 2.38,
+    "reason": "4일 연속 상승(+12.9%), RSI 56, 거래량 2.38배",
+    "summary": "하락장 속에서도 강한 자금 유입 업종 내에서 4일 연속 상승세를 이어가는 종목입니다.",
+    "why": "시장 전반이 하락세인 상황에서도 커뮤니케이션 업종으로의 자금 유입이 뚜렷하여 상대적으로 강한 방어력을 보여주고 있습니다. 특히 4일 연속 상승하며 직전 20일 최고가를 유지하고 있어 단기 모멘텀이 뛰어납니다. 과열 기준인 RSI 62 미만인 56.3을 기록하고 있어 추가적인 상승 여력이 기대됩니다.",
+    "reasonChart": "최근 4일 연속 상승하며 12.92%의 상승률을 기록했고, 20일 최고가 대비 하락률 0%를 나타내고 있습니다. RSI14 지표는 56.3으로 과열권에 진입하지 않았으며 거래량 비율은 2.38배로 거래가 활발히 동반되고 있습니다.",
+    "reasonNews": "모건스탠리가 비중확대(Overweight) 의견과 목표주가 300달러를 유지했다는 소식이 전해졌습니다. 또한 항공 안전 관련 기관과의 실시간 발사 데이터 공유 협약 체결 및 통신 업계 내 경쟁력 부각 등 다양한 사업적 진전이 보도되고 있습니다.",
+    "reasonFlow": "커뮤니케이션 업종 ETF인 XLC의 5일 수익률이 2.73%를 기록하고 거래량이 21.19% 증가하는 등 뚜렷한 자금 유입세를 보이고 있습니다.",
+    "buyWindow": "04:30~05:30",
+    "sellWindow": "23:30~00:30",
+    "news": [
+      {
+        "headline": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
+        "summary": "The drama has certainly been entertaining to watch, but investors of both companies have a lot to ponder.",
+        "headlineKo": "머스크, 테슬라·스페이스X 합병 무산에 '농담'…주주들은 웃어넘길 일 아냐",
+        "summaryKo": "양사 합병을 둘러싼 공방이 눈길을 끌었으나 두 회사 주주들에게는 깊이 고민해봐야 할 과제들이 남아 있습니다.",
+        "url": "https://finnhub.io/api/news?id=6a4ca6fbaf601af3d7dabea6bf6ffc10fad89bd6d4138614c3215fcc2d288773",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-12T03:35:02.000Z"
+      },
+      {
+        "headline": "How Could SpaceX (SPCX) Change Air Travel With Real Time Launch Data?",
+        "summary": "Space Exploration Technologies (NasdaqGS:SPCX) and the Aerospace Safety Institute announced a new data sharing agreement for U.S. airspace integration. The collaboration will stream real-time launch and reentry information from SpaceX operations into the U.S. National Airspace System used by airlines and the FAA. This system link is designed to let air traffic controllers schedule and route flights around Starship missions with less disruption to regular traffic. The integration of SpaceX...",
+        "headlineKo": "스페이스X 실시간 발사 데이터, 항공 운항 지연 줄인다",
+        "summaryKo": "스페이스X와 항공안전연구소가 영공 통합을 위한 데이터 공유 협약을 체결했습니다. 스타십 발사 시 실시간 비행 정보를 연방항공청(FAA) 및 항공사와 공유해 일반 항공편 운항 차질을 최소화할 계획입니다.",
+        "url": "https://finnhub.io/api/news?id=3e03c2d74f4f2fa1a65935b0082fe7c7193c7751e1ed970b0dae0f4f25e9bb2c",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-12T03:17:16.000Z"
+      },
+      {
+        "headline": "SpaceX has AT&T, Verizon and T-Mobile on their toes again",
+        "summary": "The battle for America’s wireless future is entering a new phase.",
+        "headlineKo": "스페이스X, AT&T·버라이즌·T모바일 또다시 긴장시킨다",
+        "summaryKo": "미국 무선 통신의 주도권을 둘러싼 경쟁이 새로운 국면에 접어들고 있습니다.",
+        "url": "https://finnhub.io/api/news?id=e8fb522cefb676c7d7765954610ae004049782d545bf2870f25cd380feb30f4c",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-12T02:17:00.000Z"
+      },
+      {
+        "headline": "SpaceX Has Cooled Off Since June: Why Morgan Stanley Still Sees 107% Upside",
+        "summary": "Key TakeawaysMorgan Stanley kept its Overweight rating and $300 price target on SpaceX on Dec. 11, 107% above the stock’s price.",
+        "headlineKo": "스페이스X 주가 숨고르기…모건스탠리는 \"107% 추가 상승 여력\"",
+        "summaryKo": "모건스탠리는 스페이스X에 대해 '비중확대' 의견과 목표주가 300달러를 유지했습니다. 이는 현재 주가 대비 약 107% 높은 수준입니다.",
+        "url": "https://finnhub.io/api/news?id=df3a0c9f72f3510a5d6cbeeae920d21d13acc3690473dd1c7ec38d2c8908ddd2",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-12T00:53:54.000Z"
+      },
+      {
+        "headline": "Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform",
+        "summary": "The week started off with Tesla saying it has terminated discussions on a potential combination with SpaceX after the special committees the two companies formed in October were unable to reach agreement on terms.",
+        "headlineKo": "테슬라-스페이스X 합병 철회…리비안 로보택시 공개 등 모빌리티 동향",
+        "summaryKo": "테슬라는 스페이스X와의 합병 논의를 최종 종료했다고 밝혔습니다. 지난 10월 구성된 양사 특별위원회가 세부 조건에 대한 합의에 도달하지 못한 것으로 나타났습니다.",
+        "url": "https://finnhub.io/api/news?id=49c57cdd3630c900259fb496a41881e449de113b8b0b4873ff237ad0d11f1394",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-12T00:09:58.000Z"
+      }
+    ]
+  }
+}
