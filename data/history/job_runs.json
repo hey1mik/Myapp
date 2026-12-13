@@ -58,5 +58,11 @@
     "finishedAt": "2026-12-12T11:24:56.183Z",
     "status": "success",
     "message": "2026-12-12 추천 생성: XEL, PEP, SBUX, COST, PAYX. 뉴스 번역 28건. 적중 판정 5건."
+  },
+  {
+    "startedAt": "2026-12-13T09:15:08.091Z",
+    "finishedAt": "2026-12-13T09:15:10.777Z",
+    "status": "skipped",
+    "message": "새 거래일 데이터가 없습니다(기준 거래일 2026-12-11, 휴장 또는 주말). "
   }
 ]
