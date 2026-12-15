@@ -1,0 +1,630 @@
+{
+  "recDate": "2026-12-16",
+  "sessionDate": "2026-12-14",
+  "generatedAt": "2026-12-15T15:43:06.286Z",
+  "aiStatus": "failed",
+  "market": {
+    "regime": "down",
+    "qqqClose": 631.8,
+    "qqqMa20": 648.96
+  },
+  "sectorFlows": [
+    {
+      "etf": "XLK",
+      "sectorName": "기술",
+      "ret5dPct": -2.57,
+      "volumeChangePct": -19.44,
+      "inflow": false
+    },
+    {
+      "etf": "XLC",
+      "sectorName": "커뮤니케이션",
+      "ret5dPct": -0.96,
+      "volumeChangePct": 14.91,
+      "inflow": false
+    },
+    {
+      "etf": "XLY",
+      "sectorName": "경기소비재",
+      "ret5dPct": -1.62,
+      "volumeChangePct": -10.53,
+      "inflow": false
+    },
+    {
+      "etf": "XLP",
+      "sectorName": "필수소비재",
+      "ret5dPct": -3.68,
+      "volumeChangePct": -20.56,
+      "inflow": false
+    },
+    {
+      "etf": "XLV",
+      "sectorName": "헬스케어",
+      "ret5dPct": -3.74,
+      "volumeChangePct": -12.14,
+      "inflow": false
+    },
+    {
+      "etf": "XLI",
+      "sectorName": "산업재",
+      "ret5dPct": -2.85,
+      "volumeChangePct": 7.39,
+      "inflow": false
+    },
+    {
+      "etf": "XLE",
+      "sectorName": "에너지",
+      "ret5dPct": -6.74,
+      "volumeChangePct": 15.87,
+      "inflow": false
+    },
+    {
+      "etf": "XLF",
+      "sectorName": "금융",
+      "ret5dPct": -4.6,
+      "volumeChangePct": 13.95,
+      "inflow": false
+    },
+    {
+      "etf": "XLB",
+      "sectorName": "소재",
+      "ret5dPct": -5.07,
+      "volumeChangePct": 25.37,
+      "inflow": false
+    },
+    {
+      "etf": "XLU",
+      "sectorName": "유틸리티",
+      "ret5dPct": -4.55,
+      "volumeChangePct": 21.02,
+      "inflow": false
+    },
+    {
+      "etf": "XLRE",
+      "sectorName": "부동산",
+      "ret5dPct": -1.47,
+      "volumeChangePct": 5.44,
+      "inflow": false
+    }
+  ],
+  "picks": [
+    {
+      "rank": 1,
+      "ticker": "GILD",
+      "name": "Gilead Sciences",
+      "sectorEtf": "XLV",
+      "prevClose": 159.62,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 6,
+      "streakReturnPct": -8.75,
+      "drawdownPct": 10.47,
+      "rsi": 35,
+      "volumeRatio": 1.33,
+      "signalMet": false,
+      "reasonChart": "6일 연속 하락, 20일 고점 대비 10.5% 하락, RSI 35",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.102
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.095
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.113
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.185
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.144
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.073
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.048
+        }
+      ],
+      "news": [
+        {
+          "headline": "S&P 500 Top Movers for December 14, 2026: Datadog, Incyte Gain; Bristol-Myers, Take-Two Fall",
+          "summary": "S&P 500 top movers on December 14, 2026: Datadog rose 7.17%, Incyte 6.59%; Bristol-Myers Squibb fell 10.07% and Take-Two 7.13%.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=756742b1819cd788dcd09c0ed2d688be3d91da9d24a61358dd8d6a2eebecddb1",
+          "source": "ChartMill",
+          "publishedAt": "2026-12-14T20:05:50.000Z"
+        },
+        {
+          "headline": "GILD's Anito-Cel Delivers Durable Responses Ahead of FDA Decision",
+          "summary": "GILD's anito-cel shows durable responses in multiple myeloma as a Dec. 23 FDA decision approaches.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=1ac827238b9bb1adbc25c530fbf121d8949d5a99eb65c252b8b39efe620cacf0",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-14T17:57:00.000Z"
+        },
+        {
+          "headline": "S&P 500 Top Gainers and Decliners in Today's US Session",
+          "summary": "S&P 500 components with the largest moves in today's US session include Datadog, up 7.72%, and Bristol-Myers Squibb, down 8.56%, among top gainers and losers.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=b9a0d19acf6736ca1c438f6cdc1a7aa46511b8db4790b7776112b79c2ef9170b",
+          "source": "ChartMill",
+          "publishedAt": "2026-12-14T17:35:49.000Z"
+        },
+        {
+          "headline": "S&P 500 Gap-Down Stocks in Today's Session",
+          "summary": "S&P 500 gap-down stocks in today's session include Bristol-Myers Squibb, Chipotle, Boeing, Aflac, Best Buy, Take-Two, Expedia, Netflix, Gilead and eBay.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=264cefe8ceb473d9f88d1256249f86febb279f039e59644dff4b71dc1371a893",
+          "source": "ChartMill",
+          "publishedAt": "2026-12-14T15:35:46.000Z"
+        },
+        {
+          "headline": "Specialty Pharmaceuticals Market Forecast to Grow from $440.7 Billion (2025) to $1 Trillion by 2032, Profiling Roche, Gilead Sciences, CVS Health & 6 Other Key Players",
+          "summary": "Oncology is forecast to reach $434.6 billion by 2032, while China's market is projected to grow 16.7% a year to $218.5 billion as targeted therapies and biosimilars expand.Dublin, Dec. 14, 2026 (GLOBE NEWSWIRE) -- \"Specialty Pharmaceuticals - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. Global Specialty Pharmaceuticals Market to Reach US$1.0 Trillion by 2032 as Targeted Therapies Transform Patient Care The global specialty pharmaceuticals market was",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=e43c2d5ccfb1fba36b315cebdb090fc5c07c5c2f713ba0460e759e3d0d2df814",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-14T15:25:00.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 2,
+      "ticker": "EXC",
+      "name": "Exelon",
+      "sectorEtf": "XLU",
+      "prevClose": 43.26,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 5,
+      "streakReturnPct": -5.87,
+      "drawdownPct": 7.29,
+      "rsi": 30.8,
+      "volumeRatio": 0.93,
+      "signalMet": false,
+      "reasonChart": "5일 연속 하락, 20일 고점 대비 7.3% 하락, RSI 31",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.069
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.037
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.014
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.07
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.024
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.006
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.017
+        }
+      ],
+      "news": [
+        {
+          "headline": "Why Has FirstEnergy's Multiple Fallen While Its Stock Rose?",
+          "summary": "A lower price-to-earnings multiple, what investors pay for each dollar of a company's profit, usually reads as a cheaper stock, and FirstEnergy's multiple has fallen a long way. In September 2023 the stock traded at about 37 times its profit over the previous twelve months. At the close on Friday, December 11, it traded at 21.5 times. Is FirstEnergy a cheaper stock now.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=d2dfbce3393fad84bbd41d8adb1f648ed01f84a6c925f9b9197a36b5013afac6",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-14T17:06:28.000Z"
+        },
+        {
+          "headline": "Is Exelon Stock Underperforming the S&P 500?",
+          "summary": "Exelon has underperformed the broader market over the past year, while analysts remain neutral on the company’s future prospects.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=33ba35bc3cef934c36f8c666ed31260bb244a1422c630d0deb81f9f60ffd71cf",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-14T12:58:36.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 3,
+      "ticker": "GOOG",
+      "name": "Alphabet (Class C)",
+      "sectorEtf": "XLC",
+      "prevClose": 263.04,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 5,
+      "streakReturnPct": -7.37,
+      "drawdownPct": 11.31,
+      "rsi": 34.8,
+      "volumeRatio": 0.8,
+      "signalMet": false,
+      "reasonChart": "5일 연속 하락, 20일 고점 대비 11.3% 하락, RSI 35",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "23:30~00:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.195
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.228
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.256
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.369
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.436
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.507
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.564
+        }
+      ],
+      "news": [
+        {
+          "headline": "Is Fervo Energy Stock A Good Investment?",
+          "summary": "Fervo Energy stock is a good investment only if you're comfortable betting on a construction schedule. The company had about $1.9 billion in cash at the end of September, but the big plants it's building for Google aren't due to produce any power until mid-2028. The cash could last that long on its own, but only if spending stops climbing, and Fervo already plans to spend more. The first test is close, with two smaller plants due by January 1, 2027. That's why the start dates matter more here th",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=f838086db484b47478709e1b32f7a1b1bc7c7f95937f9416441c4f872653ee17",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-15T13:44:07.000Z"
+        },
+        {
+          "headline": "Anthropic vs. Alphabet: Which Is the Better Artificial Intelligence (AI) Stock to Buy for 2027?",
+          "summary": "Anthropic's record-breaking IPO was exciting, but does the stock offer a better risk-reward profile than long-established Alphabet?",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=8f32d62a04ea1ee18575b4fc20ee285531cdde7ecda66f891ca18aef8a066a93",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-15T13:42:02.000Z"
+        },
+        {
+          "headline": "Serial founders behind Keyless launch GraceX with over €7 million pre-seed to help companies own their AI",
+          "summary": "GraceX, a Rome-based startup building privacy-preserving memory and intelligence for enterprise AI, today emerged from stealth with a pre-seed round of over €7 million: €5.7 million closed oversubscribed, plus a €2 million extension at closing. United Ventures led the round, with Primo Capital and CDP Venture Capital as co-leads, and participation from Founders Future, Proximity Capital, Vento, BVV, Growth Capital, Alecla7, Alpha Venture, Luiss Alumni 4 Growth, in partnership with MI Capital (Ma",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=d90bb52438a2520615e3cf79eeb6891ef510ac3199b91b8a8798ae10379a8861",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-15T13:41:00.000Z"
+        },
+        {
+          "headline": "Google Offered to Invest in Nscale If It Bought Google’s AI Chips",
+          "summary": "A cash-strapped AI cloud is suddenly fielding offers from every major chipmaker, and one of them reportedly came with equity attached. Why would Google pay to create its own customer, and who should worry most?",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=92a240959e96ad2063d5590f08209f2df551e6d76dde9a0f93dbe7138b219bd5",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-15T13:37:49.000Z"
+        },
+        {
+          "headline": "Oracle’s Backlog Just Shrank by $26 Billion",
+          "summary": "Oracle beat on revenue and earnings, yet its contract backlog slipped for a reason the company did not control. A new federal chip rule pulled deals out of the count, and the stock's recovery now hinges on what happens next.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=7eb821cd3863e40b0155dbad97989191ac169e58de756655b41e170481992d7c",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-15T13:22:54.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 4,
+      "ticker": "GOOGL",
+      "name": "Alphabet (Class A)",
+      "sectorEtf": "XLC",
+      "prevClose": 266.59,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 5,
+      "streakReturnPct": -7.35,
+      "drawdownPct": 11.13,
+      "rsi": 35.7,
+      "volumeRatio": 0.89,
+      "signalMet": false,
+      "reasonChart": "5일 연속 하락, 20일 고점 대비 11.1% 하락, RSI 36",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "23:30~00:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.174
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.21
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.22
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.336
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.42
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.499
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.558
+        }
+      ],
+      "news": [
+        {
+          "headline": "Is Fervo Energy Stock A Good Investment?",
+          "summary": "Fervo Energy stock is a good investment only if you're comfortable betting on a construction schedule. The company had about $1.9 billion in cash at the end of September, but the big plants it's building for Google aren't due to produce any power until mid-2028. The cash could last that long on its own, but only if spending stops climbing, and Fervo already plans to spend more. The first test is close, with two smaller plants due by January 1, 2027. That's why the start dates matter more here th",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=f838086db484b47478709e1b32f7a1b1bc7c7f95937f9416441c4f872653ee17",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-15T13:44:07.000Z"
+        },
+        {
+          "headline": "Anthropic vs. Alphabet: Which Is the Better Artificial Intelligence (AI) Stock to Buy for 2027?",
+          "summary": "Anthropic's record-breaking IPO was exciting, but does the stock offer a better risk-reward profile than long-established Alphabet?",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=8f32d62a04ea1ee18575b4fc20ee285531cdde7ecda66f891ca18aef8a066a93",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-15T13:42:02.000Z"
+        },
+        {
+          "headline": "Serial founders behind Keyless launch GraceX with over €7 million pre-seed to help companies own their AI",
+          "summary": "GraceX, a Rome-based startup building privacy-preserving memory and intelligence for enterprise AI, today emerged from stealth with a pre-seed round of over €7 million: €5.7 million closed oversubscribed, plus a €2 million extension at closing. United Ventures led the round, with Primo Capital and CDP Venture Capital as co-leads, and participation from Founders Future, Proximity Capital, Vento, BVV, Growth Capital, Alecla7, Alpha Venture, Luiss Alumni 4 Growth, in partnership with MI Capital (Ma",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=d90bb52438a2520615e3cf79eeb6891ef510ac3199b91b8a8798ae10379a8861",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-15T13:41:00.000Z"
+        },
+        {
+          "headline": "Google Offered to Invest in Nscale If It Bought Google’s AI Chips",
+          "summary": "A cash-strapped AI cloud is suddenly fielding offers from every major chipmaker, and one of them reportedly came with equity attached. Why would Google pay to create its own customer, and who should worry most?",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=92a240959e96ad2063d5590f08209f2df551e6d76dde9a0f93dbe7138b219bd5",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-15T13:37:49.000Z"
+        },
+        {
+          "headline": "AI’s Quality Divide: Profitable Leaders Look Undervalued After a Broad Valuation Reset",
+          "summary": "AI stocks have sharply de-rated, yet leaders still show strong returns and low leverage; the key is separating quality from cash-flow and balance-sheet risk.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=f4a168c0ae8159cf811fc0973e58a06088510b539e48ef13a7c7f419e568d197",
+          "source": "ChartMill",
+          "publishedAt": "2026-12-15T13:35:51.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 5,
+      "ticker": "PAYX",
+      "name": "Paychex",
+      "sectorEtf": "XLI",
+      "prevClose": 109.28,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 6,
+      "streakReturnPct": -6.03,
+      "drawdownPct": 7.77,
+      "rsi": 37.2,
+      "volumeRatio": 1.18,
+      "signalMet": false,
+      "reasonChart": "6일 연속 하락, 20일 고점 대비 7.8% 하락, RSI 37",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "01:30~02:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.204
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.123
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.005
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.038
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.081
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.089
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.115
+        }
+      ],
+      "news": [
+        {
+          "headline": "Morgan Stanley Maintains Equal-Weight on Paychex, Lowers Price Target to $108",
+          "summary": "Morgan Stanley  analyst James Faucette   maintains Paychex (NASDAQ:PAYX) with a Equal-Weight and lowers the price target from $109 to $108.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=6f0289dc647f4080d3324d947ba6196b65bc8f08f151041f8b2317bbe9308a8d",
+          "source": "Benzinga",
+          "publishedAt": "2026-12-15T08:43:52.000Z"
+        }
+      ],
+      "result": null
+    }
+  ],
+  "topPickReason": null,
+  "sectorBonus": {
+    "etf": "XLC",
+    "sectorName": "커뮤니케이션",
+    "ret5dPct": -0.96,
+    "volumeChangePct": 14.91,
+    "inflow": false,
+    "ticker": "SPCX",
+    "name": "SpaceX",
+    "prevClose": 146.95,
+    "streakType": "up",
+    "streakDays": 5,
+    "streakReturnPct": 14.63,
+    "rsi": 58,
+    "volumeRatio": 1.1,
+    "reason": "5일 연속 상승(+14.6%), RSI 58, 거래량 1.1배",
+    "summary": null,
+    "why": null,
+    "reasonChart": null,
+    "reasonNews": null,
+    "reasonFlow": null,
+    "buyWindow": "04:30~05:30",
+    "sellWindow": "23:30~00:30",
+    "news": [
+      {
+        "headline": "Update: Market Chatter: SpaceX Granted Permission to Operate Starlink in Syria",
+        "summary": "(Updates with a statement from the Syrian Ministry in the fifth paragraph) SpaceX (SPCX) has been",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=f066a3aa3bf33d8e9694b66ebac1f6245106246e7ff965c78f6d7a80536c0ea3",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-15T14:09:38.000Z"
+      },
+      {
+        "headline": "Buy SpaceX (SPCX) Now Or Wait For The Sales?",
+        "summary": "SpaceX stock rose about 15% in the week through Monday, Dec 14, and measured against the sales it has made so far, it is expensive. If you buy today, most of what you're paying for is sales that haven't arrived yet. SpaceX has told investors to expect quarterly revenue to more than double by the quarter that ends in March. If that happens and the growth carries on, today's price is easier to defend. If it doesn't, you'll have paid a very high price for the company as it is now.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=17f3a00a49fe58da941cb243582e228bef427875424892b13dc27121ab16dfa3",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-15T13:23:12.000Z"
+      },
+      {
+        "headline": "‘Hundred-year flood’: Tim Cook said he has never seen a price shock like this — Elon Musk agrees. Protect your wealth",
+        "summary": "Here’s why you need to protect your investments.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=b30361c6fec2418a3e9ef231dbf7ed3838c5c7aa0ae86733dc3b4c3da8c72934",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-15T12:45:00.000Z"
+      },
+      {
+        "headline": "The Stock Market Passed the Oracle Test. Anthropic Is Next.",
+        "summary": "How Anthropic stock trades today could be the real test of AI sentiment.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=423205cddd2a0fced669c645a90517e7c3242d5890cf4cbbb44feb2ae5b40fa4",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-15T12:37:00.000Z"
+      },
+      {
+        "headline": "Tesla vs. SpaceX: One 15% Drop Unmasks the Real Bet",
+        "summary": "When merger talks collapsed, Tesla shed 15% in a week while SpaceX barely flinched. The October earnings reports reveal which company is funding its future with real cash, and which one is asking investors to pay up front.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=f37f48253517869cb5e911542f8f28a0206572182510bbbf28333e0268a9fd0b",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-15T12:15:43.000Z"
+      }
+    ]
+  }
+}

@@ -192,7 +192,14 @@
           "publishedAt": "2026-12-11T13:40:04.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-14",
+        "open": 75.93,
+        "close": 76.98,
+        "returnPct": 1.38,
+        "isHit": true,
+        "judgedAt": "2026-12-15T15:36:04.570Z"
+      }
     },
     {
       "rank": 2,
@@ -298,7 +305,14 @@
           "publishedAt": "2026-12-11T13:32:22.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-14",
+        "open": 135.57,
+        "close": 138.81,
+        "returnPct": 2.39,
+        "isHit": true,
+        "judgedAt": "2026-12-15T15:36:04.570Z"
+      }
     },
     {
       "rank": 3,
@@ -404,7 +418,14 @@
           "publishedAt": "2026-12-11T01:05:48.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-14",
+        "open": 103.22,
+        "close": 104.43,
+        "returnPct": 1.17,
+        "isHit": true,
+        "judgedAt": "2026-12-15T15:36:04.570Z"
+      }
     },
     {
       "rank": 4,
@@ -510,7 +531,14 @@
           "publishedAt": "2026-12-11T20:29:39.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-14",
+        "open": 1047.5,
+        "close": 1036.5601,
+        "returnPct": -1.04,
+        "isHit": false,
+        "judgedAt": "2026-12-15T15:36:04.570Z"
+      }
     },
     {
       "rank": 5,
@@ -598,7 +626,14 @@
           "publishedAt": "2026-12-09T12:10:02.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-14",
+        "open": 110.88,
+        "close": 109.28,
+        "returnPct": -1.44,
+        "isHit": false,
+        "judgedAt": "2026-12-15T15:36:04.570Z"
+      }
     }
   ],
   "topPickReason": "XEL은 5개 후보 종목 중 RSI14가 30.5로 가장 낮아 과매도 국면에 가장 근접해 있습니다. PEP나 SBUX의 7일 연속 하락에 못지않게 6일 연속 하락하며 누적 -8.37%로 단기 낙폭이 가장 큽니다. 데이터센터 관련 성장 모멘텀과 대형 펀드의 지분 확대라는 뉴스 재료도 뒷받침되어 기술적 반등 탄력이 가장 기대됩니다.",

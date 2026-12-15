@@ -70,5 +70,11 @@
     "finishedAt": "2026-12-14T09:38:35.286Z",
     "status": "skipped",
     "message": "새 거래일 데이터가 없습니다(기준 거래일 2026-12-11, 휴장 또는 주말). "
+  },
+  {
+    "startedAt": "2026-12-15T15:36:02.921Z",
+    "finishedAt": "2026-12-15T15:43:06.287Z",
+    "status": "success",
+    "message": "2026-12-16 추천 생성: GILD, EXC, GOOG, GOOGL, PAYX (AI 근거 생성 실패, 규칙 기반 대체). [AI 실패: AI 추천 HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. / 번외편 근거 실패: 번외편 근거 HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. / 번역 실패: 뉴스 번역 HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.] 적중 판정 5건."
   }
 ]
