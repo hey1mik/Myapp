@@ -22,5 +22,11 @@
     "hitRatioAll": 0.1188,
     "sampleCount": 101,
     "marketClosed": false
+  },
+  {
+    "sessionDate": "2026-12-15",
+    "hitRatioAll": 0.0693,
+    "sampleCount": 101,
+    "marketClosed": false
   }
 ]

@@ -1,0 +1,675 @@
+{
+  "recDate": "2026-12-17",
+  "sessionDate": "2026-12-15",
+  "generatedAt": "2026-12-17T02:02:34.960Z",
+  "aiStatus": "ok",
+  "market": {
+    "regime": "down",
+    "qqqClose": 626.53,
+    "qqqMa20": 647.2
+  },
+  "sectorFlows": [
+    {
+      "etf": "XLK",
+      "sectorName": "기술",
+      "ret5dPct": -4.73,
+      "volumeChangePct": -12.66,
+      "inflow": false
+    },
+    {
+      "etf": "XLC",
+      "sectorName": "커뮤니케이션",
+      "ret5dPct": -3.36,
+      "volumeChangePct": 7.16,
+      "inflow": false
+    },
+    {
+      "etf": "XLY",
+      "sectorName": "경기소비재",
+      "ret5dPct": -3.01,
+      "volumeChangePct": -13.78,
+      "inflow": false
+    },
+    {
+      "etf": "XLP",
+      "sectorName": "필수소비재",
+      "ret5dPct": -4.44,
+      "volumeChangePct": -11.57,
+      "inflow": false
+    },
+    {
+      "etf": "XLV",
+      "sectorName": "헬스케어",
+      "ret5dPct": -4.98,
+      "volumeChangePct": -4.47,
+      "inflow": false
+    },
+    {
+      "etf": "XLI",
+      "sectorName": "산업재",
+      "ret5dPct": -4.55,
+      "volumeChangePct": 16.67,
+      "inflow": false
+    },
+    {
+      "etf": "XLE",
+      "sectorName": "에너지",
+      "ret5dPct": -9.1,
+      "volumeChangePct": 41.08,
+      "inflow": false
+    },
+    {
+      "etf": "XLF",
+      "sectorName": "금융",
+      "ret5dPct": -6.32,
+      "volumeChangePct": 37.26,
+      "inflow": false
+    },
+    {
+      "etf": "XLB",
+      "sectorName": "소재",
+      "ret5dPct": -6.12,
+      "volumeChangePct": 22.89,
+      "inflow": false
+    },
+    {
+      "etf": "XLU",
+      "sectorName": "유틸리티",
+      "ret5dPct": -4.19,
+      "volumeChangePct": 23.12,
+      "inflow": false
+    },
+    {
+      "etf": "XLRE",
+      "sectorName": "부동산",
+      "ret5dPct": -1.27,
+      "volumeChangePct": 8.4,
+      "inflow": false
+    }
+  ],
+  "picks": [
+    {
+      "rank": 1,
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "sectorEtf": "XLK",
+      "prevClose": 422.28,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 5,
+      "streakReturnPct": -11.45,
+      "drawdownPct": 16.92,
+      "rsi": 27.9,
+      "volumeRatio": 1.13,
+      "signalMet": false,
+      "reasonChart": "전반적인 시장 하락장 속에서 5일 연속 하락하며 누적 -11.45%의 조정을 보였습니다. RSI(14)가 27.9로 과매도 구간에 진입해 기술적 반등 가능성이 있습니다.",
+      "reasonNews": "최근 6주간 23% 하락했다는 보도와 함께 CEO의 AI 지출 관련 발언 등 센티먼트 악재 뉴스가 집중 반영된 상태입니다.",
+      "reasonFlow": "기술 섹터 ETF(XLK)는 5일 수익률 -4.73%를 기록하며 자금 순유출 상태입니다.",
+      "summary": "5일 연속 하락으로 RSI 27.9의 과매도권에 도달한 대형 기술주",
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "23:30~00:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.214
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.276
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.287
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.368
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.315
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.358
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.414
+        }
+      ],
+      "news": [
+        {
+          "headline": "Oracle Is Down 42% This Year Even After a 15% Rebound in the Past Week. What Will It Take to Get ORCL Stock Back to $125?",
+          "summary": "Oracle posted blowout cloud growth and a record backlog, yet its cash flow is deeply negative and a chipmaker may be bankrolling its customers. Can a rebound survive that tension, or is the stock still a bet on promises?",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=ea2e7b45f22896c0052501010061aee842fd95ba5df25833d3c7004818883248",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-16T20:57:47.000Z"
+        },
+        {
+          "headline": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks",
+          "summary": "You may own far more Microsoft than you think, spread across funds you assumed kept your risk in check. A quick three-step check shows how much one stock is quietly steering your retirement.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=b2ee303df15fb889a0922959c04f61726f2cce46ce759d80cc31e2c3558b2a89",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-16T20:37:48.000Z"
+        },
+        {
+          "headline": "Energy watchdog Ofgem targeted by cyber attack",
+          "summary": "Ofgem, the energy watchdog, was forced to take some of its systems offline earlier this week after it was hit by a cyber attack.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=a3f9f347b0bba200dce2969b71ac69f78ac7b69dd341910de4db26c9f5ae433d",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-16T20:15:40.000Z"
+        },
+        {
+          "headline": "Microsoft’s Satya Nadella Just Poked a Hole in Wall Street’s Trillion-Dollar AI Spending Spree",
+          "summary": "Microsoft's CEO says more computing power is not always the answer, yet his company keeps pouring billions into it. Why Nadella's new essay could unsettle the chipmakers and cloud giants that Wall Street is counting on.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=d207edb5ec34c77c854735078f847287206d5497cdca69661a4358aaedd3af98",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-16T20:10:21.000Z"
+        },
+        {
+          "headline": "Oracle Is Rising After Earnings. Is the Worst Over for a Stock Down 46% This Year?",
+          "summary": "Oracle is outgrowing every major hyperscaler, yet it trades cheaper than two of them while burning billions in cash. Whether the market fears the financing more than it values the growth could decide where this battered stock goes next.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=921e24ab7c92e9b4ba0adea6940ad61e226a8dba73ba803cc258399d9086f38a",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-16T19:47:39.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 2,
+      "ticker": "GILD",
+      "name": "Gilead Sciences",
+      "sectorEtf": "XLV",
+      "prevClose": 154.43,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 7,
+      "streakReturnPct": -11.71,
+      "drawdownPct": 13.38,
+      "rsi": 29.8,
+      "volumeRatio": 1.42,
+      "signalMet": false,
+      "reasonChart": "하락장 분위기에서 7일 연속 하락하여 -11.71% 낙폭을 기록하고 있습니다. RSI(14)가 29.8로 30 미만 과매도 영역에 진입한 가운데 거래량 비율은 1.42로 증가했습니다.",
+      "reasonNews": "주요 치료제에 대한 캐나다 협상 타결 및 주 1회 HIV 치료제 검토 착수 등 긍정적 소식과 메디케어 약가 이슈가 공존합니다.",
+      "reasonFlow": "헬스케어 섹터 ETF(XLV)는 5일 수익률 -4.98%와 함께 자금 유출 흐름을 나타내고 있습니다.",
+      "summary": "7일 연속 하락 및 거래량 증가와 함께 RSI 29.8을 기록한 제약주",
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.118
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.141
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.074
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.15
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.102
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.021
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.02
+        }
+      ],
+      "news": [
+        {
+          "headline": "What Would It Take For Medicare To Break Gilead Stock?",
+          "summary": "If you own Gilead Sciences, one daily HIV pill matters more to your money than anything else it sells. Biktarvy brought in nearly half of the company's sales in 2025. On its October 29 earnings call, Gilead said Medicare has set a price for the drug about 38% below list, starting in 2028. How much damage could that lower price do.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=427ecfc071cf51c305013f9051c5a3f501ebf8750f9b2e3aaaa5e483ad41c7c8",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-16T13:09:09.000Z"
+        },
+        {
+          "headline": "Gilead Concludes Pan-Canadian Negotiations for HEPCLUDEX® (bulevirtide), Advancing Public Access for Canadians with Hepatitis Delta",
+          "summary": "Gilead Sciences, Inc. (NASDAQ: GILD) today announced the successful completion of negotiations with the pan-Canadian Pharmaceutical Alliance (pCPA) for HEPCLUDEX® (bulevirtide). The resulting Letter of Intent (LOI) establishes agreed-upon terms for public funding, clearing a pivotal national milestone and enabling provincial, territorial, and federal drug plans to assess the therapy for inclusion on their public formularies.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=067d60d12e8572589c5e10243c867a2fbde25259cbf8767d9af80d75aa4a1268",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-16T13:05:00.000Z"
+        },
+        {
+          "headline": "Assembly Biosciences Looks Cheap Ahead Of Its HDV Results",
+          "summary": "I believe Assembly Biosciences' bull case relies on its two Phase 2 assets for chronic hepatitis D and recurrent genital herpes.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=6778c42af74adf0d24876c941b0515fd6d604a01de0ab780f3f91c0d14fd6c71",
+          "source": "SeekingAlpha",
+          "publishedAt": "2026-12-15T21:04:53.000Z"
+        },
+        {
+          "headline": "Move Over Magnificent Seven: Market Expert Says ‘Time to Go From MAG to G.L.A.M.’ – Here’s the 4 Stocks",
+          "summary": "Market expert Jay Woods has a new stock acronym for AI stocks heading into 2027 and it&#39;s not the names you would expect.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=2bc7fccdfce977495a9a6529b1e2be1cd50a13714def8e22fbd1f2d006c698bb",
+          "source": "Benzinga",
+          "publishedAt": "2026-12-15T17:19:07.000Z"
+        },
+        {
+          "headline": "Gilead, Merck Gain FDA, EMA Review for Once-Weekly HIV Pill",
+          "summary": "GILD and MRK advance their once-weekly HIV pill, ISL/LEN, toward potential U.S. and EU approvals, as an alternative to daily pills and long-acting injections.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=f6f536332811123c1dc25b8a099f63869995a51846ca10861bba96f372c23ebe",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-15T15:08:00.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 3,
+      "ticker": "EXC",
+      "name": "Exelon",
+      "sectorEtf": "XLU",
+      "prevClose": 42.8,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 6,
+      "streakReturnPct": -6.88,
+      "drawdownPct": 8.27,
+      "rsi": 28.3,
+      "volumeRatio": 1.08,
+      "signalMet": false,
+      "reasonChart": "시장 하락장 속에서 6일 연속 하락하며 -6.88%의 주가 조정을 받았습니다. RSI(14)가 28.3까지 낮아져 단기 낙폭 과대 신호를 나타내고 있습니다.",
+      "reasonNews": "417억 달러 규모의 전력망 투자 관련 분석과 모건스탠리의 목표주가 49달러 하향 조정 뉴스가 전해졌습니다.",
+      "reasonFlow": "유틸리티 섹터 ETF(XLU)는 5일 수익률 -4.19%로 순유출 상태입니다.",
+      "summary": "6일 연속 하락으로 RSI 28.3까지 내려앉은 유틸리티 종목",
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.057
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.02
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.015
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.073
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.036
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.005
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.027
+        }
+      ],
+      "news": [
+        {
+          "headline": "Exelon Corporation (EXC) vs. AEP and DUK: Can a $41.7 Billion Grid Investment Turn Into Sustainable Earnings Growth?",
+          "summary": "Is EXC a good stock to buy? We came across a bullish thesis on Exelon Corporation on Astute Optics – US’s Substack. In this article, we will summarize the bulls’ thesis on EXC. Exelon Corporation’s share was trading at $42.77 when that thesis was published. The stock is unchanged in 3 months. EXC’s trailing and forward P/E […]",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=3ddee332014e3d9954fa179a486f5efa47e7c3006fa0d75ab1ad48cc96ddf30d",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-15T23:20:24.000Z"
+        },
+        {
+          "headline": "Morgan Stanley Maintains Equal-Weight on Exelon, Lowers Price Target to $49",
+          "summary": "Morgan Stanley  analyst David Arcaro   maintains Exelon (NASDAQ:EXC) with a Equal-Weight and lowers the price target from $50 to $49.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=08968a8e1407ce50ba8cee03f45ea8a9484ae6ca2a332835c0a7fbe6646c12bd",
+          "source": "Benzinga",
+          "publishedAt": "2026-12-15T11:44:07.000Z"
+        },
+        {
+          "headline": "Why Has FirstEnergy's Multiple Fallen While Its Stock Rose?",
+          "summary": "A lower price-to-earnings multiple, what investors pay for each dollar of a company's profit, usually reads as a cheaper stock, and FirstEnergy's multiple has fallen a long way. In September 2023 the stock traded at about 37 times its profit over the previous twelve months. At the close on Friday, December 11, it traded at 21.5 times. Is FirstEnergy a cheaper stock now.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=d2dfbce3393fad84bbd41d8adb1f648ed01f84a6c925f9b9197a36b5013afac6",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-14T17:06:28.000Z"
+        },
+        {
+          "headline": "Is Exelon Stock Underperforming the S&P 500?",
+          "summary": "Exelon has underperformed the broader market over the past year, while analysts remain neutral on the company’s future prospects.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=33ba35bc3cef934c36f8c666ed31260bb244a1422c630d0deb81f9f60ffd71cf",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-14T12:58:36.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 4,
+      "ticker": "PAYX",
+      "name": "Paychex",
+      "sectorEtf": "XLI",
+      "prevClose": 106.38,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 7,
+      "streakReturnPct": -8.52,
+      "drawdownPct": 10.22,
+      "rsi": 32.4,
+      "volumeRatio": 1.34,
+      "signalMet": false,
+      "reasonChart": "하락장 흐름에서 7일 연속 하락해 -8.52%의 손실률을 보이고 있습니다. RSI(14)는 32.4 수준이며 거래량 비율은 1.34로 평소 대비 늘어났습니다.",
+      "reasonNews": "클로드 연동 AI 인력 인텔리전스 출시 소식과 모건스탠리의 목표가 108달러 하향 소식이 확인됩니다.",
+      "reasonFlow": "산업재 섹터 ETF(XLI)는 5일 수익률 -4.55%를 기록하며 순유입이 발생하지 않았습니다.",
+      "summary": "7일 연속 하락 속 거래량 비율 1.34를 나타내는 산업재 종목",
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "01:30~02:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.201
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.069
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.02
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.059
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.085
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.094
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.128
+        }
+      ],
+      "news": [
+        {
+          "headline": "Paychex Brings Expert-Enabled Workforce Intelligence to Claude with WISE",
+          "summary": "New connector further expands Paychex’s AI-powered workforce intelligence into the tools businesses already useWISE agents enable business leaders to take action and automate workflows across broader AI platforms, now including ClaudeNew connector enables customers to securely access their workforce data and insights within Claude while maintaining permissions and governance coupled with the security, context, and expertise of WISEIntegrates WISE’s workforce intelligence, built on decades of Pay",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=27df70351a92dbe51f3ea958d8a0ae70df3e6d7a0d64e65141e56ef8005c19ff",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-16T14:00:00.000Z"
+        },
+        {
+          "headline": "Paychex: Monitoring The Mix, Margins, And Full-Year Trajectory",
+          "summary": "The bull case for Paychex: PEO momentum supports 7%-8% growth guidance, while shares trade below 19x free cash flow versus a 25x five-year average.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=da446848c39cf7e8a764fe6d6c6bc23e781cfa939a8cf611eb4c3b6a2fc79012",
+          "source": "SeekingAlpha",
+          "publishedAt": "2026-12-16T08:00:00.000Z"
+        },
+        {
+          "headline": "Paychex (PAYX) Reports Next Week: Wall Street Expects Earnings Growth",
+          "summary": "Paychex (PAYX) doesn't possess the right combination of the two key ingredients for a likely earnings beat in its upcoming report. Get prepared with the key expectations.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=1c9b5a31bec6f8edabce64e5d4f39fd05bf009ecdb7eb7ac150355400467eb64",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-15T14:00:02.000Z"
+        },
+        {
+          "headline": "Morgan Stanley Maintains Equal-Weight on Paychex, Lowers Price Target to $108",
+          "summary": "Morgan Stanley  analyst James Faucette   maintains Paychex (NASDAQ:PAYX) with a Equal-Weight and lowers the price target from $109 to $108.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=6f0289dc647f4080d3324d947ba6196b65bc8f08f151041f8b2317bbe9308a8d",
+          "source": "Benzinga",
+          "publishedAt": "2026-12-15T08:43:52.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 5,
+      "ticker": "ADSK",
+      "name": "Autodesk",
+      "sectorEtf": "XLK",
+      "prevClose": 216.88,
+      "priorityGroup": 1,
+      "streakType": "down",
+      "streakDays": 5,
+      "streakReturnPct": -9.67,
+      "drawdownPct": 15.18,
+      "rsi": 31.3,
+      "volumeRatio": 1.04,
+      "signalMet": false,
+      "reasonChart": "하락장 국면에서 5일 연속 하락세를 나타내며 -9.67% 하락했습니다. 고점 대비 낙폭이 15.18%에 달하며 RSI(14)는 31.3으로 과매도선 근처에 위치합니다.",
+      "reasonNews": "최근 1개월간 18% 하락 위험 분석과 AI를 활용한 소프트웨어 현대화 협력 결과가 보고되었습니다.",
+      "reasonFlow": "기술 섹터 ETF(XLK)는 5일 기준 -4.73% 하락하며 자금 유출세입니다.",
+      "summary": "5일 연속 하락 및 20일 고점 대비 15.18% 하락한 소프트웨어주",
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "01:30~02:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.038
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.173
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.237
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.131
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.055
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.005
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.08
+        }
+      ],
+      "news": [
+        {
+          "headline": "Is Autodesk Stock Riskier Than The Market?",
+          "summary": "If you own Autodesk (ADSK) stock, the past month has been uncomfortable. It has lost about 18%, roughly twice the S&P 500's fall of about 9%. The reason to stay calm is a business whose customers keep renewing the software they design with. But how much risk are you carrying if the market keeps falling.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=998c1d5798640084eec4de1fdbc9e4b1362b25f04b92e177d8609c988e55b62f",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-16T12:12:01.000Z"
+        },
+        {
+          "headline": "Can U.S. software stocks shake off AI volatility for a steadier 2027?",
+          "summary": "Investing.com -- The data points to more volatility, not less, heading into 2027. Software has moved from \"growth darling\" to \"AI-disruption debate\", and that debate is still open.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=d0f28b1c0fbe517c16b121dd156f138a4411ac561350c4261724a207816e3084",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-15T13:02:53.000Z"
+        },
+        {
+          "headline": "Why Should You Think About Autodesk Stock Differently Now?",
+          "summary": "Autodesk stock costs about 5.8 times the past year's sales, against 3 times for the S&P 500, so it helps to know what you're paying for. A year ago, management emphasized bringing design and building together in one place online. It no longer presents that as the whole plan. It wants to help customers run what they've built, too. What you own is still mostly the older business, but you're already helping to pay for the new part.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=229c977164126f984f903dc5fabf084e37408f816eb5851c5e28be8cf28b639e",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-15T12:34:16.000Z"
+        },
+        {
+          "headline": "Autodesk (NASDAQ:ADSK) as a Quality Stock Built for Durable Compounding",
+          "summary": "Autodesk passes a quality-investing screen with strong growth, high returns and cash flow, though liquidity and leverage risks merit closer review.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=878d660ce34ab983dfb806e3ccd74cfe9800dd20e563463fcb6a12b319a4134f",
+          "source": "ChartMill",
+          "publishedAt": "2026-12-15T11:10:37.000Z"
+        },
+        {
+          "headline": "Globant Demonstrates the Impact of Its AI Pods Through Autodesk Assemble Modernization Project",
+          "summary": "Globant (NYSE: GLOB), a global company focused on driving enterprise reinvention through AI, today unveiled the results of an AI-native software modernization initiative conducted in collaboration with Autodesk, a global leader in design and make technology. Using AI Pods available at Glob.AI, Globant's AI native service model, the project modernized a complex legacy codebase for Autodesk's Assemble™solution while delivering measurable gains in speed, cost efficiency, and application performance",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=c266691e5c1b8c3a6c38efde20b6fa9361d8559302b4ebdec2333b0f7fe68979",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-14T17:20:00.000Z"
+        }
+      ],
+      "result": null
+    }
+  ],
+  "topPickReason": "MSFT는 5일 연속 하락하며 RSI가 27.9로 후보군 중 가장 강한 과매도 수치를 보이고 있습니다. GILD나 PAYX가 7일 연속 하락했음에도 MSFT는 20일 고점 대비 16.92%나 밀려 단기 기술적 반등 폭에 대한 기대가 더 큽니다. 따라서 가격 메리트와 과매도 강도 측면에서 나머지 4종목 대비 1위 후보로 가장 적합하다고 판단합니다.",
+  "sectorBonus": {
+    "etf": "XLY",
+    "sectorName": "경기소비재",
+    "ret5dPct": -3.01,
+    "volumeChangePct": -13.78,
+    "inflow": false,
+    "ticker": "TSLA",
+    "name": "Tesla",
+    "prevClose": 366.18,
+    "streakType": "up",
+    "streakDays": 3,
+    "streakReturnPct": 5.26,
+    "rsi": 45.2,
+    "volumeRatio": 0.87,
+    "reason": "3일 연속 상승(+5.3%), RSI 45, 거래량 0.87배",
+    "summary": null,
+    "why": null,
+    "reasonChart": null,
+    "reasonNews": null,
+    "reasonFlow": null,
+    "buyWindow": "05:30~06:00",
+    "sellWindow": "23:30~00:30",
+    "news": [
+      {
+        "headline": "Did Robotaxi Competition Just Shift Uber Stock's Investment Narrative?",
+        "summary": "Recent updates around Uber Technologies focus on partnerships in autonomous driving and retail, including fully driverless rides in Las Vegas through Motional and long-term robotaxi plans with Rivian, while Tesla and Waymo advance their own self-driving services. An interesting twist is that Uber is committing large resources to autonomous partnerships just as rivals roll out lower priced robotaxis, which raises practical questions about who captures trip economics when the driver cost...",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=dcf21812d4a84c8a0f1a57127591d18cdcff9964080b9a670b4d8ea53fa8104b",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-16T23:21:09.000Z"
+      },
+      {
+        "headline": "SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia.",
+        "summary": "A SpaceX AI chip could be ready for service by 2029, according to a published report.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=ac5d00981b99545fa2745672495d1a957389b183a18b375e3f0aebe8b3b70447",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-16T22:50:00.000Z"
+      },
+      {
+        "headline": "SpaceX partners with Broadcom to develop custom AI chip, Reuters reports",
+        "summary": "Investing.com -- SpaceX (NASDAQ:SPCX) is developing a custom artificial intelligence chip in partnership with Broadcom Inc (NASDAQ:AVGO), Reuters reported Wednesday, citing two people briefed on the plans. The initiative positions Elon Musk’s aerospace and technology firm to diversify its silicon supply chain and potentially reduce its reliance on Nvidia.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=0bd672a8e5ba4434212e0ebeb4cc527ee842b7f400b542204a5665a2d6f3fa51",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-16T22:33:11.000Z"
+      },
+      {
+        "headline": "Tesla kicks off regulatory push to bring robotaxi service to California",
+        "summary": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=e7fbbdb0399d9c88e95449560cecf3e165573734d3771787743cb78bf7bf5dbf",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-16T22:30:49.000Z"
+      },
+      {
+        "headline": "Musk Admits “Traffic Will Get Much Worse With Autonomous Vehicles.” Tesla’s Robotaxi Collects on Every Extra Mile",
+        "summary": "Key TakeawaysElon Musk told Tim Pool that “traffic will get much worse with autonomous vehicles,” just as Tesla opened $5 Cybercab rides in Miami. People travel more once driving stops being a chore, and every extra trip is a paid fare for Tesla’s robotaxi.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=00a3708de82200d091d91af0d70a9bf10a7c2196362a1bc359bc4c963853bc4f",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-16T21:58:33.000Z"
+      }
+    ]
+  }
+}
