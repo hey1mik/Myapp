@@ -192,7 +192,14 @@
           "publishedAt": "2026-12-16T19:47:39.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-16",
+        "open": 423.4,
+        "close": 422.29,
+        "returnPct": -0.26,
+        "isHit": false,
+        "judgedAt": "2026-12-18T00:54:20.004Z"
+      }
     },
     {
       "rank": 2,
@@ -298,7 +305,14 @@
           "publishedAt": "2026-12-15T15:08:00.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-16",
+        "open": 152.86,
+        "close": 155.24,
+        "returnPct": 1.56,
+        "isHit": true,
+        "judgedAt": "2026-12-18T00:54:20.004Z"
+      }
     },
     {
       "rank": 3,
@@ -395,7 +409,14 @@
           "publishedAt": "2026-12-14T12:58:36.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-16",
+        "open": 42.47,
+        "close": 42.79,
+        "returnPct": 0.75,
+        "isHit": false,
+        "judgedAt": "2026-12-18T00:54:20.004Z"
+      }
     },
     {
       "rank": 4,
@@ -492,7 +513,14 @@
           "publishedAt": "2026-12-15T08:43:52.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-16",
+        "open": 104.73,
+        "close": 107.13,
+        "returnPct": 2.29,
+        "isHit": true,
+        "judgedAt": "2026-12-18T00:54:20.004Z"
+      }
     },
     {
       "rank": 5,
@@ -598,7 +626,14 @@
           "publishedAt": "2026-12-14T17:20:00.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-16",
+        "open": 214.97,
+        "close": 216.81,
+        "returnPct": 0.86,
+        "isHit": false,
+        "judgedAt": "2026-12-18T00:54:20.004Z"
+      }
     }
   ],
   "topPickReason": "MSFT는 5일 연속 하락하며 RSI가 27.9로 후보군 중 가장 강한 과매도 수치를 보이고 있습니다. GILD나 PAYX가 7일 연속 하락했음에도 MSFT는 20일 고점 대비 16.92%나 밀려 단기 기술적 반등 폭에 대한 기대가 더 큽니다. 따라서 가격 메리트와 과매도 강도 측면에서 나머지 4종목 대비 1위 후보로 가장 적합하다고 판단합니다.",
