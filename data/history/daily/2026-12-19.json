@@ -1,0 +1,693 @@
+{
+  "recDate": "2026-12-19",
+  "sessionDate": "2026-12-18",
+  "generatedAt": "2026-12-19T00:55:47.959Z",
+  "aiStatus": "ok",
+  "market": {
+    "regime": "up",
+    "qqqClose": 677.9,
+    "qqqMa20": 648.34
+  },
+  "sectorFlows": [
+    {
+      "etf": "XLK",
+      "sectorName": "기술",
+      "ret5dPct": 7.82,
+      "volumeChangePct": -12.77,
+      "inflow": false
+    },
+    {
+      "etf": "XLC",
+      "sectorName": "커뮤니케이션",
+      "ret5dPct": 2.71,
+      "volumeChangePct": -4.42,
+      "inflow": false
+    },
+    {
+      "etf": "XLY",
+      "sectorName": "경기소비재",
+      "ret5dPct": 2.08,
+      "volumeChangePct": -8.07,
+      "inflow": false
+    },
+    {
+      "etf": "XLP",
+      "sectorName": "필수소비재",
+      "ret5dPct": -0.16,
+      "volumeChangePct": -12.43,
+      "inflow": false
+    },
+    {
+      "etf": "XLV",
+      "sectorName": "헬스케어",
+      "ret5dPct": -0.79,
+      "volumeChangePct": 9.83,
+      "inflow": false
+    },
+    {
+      "etf": "XLI",
+      "sectorName": "산업재",
+      "ret5dPct": 1.5,
+      "volumeChangePct": 6.91,
+      "inflow": true
+    },
+    {
+      "etf": "XLE",
+      "sectorName": "에너지",
+      "ret5dPct": 2.09,
+      "volumeChangePct": 28.89,
+      "inflow": true
+    },
+    {
+      "etf": "XLF",
+      "sectorName": "금융",
+      "ret5dPct": 1.1,
+      "volumeChangePct": 35.13,
+      "inflow": true
+    },
+    {
+      "etf": "XLB",
+      "sectorName": "소재",
+      "ret5dPct": -1.81,
+      "volumeChangePct": 2.61,
+      "inflow": false
+    },
+    {
+      "etf": "XLU",
+      "sectorName": "유틸리티",
+      "ret5dPct": 2.77,
+      "volumeChangePct": 14.6,
+      "inflow": true
+    },
+    {
+      "etf": "XLRE",
+      "sectorName": "부동산",
+      "ret5dPct": 1.68,
+      "volumeChangePct": 3.93,
+      "inflow": true
+    }
+  ],
+  "picks": [
+    {
+      "rank": 1,
+      "ticker": "CEG",
+      "name": "Constellation Energy",
+      "sectorEtf": "XLU",
+      "prevClose": 273.67,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 5,
+      "streakReturnPct": 21.13,
+      "drawdownPct": 0,
+      "rsi": 60.4,
+      "volumeRatio": 2.32,
+      "signalMet": false,
+      "reasonChart": "상승장 흐름 속에서 5일 연속 상승하며 21.13% 상승률을 기록했고, 20일 최고가 대비 하락률 0%로 강한 추세를 유지하고 있습니다. RSI14는 60.4, 거래량 비율은 2.32배를 기록하고 있습니다.",
+      "reasonNews": "원전 플릿 운영에 인공지능을 적용하는 Project Atlas를 출범했으며 백악관 자문관의 마이크로리액터 발언 등으로 원자력 관련주 랠리가 이어졌습니다.",
+      "reasonFlow": "유틸리티 섹터(XLU)는 5일간 2.77% 상승하고 거래량이 14.6% 증가하며 순유입(inflow)을 기록했습니다.",
+      "summary": "섹터 자금 순유입과 원전 AI 프로젝트 모멘텀을 바탕으로 5일 연속 상승세를 이어가는 유틸리티 종목입니다.",
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "01:30~02:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.107
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.019
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.189
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.081
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.042
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.041
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.002
+        }
+      ],
+      "news": [
+        {
+          "headline": "Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer.",
+          "summary": "Constellation Energy has gotten caught up in the AI trade, but these AI deals haven't actually kicked in just yet.",
+          "headlineKo": "컨스텔레이션 에너지 5년 후 주가는? 3개 원전 계약에 답 있다",
+          "summaryKo": "컨스텔레이션 에너지는 AI 테마주로 주목받고 있으나, 관련 계약들의 효과는 아직 본격적으로 나타나지 않았습니다.",
+          "url": "https://finnhub.io/api/news?id=827cb0eef88aa0573ba69acc5b954e280b36ab421766796fbdf1a4de701afbea",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-18T23:05:01.000Z"
+        },
+        {
+          "headline": "NuScale Soars 15% as Nuclear Stocks Rally: White House Adviser Hails “The New American Nuclear Renaissance”",
+          "summary": "Key TakeawaysNuScale Power stock rose 15% as Oklo, Centrus Energy and Constellation Energy rallied on a White House adviser’s praise for two microreactors that reached criticality this week. Neither reactor is NuScale’s, and it has had no binding order since Romania’s Nuclearelectrica ended their partnership on Dec.",
+          "headlineKo": "원전주 랠리에 뉴스케일 15% 급등…백악관 자문 \"美 원전 르네상스 도래\"",
+          "summaryKo": "백악관 자문관이 이번 주 임계에 도달한 마이크로원자로 2기를 호평하자 오클로, 센트러스 에너지, 컨스텔레이션 에너지와 함께 뉴스케일 파워 주가가 15% 상승했습니다. 다만 해당 원자로는 뉴스케일의 제품이 아니며, 루마니아 원자력공사와의 파트너십 종료 이후 신규 확정 수주는 없는 상태입니다.",
+          "url": "https://finnhub.io/api/news?id=0bd950138d2ad65979deb486c0120a09dc8e52a22a7a872f6321725ce1a80615",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-18T20:52:12.000Z"
+        },
+        {
+          "headline": "Constellation Energy (CEG) Rolls Out Project Atlas For Its Nuclear Fleet",
+          "summary": "Constellation Energy (NasdaqGS:CEG) has launched Project Atlas, an AI driven program focused on nuclear fleet operations. The initiative applies artificial intelligence to scheduling, monitoring, and analysis across Constellation's nuclear units to refine day to day workflows. Management describes Project Atlas as designed to support real time decision making while keeping existing nuclear safety protocols in place. Project Atlas is a headline move, but Constellation Energy still has other...",
+          "headlineKo": "컨스텔레이션 에너지, 원전 운영 AI 프로그램 '프로젝트 아틀라스' 도입",
+          "summaryKo": "컨스텔레이션 에너지가 원전 운영 최적화를 위해 인공지능 기반의 '프로젝트 아틀라스'를 시작했습니다. 이 프로그램은 기존 안전 규정을 유지하면서 실시간 의사결정을 지원하고 일상 업무를 효율화하도록 설계되었습니다.",
+          "url": "https://finnhub.io/api/news?id=4a2cccac559c09ceca12590d3d99581a2bb4d22c71d5a7f7f8b63f840f257363",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-18T18:09:36.000Z"
+        },
+        {
+          "headline": "What Could Go Wrong With Vistra Stock?",
+          "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+          "headlineKo": "비스트라 주가, 잠재적 리스크는 무엇인가",
+          "summaryKo": "미 의회가 중국산 자동차 수입 금지 법안을 통과시켰으며, 테슬라는 이에 대한 중국의 대응에 210억 달러의 이해관계가 걸려 있습니다.",
+          "url": "https://finnhub.io/api/news?id=8d448b0ac9ee0f948ec01f075be02e86ca808b19893125f83f3e17c5288f349f",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-18T17:19:11.000Z"
+        },
+        {
+          "headline": "What Moved Constellation Energy Stock?",
+          "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+          "headlineKo": "컨스텔레이션 에너지 주가 흔든 요인은?",
+          "summaryKo": "미 의회가 중국산 자동차 수입 금지 법안을 가결한 가운데, 테슬라는 중국 측 조치에 210억 달러 규모의 사업이 걸려 있습니다.",
+          "url": "https://finnhub.io/api/news?id=51a1259c17aa9e74af36edd0a824fce48cc6168527186bc8996d7c6b72633c0b",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-18T15:52:35.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 2,
+      "ticker": "FTNT",
+      "name": "Fortinet",
+      "sectorEtf": "XLK",
+      "prevClose": 189.82,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 4,
+      "streakReturnPct": 12.74,
+      "drawdownPct": 0,
+      "rsi": 68.4,
+      "volumeRatio": 3.06,
+      "signalMet": false,
+      "reasonChart": "상승장 환경에서 4일 연속 상승해 12.74%의 수익률을 보였으며 20일 최고가 대비 하락률 0%를 나타냈습니다. 거래량 비율 3.06배에 RSI14는 68.4입니다.",
+      "reasonNews": "Wells Fargo의 사이버보안 섹터 목표주가 상향 및 호평에 힘입어 주가가 8.76% 급등하는 등 보안주 랠리를 주도했습니다.",
+      "reasonFlow": "기술 섹터(XLK)는 5일간 7.82% 상승했으나 거래량이 -12.77% 감소하여 자금 유입은 미달했습니다.",
+      "summary": "애널리스트 목표가 상향과 거래량 3.06배 동반으로 4일 연속 상승한 사이버보안 강세 종목입니다.",
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "01:30~02:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.299
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.462
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.482
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.412
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.427
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.323
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.282
+        }
+      ],
+      "news": [
+        {
+          "headline": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+          "summary": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones.",
+          "headlineKo": "다우 선물 상승세…크라우드스트라이크·테슬라 등 매수 권역 진입",
+          "summaryKo": "미국 증시가 3일 연속 강세를 이어가고 있습니다. 크라우드스트라이크, 테슬라, 스페이스X 등 17개 종목이 매수 적정 구간에 진입했습니다.",
+          "url": "https://finnhub.io/api/news?id=a224fd4108f5b020b3c89578d92c3787f96c1b7be2ac5b5b4b06f662e310509c",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-18T21:41:58.000Z"
+        },
+        {
+          "headline": "Palo Alto Networks Stocks Jump 7.41% to a Record as Wells Fargo Lifts Target",
+          "summary": "Wells Fargo named cybersecurity a top software bet for 2027 and raised its Palo Alto target to $540, leading a sector-wide rally.",
+          "headlineKo": "팔로알토 네트웍스 7.4% 급등 사상 최고치…웰스파고 목표가 상향",
+          "summaryKo": "웰스파고가 사이버보안을 2027년 최선호 소프트웨어 업종으로 꼽고 팔로알토 네트웍스의 목표주가를 540달러로 상향하면서 업종 전반의 랠리를 이끌었습니다.",
+          "url": "https://finnhub.io/api/news?id=3e1f64fae24e14d76860d86c87a47dace0cc7f2e2035928b592ef1db26fedeeb",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-18T17:58:03.000Z"
+        },
+        {
+          "headline": "Fortinet Stocks Jump 8.76% as Cybersecurity Rally Broadens",
+          "summary": "Fortinet led the security group higher after Wells Fargo raised targets across the sector in its 2027 software outlook.",
+          "headlineKo": "포티넷 주가 8.8% 급등…사이버보안주 랠리 확산",
+          "summaryKo": "웰스파고가 2027년 소프트웨어 산업 전망을 통해 업종 전반의 목표주가를 높이면서 포티넷이 보안주 상승세를 주도했습니다.",
+          "url": "https://finnhub.io/api/news?id=980fdd86b470229c333c06b851c86d673a0296d2e26b06d46b35971f53d0077c",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-18T17:57:06.000Z"
+        },
+        {
+          "headline": "Palo Alto Soars 5%, Zscaler Up 7% as Wells Fargo Tips Cybersecurity as a 2027 Winner",
+          "summary": "Key TakeawaysPalo Alto Networks rose 5% after Wells Fargo named cybersecurity a 2027 winner. IT executives named Palo Alto and CrowdStrike top share gainers, and Zscaler, Cloudflare and Fortinet rose too.",
+          "headlineKo": "웰스파고 \"사이버보안주 유망\"…팔로알토 5%·지스케일러 7% 급등",
+          "summaryKo": "웰스파고가 사이버보안 분야를 유망 섹터로 지목하자 팔로알토 네트웍스가 5% 올랐습니다. IT 경영진 설문에서 점유율 확대 기대주로 꼽힌 팔로알토와 크라우드스트라이크 외에 지스케일러, 클라우드플레어, 포티넷도 동반 상승했습니다.",
+          "url": "https://finnhub.io/api/news?id=98dc644ca59bc2c9c36e28b573b3af36d4709b455ec4392c28b265356bc26b23",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-18T17:19:45.000Z"
+        },
+        {
+          "headline": "AI Spending to Accelerate Cybersecurity Market Growth in 2027, BofA Securities Says",
+          "summary": "Palo Alto Networks (PANW), CrowdStrike (CRWD), Fortinet (FTNT) and Cloudflare (NET) are positioned t",
+          "headlineKo": "BofA \"AI 투자 확대로 2027년 사이버보안 시장 성장 가속\"",
+          "summaryKo": "팔로알토 네트웍스, 크라우드스트라이크, 포티넷, 클라우드플레어 등이 시장 성장의 수혜를 입을 수 있는 위치에 있습니다.",
+          "url": "https://finnhub.io/api/news?id=c97cf9767e7f6bc971d64dcdb1d68528775c04ac5a3d8094a349d8132818b4be",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-18T17:09:18.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 3,
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "sectorEtf": "XLK",
+      "prevClose": 391.05,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 4,
+      "streakReturnPct": 12.33,
+      "drawdownPct": 0,
+      "rsi": 67.5,
+      "volumeRatio": 2.89,
+      "signalMet": false,
+      "reasonChart": "상승장 속에서 4일 연속 상승세를 기록하며 12.33% 올랐고 20일 최고가 대비 하락률 0%의 탄탄한 흐름입니다. RSI14는 67.5이며 거래량 비율은 2.89배입니다.",
+      "reasonNews": "강력한 AI 칩 수요와 1,250억 달러 매출 전망을 바탕으로 반도체 업계 우려를 딛고 반등세를 나타냈습니다.",
+      "reasonFlow": "기술 섹터(XLK)는 5일간 7.82% 상승했으나 거래량이 -12.77% 줄어 자금 순유입 기준에는 미치지 못했습니다.",
+      "summary": "AI 칩 수요와 1,250억 달러 매출 전망에 힘입어 4일 연속 신고가 흐름을 보이는 대형 반도체주입니다.",
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "00:30~01:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.072
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.081
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.05
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.142
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.148
+        }
+      ],
+      "news": [
+        {
+          "headline": "Should You Sell Broadcom Stock After a 20% Rally Since Its Earnings Report?",
+          "summary": "The chip designer's guidance hasn't changed since Dec. 9, but its stock price has.",
+          "headlineKo": "실적 발표 후 20% 뛴 브로드컴, 지금 팔아야 할까",
+          "summaryKo": "브로드컴의 실적 전망치는 12월 9일 이후 변하지 않았으나, 주가는 그사이 크게 뛰었습니다.",
+          "url": "https://finnhub.io/api/news?id=2a4ff51f8eb7860a8ee7a5cbca7424fdf0b4ecc6219a4c5dcb0c463ccea8d643",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-18T23:37:02.000Z"
+        },
+        {
+          "headline": "This TSX stock may have 75% upside despite a recent rocky run, analyst says",
+          "summary": "The Week in Stocks: What's in store for AI stocks and gold in 2027, which companies could be Bill C-39 winners and more",
+          "headlineKo": "\"최근 부진 겪은 캐나다 TSX 상장주, 75% 상승 여력\" 애널리스트 분석",
+          "summaryKo": "이번 주 증시 전망에서는 2027년 AI 및 금 관련 주식의 흐름과 함께 C-39 법안의 수혜를 입을 기업들을 다룹니다.",
+          "url": "https://finnhub.io/api/news?id=756a0537f2e02c8ec745912a0fe885f562488ca051d7e1aebfd7be268dc1d1f6",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-18T22:37:06.000Z"
+        },
+        {
+          "headline": "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
+          "summary": "Broadcom shares recovered from early selling pressure as strong AI chip demand and an ambitious $125 billion revenue outlook helped investors look past fresh concerns about the semiconductor industry.",
+          "headlineKo": "머스크 '스페이스X 부인'·마이크론 급락에도 브로드컴 주가 반등",
+          "summaryKo": "견조한 AI 반도체 수요와 1,250억 달러의 매출 목표에 힘입어 브로드컴 주가는 초기 매도세를 딛고 반등에 성공했습니다.",
+          "url": "https://finnhub.io/api/news?id=26b6354e4b9e5c9d5ebd8121b40df27abae062e77c48cfe44e940fa7735a1387",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-18T22:23:29.000Z"
+        },
+        {
+          "headline": "Anthropic market cap tops $2 trillion as stock soars to record high",
+          "summary": "Anthropic finished the week with plenty to celebrate: The stock hit a record high, its six-day winning streak remains intact, and shares are poised to join a major index.",
+          "headlineKo": "앤스로픽 시총 2조 달러 돌파…주가 사상 최고치 경신",
+          "summaryKo": "앤스로픽 주가가 사상 최고치를 경신하며 6일 연속 상승세를 이어갔습니다. 주요 지수 편입 기대감도 주가 상승에 긍정적으로 작용하고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=9c2cfeed442d31fbb687ee0b865f3875ce4ff48e8bebfce5184c4003298ba375",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-18T22:10:09.000Z"
+        },
+        {
+          "headline": "Nvidia’s Pricing Power Is “Shrinking Before Our Eyes,” Investors Expect. AMD and Broadcom Get the Opening",
+          "summary": "Key TakeawaysNvidia expects its gross margin to fall to 71% to 72% in the quarter ending in January, down from 74. 8% in its latest quarter.",
+          "headlineKo": "\"엔비디아 가격 결정력 약화\"…AMD·브로드컴에 기회 열리나",
+          "summaryKo": "엔비디아는 1월로 끝나는 분기 매출총이익률이 직전 분기의 74.8%에서 71~72% 수준으로 낮아질 것으로 예상하고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=f827fa84676e2db260968493a4d0abdc2ca80f772d379c7f3b9e1f506b218741",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-18T21:50:22.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 4,
+      "ticker": "TXN",
+      "name": "Texas Instruments",
+      "sectorEtf": "XLK",
+      "prevClose": 299.9,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 3,
+      "streakReturnPct": 15.77,
+      "drawdownPct": 0,
+      "rsi": 56.6,
+      "volumeRatio": 3.54,
+      "signalMet": false,
+      "reasonChart": "상승장 분위기 속에서 3일 연속 상승하며 15.77% 반등했고 20일 최고가 대비 하락률 0%를 회복했습니다. 거래량 비율은 3.54배, RSI14는 56.6으로 안정적입니다.",
+      "reasonNews": "기술주 반등 국면에서 실적 개선 가능성과 AI 인프라 구축의 중요성으로 주목받는 상위 종목에 포함되었습니다.",
+      "reasonFlow": "기술 섹터(XLK)는 5일 수익률 7.82%를 보였으나 거래량이 -12.77% 감소해 순유입은 발생하지 않았습니다.",
+      "summary": "3.54배의 거래량 증가와 3일 연속 15.77% 상승으로 고점을 회복한 기술주입니다.",
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "03:30~04:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.195
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.023
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.214
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.227
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.243
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.174
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.152
+        }
+      ],
+      "news": [
+        {
+          "headline": "SEALSQ Targets $50 Million in 2027 Revenue as Texas Instruments Deal Takes Shape",
+          "summary": "SEALSQ (NASDAQ:LAES) expects revenue to rise to at least $28.5 million in 2026 and is targeting $50 million in 2027, as it seeks to turn investments in post-quantum security technology into commercial sales and licensing revenue. During a business update call, executives outlined a series of agreem",
+          "headlineKo": "SEALSQ, TI 제휴 가시화로 2027년 매출 5,000만 달러 목표",
+          "summaryKo": "SEALSQ는 양자 내성 암호 보안 기술 투자를 상업적 매출로 연결하며 2026년 최소 2,850만 달러, 2027년 5,000만 달러의 매출을 달성하겠다고 밝혔습니다.",
+          "url": "https://finnhub.io/api/news?id=86d5f8b01985e7c3f8d048330a001684071032f07af9aac9500f1fb17e6f0316",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-18T21:12:18.000Z"
+        },
+        {
+          "headline": "What Changed For Monolithic Power Stock, And What Didn't?",
+          "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+          "headlineKo": "모놀리식 파워 주가, 무엇이 변했고 무엇이 그대로인가",
+          "summaryKo": "미 의회가 중국산 자동차 수입 금지 법안을 처리한 가운데, 테슬라는 중국 당국의 반응에 210억 달러 규모의 사업이 영향을 받게 됩니다.",
+          "url": "https://finnhub.io/api/news?id=e9aa1f38d2aabfd6797564fb7a6647f96662e6a600cebbdb91df54f1adde2383",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-18T20:44:53.000Z"
+        },
+        {
+          "headline": "What Just Happened To Applied Materials Stock?",
+          "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+          "headlineKo": "어플라이드 머티어리얼즈 주가, 시장에서 무슨 일 있었나",
+          "summaryKo": "미 의회가 중국산 자동차 수입 금지 법안을 가결하면서 테슬라는 중국 측 조치에 210억 달러가 걸린 중대한 기로에 섰습니다.",
+          "url": "https://finnhub.io/api/news?id=b108be86b0bc2111ee74609cdd49d24eff3aaf37571be1e64a464863102d1411",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-18T16:31:01.000Z"
+        },
+        {
+          "headline": "Micron Q1 Earnings Beat Estimates on Higher Prices and AI Demand",
+          "summary": "MU's record Q1 results reflect sharp memory price increases and AI demand, while customer commitments and sold-out HBM extend visibility.",
+          "headlineKo": "마이크론 1분기 호실적…메모리 가격 상승과 AI 수요 견인",
+          "summaryKo": "마이크론의 1분기 실적은 가파른 메모리 가격 상승과 견조한 AI 수요에 힘입어 시장 예상치를 웃돌았습니다. HBM 조기 매진과 고객사 주문이 이어지며 향후 실적 가시성도 높아졌습니다.",
+          "url": "https://finnhub.io/api/news?id=bab22900729bacd1d7dcd0586b66e896c109d460c382d036a9f333f640b58cd2",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-18T12:58:00.000Z"
+        },
+        {
+          "headline": "Tech Stocks Rebound: Here Are 5 Top-Ranked Names to Watch",
+          "summary": "With tech stocks rebounding and a potential Santa Claus Rally on the horizon, these five stocks stand out for their improving earnings prospects and importance to the AI infrastructure buildout.",
+          "headlineKo": "기술주 반등 국면, 주목해야 할 우량주 5선",
+          "summaryKo": "기술주 반등과 연말 산타 랠리 기대감이 커지는 가운데, 실적 개선세와 AI 인프라 구축 핵심 기업으로서 매력적인 5개 종목이 주목받고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=a784b825e9df5b0fa23cf86f3c39a594ba529c807ed01f8d92a511d503129d36",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-17T21:47:00.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 5,
+      "ticker": "CRWV",
+      "name": "CoreWeave",
+      "sectorEtf": "XLK",
+      "prevClose": 55.51,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 4,
+      "streakReturnPct": 40.35,
+      "drawdownPct": 0,
+      "rsi": 57.4,
+      "volumeRatio": 1.6,
+      "signalMet": false,
+      "reasonChart": "상승장 흐름에서 4일 연속 상승하며 40.35% 급등했고 20일 최고가 대비 하락률 0%를 나타냈습니다. RSI14는 57.4이고 거래량 비율은 1.6배입니다.",
+      "reasonNews": "플로리다 192.5MW AI 데이터센터 캠퍼스 추진과 인프라 구축을 위한 43억 달러 규모 투자등급 대출 확보 소식이 전해졌습니다.",
+      "reasonFlow": "기술 섹터(XLK)는 5일간 7.82% 상승했으나 거래량이 -12.77% 감소하며 자금 유입은 아니었습니다.",
+      "summary": "43억 달러 대출 확보 및 데이터센터 계획 속에 4일간 40.35% 상승한 AI 인프라 종목입니다.",
+      "buyWindow": "03:30~04:30",
+      "sellWindow": "05:30~06:00",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.047
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.001
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.014
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.077
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.112
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.011
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.066
+        }
+      ],
+      "news": [
+        {
+          "headline": "What To Expect From The New Stocks Joining The S&P 500 And Nasdaq-100",
+          "summary": "The Nasdaq-100 and S&P 500 will undergo a quarterly rebalancing on Friday. Here's the outlook for the new entrants.",
+          "headlineKo": "S&P 500·나스닥 100 신규 편입 종목 전망은",
+          "summaryKo": "나스닥 100과 S&P 500 지수가 금요일 분기별 정기 리밸런싱을 진행합니다. 새롭게 편입되는 종목들의 향후 전망을 살펴봅니다.",
+          "url": "https://finnhub.io/api/news?id=f2a46a23824c42102820d3bae86289305c515e37e4bc56509f0f9be475488b76",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-18T21:56:20.000Z"
+        },
+        {
+          "headline": "Renting GPUs Now Means Paying “as Much as 40% or 50%” Upfront. That’s Bad News for CoreWeave",
+          "summary": "Key TakeawaysThree-year GPU rentals from neoclouds can now require 40% to 50% of the contract upfront, up from about 30% six months ago, Modal CEO Erik Bernhardsson said. That tilts buyers toward owning GPUs, which is bad news for CoreWeave and Nebius, whose growth rests on long rental contracts.",
+          "headlineKo": "GPU 대여료 최대 50% 선납 요구 확산…코어위브에 악재",
+          "summaryKo": "네오클라우드의 3년 단위 GPU 대여 계약 시 선납금 비중이 계약금의 40~50%까지 치솟았습니다. 이에 따라 기업들이 GPU 자체 구매로 돌아서면서 장기 대여 사업을 하는 코어위브 등에 악재가 되고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=984b3ca0b51f33ebabc2fe9e829e0134c116e09e1c405428fcf028915755d6d6",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-18T21:36:39.000Z"
+        },
+        {
+          "headline": "IREN Stock’s Massive Sell-Off May Be Overlooking One Key Detail",
+          "summary": "IREN (IREN) stock’s massive sell-off may be overlooking an important detail about how the company funds its expansion. Shares of the Sydney, Australia-based neocloud have plunged roughly 83% from their 52-week high of $70.71, down as much as 84.3% at their December 14 low of $11.07 — including a brutal 72.8% collapse in just 10 weeks from $40.65 on October 1, according to TipRanks market data. Tightening credit conditions following the Federal Reserve’s December 9 rate hike to 4.00%–4.25% also r",
+          "headlineKo": "폭락한 IREN 주가, 시장이 놓치고 있는 핵심 변수는?",
+          "summaryKo": "호주 시드니 기반 네오클라우드 기업 IREN 주가가 고점 대비 80% 이상 폭락했으나 시장이 자금 조달 구조를 간과했을 가능성이 제기됩니다. 미 연준의 금리 인상에 따른 신용 경색 우려도 주가 급락에 영향을 미쳤습니다.",
+          "url": "https://finnhub.io/api/news?id=d69efa95fa851798757677d52484edf6bb5a243f74c46795fb902a8646df845e",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-18T21:16:00.000Z"
+        },
+        {
+          "headline": "CoreWeave (CRWV) Secures $4.3 Billion Investment Grade Loan",
+          "summary": "CoreWeave (NasdaqGS:CRWV) outlined plans for a 192.5 megawatt AI data center campus in Indiantown, Florida, repurposing a Superfund site. The Indiantown proposal includes a focus on hiring and training local workers for construction and ongoing data center operations. CoreWeave secured a $4.3b investment-grade delayed draw term loan to fund AI infrastructure buildout and lower its cost of debt. The new Florida AI campus plan and $4.3b loan package deserves weighing alongside the rest of our...",
+          "headlineKo": "코어위브, 43억 달러 규모 투자적격 대출 확보",
+          "summaryKo": "코어위브는 플로리다주 인디언타운에 192.5메가와트 규모의 AI 데이터센터 캠퍼스 구축 계획을 발표했습니다. 아울러 AI 인프라 확충과 조달 비용 절감을 위해 43억 달러 규모의 투자적격 대출도 확보했습니다.",
+          "url": "https://finnhub.io/api/news?id=ee44979b05c9ca160eb9f91729557528d303eccd7cda9e74b0908a2fd173eb63",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-18T19:10:13.000Z"
+        },
+        {
+          "headline": "Wall Street isn't buying Micron's earnings, Anthropic setting pace for AI model revenues",
+          "summary": "Market Hang host and SlateStone Wealth chief market strategist Kenny Polcari, along with his panel of experts, weigh in on how Anthropic (ANT) could be setting the pace for AI model revenues across the broader ecosystem. Plus, the team discusses the Micron (MU) results: Revenue is up 366% year over year; they raised forward guidance and announced stock buybacks, yet the stock is in the red. Today's panel includes Yahoo Finance's Senior Business Reporter Brooke DiPalma, Futurum CEO Daniel Newman,",
+          "headlineKo": "마이크론 호실적에도 주가 하락…앤스로픽은 AI 수익화 선도",
+          "summaryKo": "마이크론은 매출 급증과 자사주 매입 발표에도 불구하고 주가가 약세를 보였습니다. 한편 시장에서는 앤스로픽이 AI 생태계 전반의 수익 모델 형성을 주도하고 있다는 평가가 나옵니다.",
+          "url": "https://finnhub.io/api/news?id=94735182cdec25b01f3dc55dee8a24494df735cf910fda468e54c4d3e9be92c3",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-18T18:38:32.000Z"
+        }
+      ],
+      "result": null
+    }
+  ],
+  "topPickReason": "CEG는 기술 섹터 종목들과 달리 소속된 유틸리티 섹터(XLU)로 14.6%의 거래량 증가와 함께 확실한 자금 순유입(inflow)이 뒷받침되고 있습니다. 5일 연속 상승 및 20일 최고가 수준을 유지하면서도 RSI14가 60.4로 과열 부담이 상대적으로 덜합니다. 인공지능 기반 원전 플릿 운영 프로젝트와 원자력 랠리 모멘텀이 맞물려 데이트레이딩 관점에서 가장 매력적인 흐름을 보이고 있습니다.",
+  "sectorBonus": {
+    "etf": "XLU",
+    "sectorName": "유틸리티",
+    "ret5dPct": 2.77,
+    "volumeChangePct": 14.6,
+    "inflow": true,
+    "ticker": "AEP",
+    "name": "American Electric Power",
+    "prevClose": 124,
+    "streakType": "up",
+    "streakDays": 3,
+    "streakReturnPct": 2.46,
+    "rsi": 45.6,
+    "volumeRatio": 2.38,
+    "reason": "3일 연속 상승(+2.5%), RSI 46, 거래량 2.38배",
+    "summary": "자금 유입세인 유틸리티 업종 내에서 3일 연속 상승하며 거래량이 크게 실린 AEP를 주목합니다.",
+    "why": "상승장 흐름 속에서 유틸리티 업종으로의 자금 유입이 확인되며, AEP는 3일 연속 상승세를 기록해 업종 내에서 돋보입니다. 또한 거래량 비율이 2.38배로 확대되었음에도 RSI14가 45.6으로 과열권에 진입하지 않아 추가 상승 여력을 기대해볼 수 있습니다. 데이터센터 전력 수요와 관련된 배당 대형주로서 시장의 관심을 받고 있습니다.",
+    "reasonChart": "최근 3일 연속 상승하며 해당 기간 2.46% 올랐고, 거래량 비율도 2.38배로 크게 증가했습니다. 20일 고점 대비 4.83% 하락한 상태에서 RSI14는 45.6을 기록해 과열 부담이 크지 않은 모습입니다.",
+    "reasonNews": "데이터센터 전력 공급 수요를 충족하며 배당을 지급하는 핵심 대형 유틸리티 종목으로 언급되었습니다. 더불어 최고회계책임자 및 재무 부문 고위 리더십 인사를 단행해 재무 조직을 개편했다는 소식이 전해졌습니다.",
+    "reasonFlow": "유틸리티 섹터(XLU)는 최근 5거래일 동안 2.77% 상승하고 거래량이 14.6% 증가하며 뚜렷한 자금 유입세를 보였습니다.",
+    "buyWindow": "00:30~01:30",
+    "sellWindow": "02:30~03:30",
+    "news": [
+      {
+        "headline": "20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Utility Giants You Never Sell",
+        "summary": "Data centers are hungry for power, and five regulated utilities are positioned to feed them while paying shareholders every quarter. A former Bear Stearns and Lehman broker explains which risks each one carries and why he still calls them keepers.",
+        "headlineKo": "월가 20년 경력자가 꼽은 '절대 팔지 말아야 할 대형 고배당 유틸리티 5선'",
+        "summaryKo": "데이터센터의 전력 수요 급증으로 규제 유틸리티 기업들이 안정적인 배당을 제공하며 수혜를 누리고 있습니다. 베어스턴스와 리먼 출신 브로커가 이들 종목의 리스크와 장기 보유 가치를 설명합니다.",
+        "url": "https://finnhub.io/api/news?id=a19490d8b6079c6d340e21455c5bc1c55b8eabb94805bd282f1f82e78938d980",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-17T17:30:50.000Z"
+      },
+      {
+        "headline": "DTE Energy Stock Has an Opportunity Investors Shouldn’t Overlook",
+        "summary": "A Michigan utility just raised its growth target, swelled its capital plan by nearly $10 billion, and still trades below its neighbors. What is the market missing, and what could keep shares stuck in place?",
+        "headlineKo": "DTE 에너지, 저평가 속 지나칠 수 없는 투자 기회",
+        "summaryKo": "미시간주 유틸리티 기업 DTE 에너지가 성장 목표를 높이고 설비 투자 계획을 100억 달러 가까이 늘렸음에도 동종 업계 대비 저평가되어 거래되고 있습니다.",
+        "url": "https://finnhub.io/api/news?id=fe578530405ac34f0f02cd5506815ce28526098c42f727952945f14c0679ac66",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-17T14:47:16.000Z"
+      },
+      {
+        "headline": "Vista Energy vs. American Electric Power: Peter Thiel’s $123M Shale Bet Signals a Utility Pullback",
+        "summary": "Two companies reported strong quarters, yet Peter Thiel walked away from one and doubled down on the other. One sells Argentine crude abroad, the other powers data centers, and only one of them leaves shareholders paying for its growth.",
+        "headlineKo": "피터 틸의 1.2억 달러 베팅…비스타 에너지 매수·AEP 축소 시사",
+        "summaryKo": "두 기업 모두 양호한 분기 실적을 냈으나 피터 틸은 유틸리티보다 셰일 에너지 기업 비스타 에너지에 주목했습니다. 아르헨티나 원유를 수출하는 비스타와 달리 데이터센터에 전력을 공급하는 AEP는 투자 비용 부담을 주주가 떠안는 구조라는 지적입니다.",
+        "url": "https://finnhub.io/api/news?id=0a23961633254fd20c58cc693dc961686a879c50f19556f1579e3a44486cf8a0",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-16T19:27:33.000Z"
+      },
+      {
+        "headline": "Wednesday’s Top Analysts’ Dividend Stock Calls From Wall Street: Pfizer, General Motors, General Dynamics and More",
+        "summary": "Three firms slashed targets on a 6.5% yielder while HSBC and Morgan Stanley split on two blue-chip names. Income investors face a harder question than which stock wins: does a safe payout mean a safe share price?",
+        "headlineKo": "월가 배당주 투자의견: 화이자·GM·제너럴 다이내믹스 등 점검",
+        "summaryKo": "배당수익률 6.5% 종목의 목표주가가 하향되고 대형 우량주에 대한 투자은행들의 시각이 엇갈리고 있습니다. 배당주 투자자들은 높은 배당금이 주가 안정성을 담보하는지 신중히 따져볼 필요가 있습니다.",
+        "url": "https://finnhub.io/api/news?id=2e5dec1983b66863b62eb3b727ced16511a1be45e2d32d83306c09ec6d44aecb",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-16T13:57:50.000Z"
+      },
+      {
+        "headline": "American Electric Power (AEP) Names Two Senior Finance Leaders",
+        "summary": "American Electric Power Company (NasdaqGS:AEP) named Mia DeMontigny senior vice president, controller, and chief accounting officer. Kate Dixon has been promoted to senior vice president of Finance, expanding her responsibilities within American Electric Power's finance organization. These appointments reshape American Electric Power's senior finance leadership, influencing future reporting priorities and capital decisions. Ask Charlie what the 2 warning signs (1 major) mean for Mia...",
+        "headlineKo": "아메리칸 일렉트릭 파워(AEP), 재무 부문 고위 임원 2명 인사 단행",
+        "summaryKo": "아메리칸 일렉트릭 파워가 미아 드몽티니를 수석부사장 겸 최고회계책임자로 임명하고 케이트 딕슨을 재무 수석부사장으로 승진 발령했습니다. 이번 인사는 회사의 재무 보고 체계와 향후 자본 투자 결정에 영향을 미칠 전망입니다.",
+        "url": "https://finnhub.io/api/news?id=6b5556e25c2038f21ecc8f2b20c9adbaee9e1e328247d5327ab4865afa4b11b5",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-16T13:14:30.000Z"
+      }
+    ]
+  }
+}

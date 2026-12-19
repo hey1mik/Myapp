@@ -192,7 +192,14 @@
           "publishedAt": "2026-12-17T22:04:00.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-18",
+        "open": 187.02,
+        "close": 195.25,
+        "returnPct": 4.4,
+        "isHit": true,
+        "judgedAt": "2026-12-19T00:49:07.932Z"
+      }
     },
     {
       "rank": 2,
@@ -298,7 +305,14 @@
           "publishedAt": "2026-12-17T17:54:32.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-18",
+        "open": 50.435,
+        "close": 55.51,
+        "returnPct": 10.06,
+        "isHit": true,
+        "judgedAt": "2026-12-19T00:49:07.932Z"
+      }
     },
     {
       "rank": 3,
@@ -404,7 +418,14 @@
           "publishedAt": "2026-12-17T14:56:06.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-18",
+        "open": 232.78,
+        "close": 240.62,
+        "returnPct": 3.37,
+        "isHit": true,
+        "judgedAt": "2026-12-19T00:49:07.932Z"
+      }
     },
     {
       "rank": 4,
@@ -510,7 +531,14 @@
           "publishedAt": "2026-12-17T14:56:39.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-18",
+        "open": 266.99,
+        "close": 273.67,
+        "returnPct": 2.5,
+        "isHit": true,
+        "judgedAt": "2026-12-19T00:49:07.932Z"
+      }
     },
     {
       "rank": 5,
@@ -616,7 +644,14 @@
           "publishedAt": "2026-12-17T17:54:20.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-18",
+        "open": 172.125,
+        "close": 175.2,
+        "returnPct": 1.79,
+        "isHit": true,
+        "judgedAt": "2026-12-19T00:49:07.932Z"
+      }
     }
   ],
   "topPickReason": "ARM은 거래량 비율이 2.19배로 다른 후보들(CRWV 1.11배, ALAB 1.13배, CEG 1.28배, MRVL 1.13배) 대비 수급 유입 강도가 가장 압도적입니다. 또한 20일 최고점 대비 하락률 0%를 기록하면서도 RSI가 56.5로 과열 구간에 진입하지 않아 차트상 추가 탄력을 기대하기 유리합니다. 대형 파트너사들과의 로보틱스 오픈소스 표준 주도 및 광범위한 AI 랠리 수혜가 결합되어 있어 당일 데이트레이딩 관점에서 가장 매력적인 종목으로 판단합니다.",

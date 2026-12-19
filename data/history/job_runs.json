@@ -94,5 +94,11 @@
     "finishedAt": "2026-12-18T01:02:48.316Z",
     "status": "success",
     "message": "2026-12-18 추천 생성: ARM, CRWV, ALAB, CEG, MRVL. [번역 실패: 뉴스 번역 HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.] 적중 판정 5건."
+  },
+  {
+    "startedAt": "2026-12-19T00:49:05.601Z",
+    "finishedAt": "2026-12-19T00:55:47.960Z",
+    "status": "success",
+    "message": "2026-12-19 추천 생성: CEG, FTNT, AVGO, TXN, CRWV. 뉴스 번역 30건. 적중 판정 5건."
   }
 ]
