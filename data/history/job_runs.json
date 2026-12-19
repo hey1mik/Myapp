@@ -100,5 +100,11 @@
     "finishedAt": "2026-12-19T00:55:47.960Z",
     "status": "success",
     "message": "2026-12-19 추천 생성: CEG, FTNT, AVGO, TXN, CRWV. 뉴스 번역 30건. 적중 판정 5건."
+  },
+  {
+    "startedAt": "2026-12-19T23:57:34.795Z",
+    "finishedAt": "2026-12-19T23:57:36.885Z",
+    "status": "skipped",
+    "message": "새 거래일 데이터가 없습니다(기준 거래일 2026-12-18, 휴장 또는 주말). "
   }
 ]
