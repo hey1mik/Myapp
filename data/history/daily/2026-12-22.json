@@ -1,0 +1,693 @@
+{
+  "recDate": "2026-12-22",
+  "sessionDate": "2026-12-21",
+  "generatedAt": "2026-12-22T02:50:43.844Z",
+  "aiStatus": "ok",
+  "market": {
+    "regime": "up",
+    "qqqClose": 677.99,
+    "qqqMa20": 651.82
+  },
+  "sectorFlows": [
+    {
+      "etf": "XLK",
+      "sectorName": "기술",
+      "ret5dPct": 10.05,
+      "volumeChangePct": -14.57,
+      "inflow": false
+    },
+    {
+      "etf": "XLC",
+      "sectorName": "커뮤니케이션",
+      "ret5dPct": 5.86,
+      "volumeChangePct": 9.18,
+      "inflow": true
+    },
+    {
+      "etf": "XLY",
+      "sectorName": "경기소비재",
+      "ret5dPct": 1.83,
+      "volumeChangePct": -7.38,
+      "inflow": false
+    },
+    {
+      "etf": "XLP",
+      "sectorName": "필수소비재",
+      "ret5dPct": -2.01,
+      "volumeChangePct": -7.48,
+      "inflow": false
+    },
+    {
+      "etf": "XLV",
+      "sectorName": "헬스케어",
+      "ret5dPct": -0.19,
+      "volumeChangePct": 1.83,
+      "inflow": false
+    },
+    {
+      "etf": "XLI",
+      "sectorName": "산업재",
+      "ret5dPct": 2.84,
+      "volumeChangePct": 3.96,
+      "inflow": true
+    },
+    {
+      "etf": "XLE",
+      "sectorName": "에너지",
+      "ret5dPct": 3.89,
+      "volumeChangePct": 22.12,
+      "inflow": true
+    },
+    {
+      "etf": "XLF",
+      "sectorName": "금융",
+      "ret5dPct": 2.4,
+      "volumeChangePct": 27.5,
+      "inflow": true
+    },
+    {
+      "etf": "XLB",
+      "sectorName": "소재",
+      "ret5dPct": -0.51,
+      "volumeChangePct": -1.78,
+      "inflow": false
+    },
+    {
+      "etf": "XLU",
+      "sectorName": "유틸리티",
+      "ret5dPct": 1.64,
+      "volumeChangePct": -1.83,
+      "inflow": false
+    },
+    {
+      "etf": "XLRE",
+      "sectorName": "부동산",
+      "ret5dPct": 0.92,
+      "volumeChangePct": 1.13,
+      "inflow": true
+    }
+  ],
+  "picks": [
+    {
+      "rank": 1,
+      "ticker": "RKLB",
+      "name": "Rocket Lab",
+      "sectorEtf": "XLI",
+      "prevClose": 61.12,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 3,
+      "streakReturnPct": 13.63,
+      "drawdownPct": 0,
+      "rsi": 57.3,
+      "volumeRatio": 1.68,
+      "signalMet": false,
+      "reasonChart": "상승장 환경 속에서 3일 연속 상승하며 13.63%의 누적 상승률을 보였고 거래량 비율은 1.68로 강한 거래가 동반되었습니다. 20일 최고가 대비 하락률 0%를 유지 중이며 RSI14는 57.3으로 추가 상승 여력이 있는 상태입니다.",
+      "reasonNews": "나사의 LOXSAT 미션을 일렉트론 로켓으로 발사할 예정으로 우주 내 극저온 추진체 관리 등 인프라 파트너십 가능성이 부각되었습니다. 또한 회사가 변혁적 거래를 6개월 조기 마감했다는 소식이 전해졌습니다.",
+      "reasonFlow": "산업재 섹터 ETF인 XLI는 5일 수익률 2.84%, 거래량 변화율 3.96%로 자금 순유입을 기록했습니다.",
+      "summary": "거래량 비율 1.68의 거래 동반 및 산업재 섹터 자금 유입과 LOXSAT 미션 모멘텀이 돋보이는 종목입니다.",
+      "buyWindow": "03:30~04:30",
+      "sellWindow": "01:30~02:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.291
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.283
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.174
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.179
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.34
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.313
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.226
+        }
+      ],
+      "news": [
+        {
+          "headline": "Musk Moved Starship to “Tomorrow.” SpaceX Then Disclosed a “Significant Leak.” Today’s Double Catch Matters More Than the Date",
+          "summary": "Key TakeawaysSpaceX called off Sunday’s Starship launch after a significant leak in its ground-side propellant system, and it’s trying again today to catch both the ship and the booster for the first time. A one-day delay matters much less than whether both stages come back, because reusing them is what makes weekly flights possible.",
+          "headlineKo": "머스크, 스타십 발사 하루 연기…지상 누출에도 핵심은 '동시 회수'",
+          "summaryKo": "스페이스X가 지상 추진체 시스템의 중대한 누출로 스타십 발사를 연기하고 선체와 부스터 동시 회수 도전에 다시 나섭니다. 주간 단위 발사를 실현하는 핵심은 재사용성이므로 하루 지연보다는 1·2단 로켓 회수 성공 여부가 훨씬 중요합니다.",
+          "url": "https://finnhub.io/api/news?id=03c2aac4cb184f2053367c8287abbbcebabcf8f10bf66f4ee143b564e76d4288",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-21T20:01:21.000Z"
+        },
+        {
+          "headline": "AST SpaceMobile Stock Jumps 26% After AT&T, Verizon and T-Mobile Pick It as Their Satellite Partner",
+          "summary": "AST SpaceMobile's shares have been crushed even as its revenue nearly tripled and its satellites near commercial service. Two rival satellite operators are drawing buyers, and their deals may reveal what the market is missing.",
+          "headlineKo": "AST스페이스모바일, 美 3대 통신사 제휴 소식에 26% 급등",
+          "summaryKo": "AST스페이스모바일은 매출이 3배 가까이 늘고 상용화가 임박했음에도 그간 주가가 크게 눌려 있었습니다. 경쟁 위성 기업들의 거래가 활발해지면서 시장이 간과했던 가치가 재조명받고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=d07c3b5b7d49893131b7ed121e23f6d1c670ee1e8a822b375c05f5ce7a54df2a",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-21T17:31:03.000Z"
+        },
+        {
+          "headline": "What Could Rocket Lab (RKLB) LOXSAT Mission Mean For Its Space Infrastructure Role?",
+          "summary": "Rocket Lab (NasdaqGS:RKLB) is set to launch NASA's LOXSAT mission on its Electron rocket, marking an in-orbit test of advanced cryogenic propellant management. The LOXSAT payload is designed to validate technologies for long duration storage and handling of liquid oxygen in space to support future deep-space missions. The mission positions Rocket Lab as a potential infrastructure partner for in-space refueling and related services that NASA may require on future programs. The LOXSAT...",
+          "headlineKo": "로켓랩, NASA 극저온 시험 미션 발사…우주 인프라 입지 넓히나",
+          "summaryKo": "로켓랩이 전자(Electron) 로켓을 통해 NASA의 첨단 극저온 추진제 관리 시험인 LOXSAT 미션을 발사할 예정입니다. 이번 미션을 통해 로켓랩은 향후 NASA의 심우주 탐사에 필요한 궤도 내 연료 보급 파트너로 자리매김할 수 있습니다.",
+          "url": "https://finnhub.io/api/news?id=141a3a4aabd5a7d7d64827c2a13c57395842987316cd68e14b95558efda15404",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-21T17:10:52.000Z"
+        },
+        {
+          "headline": "Jim Cramer Called This $26 AST SpaceMobile “Very Hard to Own”—Then It Dropped a FirstNet Breakthrough",
+          "summary": "Jim Cramer says this satellite stock is a money-losing broadband bet nobody should hold. The author kept buying anyway, backed by a carrier test, a stacked cash pile, and a rival tangled in a merger.",
+          "headlineKo": "짐 크레이머 혹평받던 AST스페이스모바일, 통신망 혁신으로 반격",
+          "summaryKo": "짐 크레이머는 이 위성 주식이 적자 상태인 위험한 베팅이라며 투자를 만류했습니다. 하지만 저자는 통신사 테스트 통과와 탄탄한 현금 보유량, 경쟁사의 합병 혼선을 근거로 매수를 지속하고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=c387ee289fa8ae7a26008717ec02eb4f4bbca9e7c326381ead9a0d9f0e04972b",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-21T15:55:16.000Z"
+        },
+        {
+          "headline": "Rocket Lab Just Closed a Transformative Deal 6 Months Early—Why I Can’t Stop Buying at $57",
+          "summary": "Rocket Lab now owns the factory, the rocket, and the customer, yet the stock still trails where it started the year. One investor explains why he keeps buying, and which risks make him wince.",
+          "headlineKo": "로켓랩, 대형 계약 조기 체결…주가 부진에도 매수 이어지는 이유",
+          "summaryKo": "로켓랩은 제조 공장과 로켓, 고객사를 모두 확보했으나 주가는 여전히 연초 수준을 밑돌고 있습니다. 한 투자자는 몇 가지 리스크에도 불구하고 주식을 계속해서 사들이는 이유를 설명합니다.",
+          "url": "https://finnhub.io/api/news?id=220083447441e592500eb206e514a7aaa2061f75d9bcbf44ae51a96872b3a1ca",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-21T15:35:25.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 2,
+      "ticker": "PLTR",
+      "name": "Palantir Technologies",
+      "sectorEtf": "XLK",
+      "prevClose": 207.04,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 5,
+      "streakReturnPct": 17.71,
+      "drawdownPct": 0,
+      "rsi": 69,
+      "volumeRatio": 0.99,
+      "signalMet": false,
+      "reasonChart": "상승장 기조 속에서 5일 연속 상승하여 17.71% 상승률을 기록했고 거래량 비율은 0.99를 나타냈습니다. 20일 최고가 대비 하락률 0%이며 RSI14는 69.0으로 단기 강세 모멘텀이 이어지고 있습니다.",
+      "reasonNews": "월스트리트에서는 매출 성장 가속화와 고객 기반 확대를 긍정적으로 평가하고 있습니다. 반면 캐시 우드의 매도와 마이클 버리의 숏 포지션 재구축 소식도 동시에 전해졌습니다.",
+      "reasonFlow": "기술 섹터 ETF인 XLK는 5일 수익률 10.05%를 기록했으나 거래량 변화율이 -14.57%로 자금 유입을 기록하지 못했습니다.",
+      "summary": "5일 연속 상승과 견고한 거래량 비율을 유지하는 가운데 밸류에이션 공방이 공존하는 기술주입니다.",
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "01:30~02:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.228
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.26
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.29
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.223
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.207
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.184
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.16
+        }
+      ],
+      "news": [
+        {
+          "headline": "Michael Burry Exits Nvidia Completely In Less Than A Week, Re-Shorts Palantir Over ‘Laughable’ Valuation",
+          "summary": "The investor also said that he has added to his shorts in cybersecurity firms CrowdStrike and Palo Alto Networks, which he termed a “well-dressed solitary point of failure.”",
+          "headlineKo": "마이클 버리, 엔비디아 전량 매도…팔란티어는 '고평가'에 재공매도",
+          "summaryKo": "마이클 버리는 엔비디아 지분을 전량 처분하고 팔란티어에 대한 공매도를 다시 시작했다고 밝혔습니다. 아울러 사이버보안 기업 크라우드스트라이크와 팔로알토 네트웍스에 대한 공매도 비중도 확대했습니다.",
+          "url": "https://finnhub.io/api/news?id=2b608f92ef6c64b51f7c1d12393964499530103c3bdfbe3306accdc9af1484d7",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-21T23:26:49.000Z"
+        },
+        {
+          "headline": "Cathie Wood Is Selling Palantir. Is the AI Stock Still a Buy for 2027?",
+          "summary": "Palantir has been posting stellar sales and earnings growth, but Cathie Wood's Ark Invest has been selling the stock recently.",
+          "headlineKo": "캐시 우드의 팔란티어 매도…AI 대장주 여전히 매수 유효할까",
+          "summaryKo": "팔란티어는 눈부신 매출과 이익 성장을 이어가고 있으나 캐시 우드의 아크인베스트는 최근 지분을 처분했습니다.",
+          "url": "https://finnhub.io/api/news?id=aba7726d2d553adf8c2ea5212cd60f74a43cf3a1e586dd17e18eab3117ea00dc",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-21T21:50:01.000Z"
+        },
+        {
+          "headline": "Anthropic vs. Palantir: Which Valuation Is Harder to Justify?",
+          "summary": "Which of these hypergrowth stocks has a more sustainable valuation?",
+          "headlineKo": "앤스로픽 vs 팔란티어, 더 정당화하기 힘든 밸류에이션은?",
+          "summaryKo": "초고속 성장을 이어가는 두 AI 기업 중 어느 쪽의 밸류에이션이 더 지속 가능한지에 대해 시장의 관심이 쏠리고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=d1a71ae5337469e91021af4c97bedda658f3398f91fb0b724bf28e190231c926",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-21T21:25:01.000Z"
+        },
+        {
+          "headline": "Palantir Stock Is Roaring. Here’s How High It Can Go in 2027.",
+          "summary": "Wall Street remains optimistic about Palantir's prospects, supported by accelerating revenue growth and an expanding customer base.",
+          "headlineKo": "질주하는 팔란티어 주가, 2027년 어디까지 오를까",
+          "summaryKo": "매출 성장 가속화와 고객 기반 확대를 바탕으로 월가는 팔란티어의 장기 전망에 대해 여전히 낙관적인 시각을 유지하고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=9f25cc05835b07623db89ae6568c40fcf4d5f6579fde00a447c36576351bf541",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-21T19:45:32.000Z"
+        },
+        {
+          "headline": "Palantir vs. Snowflake: The Rare Phenomenon That Revenue Trends Reveal to Investors About These AI Data Companies",
+          "summary": "The two enterprises have seen sales soar in the last eight quarters, but one has experienced outsize revenue growth in 2026.",
+          "headlineKo": "팔란티어 vs 스노우플레이크, 매출 추이로 본 AI 데이터 기업의 명암",
+          "summaryKo": "두 기업 모두 지난 8분기 동안 가파른 매출 성장을 기록했습니다. 다만 2026년에 접어들며 한쪽 기업이 압도적인 매출 성장세를 과시하고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=9130204c4928ec6323753020b8b4cf37e9296f20339f4597f624c41ea1a8c063",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-21T19:40:30.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 3,
+      "ticker": "CEG",
+      "name": "Constellation Energy",
+      "sectorEtf": "XLU",
+      "prevClose": 280.73,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 6,
+      "streakReturnPct": 24.26,
+      "drawdownPct": 0,
+      "rsi": 62.9,
+      "volumeRatio": 0.72,
+      "signalMet": false,
+      "reasonChart": "상승장 속에서 6일 연속 상승세를 기록하며 24.26%의 주가 상승을 나타냈습니다. 20일 최고가 대비 하락률 0%를 유지하고 있으며 RSI14는 62.9를 기록 중입니다.",
+      "reasonNews": "뱅크오브아메리카가 투자의견 매수를 유지하면서 목표주가를 346달러에서 371달러로 상향 조정했습니다. 아마존의 원자력 관련 거래 소식 등도 업계 전반의 관심 요인으로 언급되었습니다.",
+      "reasonFlow": "유틸리티 섹터 ETF인 XLU는 5일 수익률 1.64%, 거래량 변화율 -1.83%로 자금 유입이 나타나지 않았습니다.",
+      "summary": "6일 연속 상승세와 함께 BofA의 목표주가 상향 호재를 확보한 유틸리티 종목입니다.",
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "01:30~02:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.107
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.001
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.156
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.046
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.026
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.011
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.016
+        }
+      ],
+      "news": [
+        {
+          "headline": "Amazon's nuclear deal lights up Vistra and X-Energy stocks",
+          "summary": "Amazon bankrolls early work on 12 small reactors in Pennsylvania.",
+          "headlineKo": "아마존 원전 계약 효과에 비스트라·X-에너지 주가 들썩",
+          "summaryKo": "아마존이 펜실베이니아주에 들어설 12기의 소형 원자로 초기 개발 자금을 지원하기로 하면서 관련 기업들이 주목받고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=01353c49ca74eab0ac78ccd481c4eac961b8aa11444e98fc1c7f6cc8c50841a8",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-21T21:16:24.000Z"
+        },
+        {
+          "headline": "What Is Constellation Energy No Longer Telling You?",
+          "summary": "Constellation Energy stock trades at about 2.8 times the company's sales over the past year, a little below the S&P 500 at 3.1 times. At that price you want to know what you are buying, and management now describes the business differently. A year ago it highlighted how many of its power and gas customers renewed, and on its November 2026 call it talked up power sold under contracts running into the 2040s. So what does that change mean for you.",
+          "headlineKo": "콘스텔레이션 에너지, 사업 설명 방식 바꿨다…투자자 영향은?",
+          "summaryKo": "콘스텔레이션 에너지는 고객 갱신율 중심 설명에서 2040년대까지 이어지는 장기 전력 공급 계약으로 사업 강조점을 전환했습니다. 밸류에이션이 S&P 500 평균 수준인 상황에서 이러한 전략 변화가 투자자에게 의미하는 바를 짚어봅니다.",
+          "url": "https://finnhub.io/api/news?id=940db9ec5133360fca40a026e6edfa577bbb093b19109cc97364fdab59a23c69",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-21T18:20:06.000Z"
+        },
+        {
+          "headline": "Could Vistra Actually Climb 47%? Or Is Bank of America Totally Wrong?",
+          "summary": "Key TakeawaysBank of America raised its Vistra price target to $206 from $201 on Dec. 21 and kept its Buy rating.",
+          "headlineKo": "비스트라 주가 47% 더 오를까…BofA, 목표가 206달러 상향",
+          "summaryKo": "뱅크오브아메리카는 비스트라의 목표주가를 기존 201달러에서 206달러로 상향 조정하고 매수 의견을 유지했습니다.",
+          "url": "https://finnhub.io/api/news?id=c3f3163439dc3e229fe8ddb5f43f3f6a7ff0520b0f15828469ae4d508080c1ad",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-21T18:06:33.000Z"
+        },
+        {
+          "headline": "What Would A Short Seller Say About NRG Energy?",
+          "summary": "If you own NRG Energy, the past year has been painful. The stock lost about 27% with dividends counted while the S&P 500 gained about 10%, though the shares have edged up over the past three months as the index fell.",
+          "headlineKo": "S&P 500 오를 때 27% 하락…공매도 세력이 본 NRG 에너지",
+          "summaryKo": "NRG 에너지 주가는 최근 3개월간 소폭 반등했으나 지난 1년간 배당을 포함해 약 27% 하락하며 부진을 겪었습니다. 같은 기간 S&P 500 지수가 약 10% 상승한 것과 크게 대비되는 흐름입니다.",
+          "url": "https://finnhub.io/api/news?id=e88af93ed6c541b8a78b414278aec18e5451403df9227091ae507fb536fe71c7",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-21T18:00:19.000Z"
+        },
+        {
+          "headline": "36% Upside for Constellation Energy? BofA Thinks So, and Here’s How",
+          "summary": "Key TakeawaysBank of America raised its Constellation Energy price target to $371 from $346 on Dec. 21 and kept its Buy rating.",
+          "headlineKo": "콘스텔레이션 에너지, 36% 추가 상승 가능할까…BofA 목표가 상향",
+          "summaryKo": "뱅크오브아메리카는 콘스텔레이션 에너지의 목표주가를 346달러에서 371달러로 올리고 매수 의견을 유지했습니다.",
+          "url": "https://finnhub.io/api/news?id=09b98dcac30f7e8b4fd3d1887e0af0f829b0a552babd5e2dcbc7e50e7040e03e",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-21T17:51:31.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 4,
+      "ticker": "ARM",
+      "name": "Arm Holdings",
+      "sectorEtf": "XLK",
+      "prevClose": 197.2,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 5,
+      "streakReturnPct": 29.82,
+      "drawdownPct": 0,
+      "rsi": 58.4,
+      "volumeRatio": 0.7,
+      "signalMet": false,
+      "reasonChart": "상승장 흐름에서 5일 연속 상승하며 29.82%의 강한 주가 반등을 기록했습니다. 20일 최고가 대비 하락률은 0%이며 큰 상승폭 대비 RSI14는 58.4로 과열 부담이 크지 않은 모습입니다.",
+      "reasonNews": "바클레이즈가 70% 수익률 도달 가능성을 제시했다는 소식과 함께 데이터 센터 로열티가 2배 증가했다는 내용이 전해졌습니다. 반면 오픈AI의 대출 조건 강화 및 소프트뱅크 관련 노출 이슈도 함께 언급되었습니다.",
+      "reasonFlow": "기술 섹터 ETF인 XLK는 5일 수익률 10.05%에도 불구하고 거래량 변화율 -14.57%로 자금 유입이 없었습니다.",
+      "summary": "5일간 29.82% 상승 흐름 속에서도 RSI14가 58.4로 안정적이며 대형 증권사 호평이 있는 종목입니다.",
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "01:30~02:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.298
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.254
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.169
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.221
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.309
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.367
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.439
+        }
+      ],
+      "news": [
+        {
+          "headline": "ARM Holdings Has More Than Halved Over Half a Year: Barclays Says 70% Returns Within Reach",
+          "summary": "Arm built the blueprints inside nearly every major cloud chip, yet profit misses and an AI spending scare gutted its stock. Now a bold Barclays call hinges on one risky pivot, and the first shipments will decide who is right.",
+          "headlineKo": "반년 만에 반토막 난 Arm…바클레이스 \"70% 반등 여력 있다\"",
+          "summaryKo": "Arm은 주요 클라우드 칩의 기반을 설계했으나 실적 부진과 AI 지출 우려로 주가가 급락했습니다. 바클레이스는 사업 전환을 근거로 과감한 반등을 전망하고 있으며, 향후 초도 출하 물량이 성패를 가를 것으로 보입니다.",
+          "url": "https://finnhub.io/api/news?id=53e9ac88f3b9078fae6cae0d7937b9fd08a4b24f3d0c8e00ad0c0f2b3305054e",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-21T12:17:16.000Z"
+        },
+        {
+          "headline": "Anthropic's Nasdaq 100 Debut: What Tesla, SpaceX And Palantir Teach Us About Day One",
+          "summary": "Anthropic (ANT) joins the Nasdaq-100 after index funds bought at a record close. Four of six megacaps fell on entry day. QQQ, QQQM need about $16 billion.",
+          "headlineKo": "앤스로픽의 나스닥 100 입성, 빅테크 데뷔전이 주는 교훈",
+          "summaryKo": "앤스로픽이 사상 최고가 수준에서 지수 추종 펀드의 매수세에 힘입어 나스닥 100 지수에 편입되었습니다. 과거 대형주 다수가 편입 첫날 하락했던 만큼 주요 ETF들의 대규모 자금 유입 여부가 주목받고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=e9eef27ef8f2497a15cbc6c2d56ff59466327a889813b564d9b699be044b33f7",
+          "source": "Benzinga",
+          "publishedAt": "2026-12-21T10:11:13.000Z"
+        },
+        {
+          "headline": "OpenAI Faces “Harsher Demands From Lenders.” Arm Has a Big Problem: SoftBank’s $25 Billion Arm-Backed Loan",
+          "summary": "Key TakeawaysOpenAI’s lenders are demanding tougher terms on chip-backed loans, and Broadcom has agreed to backstop most of the financing for OpenAI’s custom chip, the Financial Times reported. Arm is exposed through its owner: SoftBank Group owns 86.",
+          "headlineKo": "오픈AI 대출 조건 강화…소프트뱅크 담보대출에 Arm 불똥 튀나",
+          "summaryKo": "오픈AI 채권단이 대출 조건을 강화하면서 Arm의 대주주인 소프트뱅크의 대규모 담보대출 리스크가 불거지고 있습니다. 브로드컴이 오픈AI 맞춤형 칩 자금을 지원하기로 합의한 가운데 모기업을 통한 여파가 주목됩니다.",
+          "url": "https://finnhub.io/api/news?id=0dec5d6fd79b6bbf108093e780ce6c545d828db8f1b24dded24b73e2a168bf1f",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-21T07:03:22.000Z"
+        },
+        {
+          "headline": "Arm Holdings’ Data Center Royalties Doubled After Jim Cramer’s Trust Exited",
+          "summary": "We just published the list of 10 Stocks Jim Cramer Changed His Mind About in 2026, and Arm Holdings plc (NASDAQ:ARM) ranked 8th on this list. The AI sell-off brought the Nasdaq-100 to the edge of a bear market on November 25, when the index briefly traded 20% below its record closing high. It recovered […]",
+          "headlineKo": "짐 크레이머 매도 이후…Arm, 데이터센터 로열티 2배 급증",
+          "summaryKo": "짐 크레이머가 신탁에서 지분을 정리한 이후 Arm의 데이터센터 로열티 수익이 2배로 증가했습니다. 최근 AI 관련주 조정으로 나스닥 100 지수가 약세장 직전까지 밀렸다가 점차 회복세를 보이고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=5ec70846dac53cb42e96935d2c35e35cc72f8e37a1daf35c9e27ac03d1bf9b81",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-20T16:45:09.000Z"
+        },
+        {
+          "headline": "1 Reason to Buy Arm Holdings Stock in December",
+          "summary": "Arm stock is well off its high, but one fast-growing market could change that.",
+          "headlineKo": "12월에 Arm 주식을 주목해야 하는 결정적 이유",
+          "summaryKo": "Arm 주가가 고점 대비 크게 조정을 받았으나 빠르게 성장하는 특정 시장이 주가 반등의 계기가 될 수 있습니다.",
+          "url": "https://finnhub.io/api/news?id=1a727b52b4e5c411723ced3c88a7fd65112f77eda5c038ac1bcfd1080509c84f",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-20T10:20:02.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 5,
+      "ticker": "AXON",
+      "name": "Axon Enterprise",
+      "sectorEtf": "XLI",
+      "prevClose": 445.76,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 3,
+      "streakReturnPct": 13.92,
+      "drawdownPct": 0,
+      "rsi": 70.7,
+      "volumeRatio": 0.89,
+      "signalMet": false,
+      "reasonChart": "상승장 흐름을 바탕으로 3일 연속 상승하며 13.92%의 상승률을 나타냈습니다. 20일 최고가 대비 하락률은 0%이나 RSI14가 70.7로 단기 과열권에 진입해 기술적 부담이 있습니다.",
+      "reasonNews": "북미 폭동 진압 장비 시장이 2025년 12억 달러에서 2035년 18억 5,000만 달러로 성장할 것이라는 분석에서 주요 기업으로 언급되었습니다. 장기 현금 흐름 대비 밸류에이션 관련 분석도 제기되었습니다.",
+      "reasonFlow": "산업재 섹터 ETF인 XLI는 5일 수익률 2.84%, 거래량 변화율 3.96%로 자금 유입을 기록했습니다.",
+      "summary": "산업재 섹터 자금 유입의 수혜를 받고 있으나 단기 RSI 지표 과열을 유의해야 하는 종목입니다.",
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.261
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.098
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.049
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.063
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.063
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.06
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.042
+        }
+      ],
+      "news": [
+        {
+          "headline": "Adobe vs. Axon Enterprise: Is the Software Publisher or Taser Maker Seeing the Better Revenue Trend?",
+          "summary": "Adobe's revenue has climbed through the most recent quarters, while Axon Enterprise's sales have also expanded, with its latest reported quarter drawing the closest look.",
+          "headlineKo": "어도비 vs 액손 엔터프라이즈, 매출 성장세 어디가 더 뛰어날까",
+          "summaryKo": "어도비와 액손 엔터프라이즈 모두 최근 분기 동안 견조한 매출 성장을 기록하고 있습니다. 특히 시장에서는 최근 분기 실적에 주목하며 두 기업의 성장 모멘텀을 비교하고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=332a22c46d786a7e2a0ccf607fd7c2afa024b189b616c7c988a78f1fc5c867fe",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-21T18:25:02.000Z"
+        },
+        {
+          "headline": "Ondas Soars 17% in a Week on an Army Counter-Drone Contract as Hegseth Says Drone Buying Is “Moving in Weeks”",
+          "summary": "Key TakeawaysOndas stock rose 17% in a week after War Secretary Pete Hegseth said the Pentagon now buys drones in weeks, and the Army gave its DZYNE unit a counter-drone contract worth up to $500 million. The contract is a ceiling with a first order under $1 million, and analysts’ 2027 revenue estimates already match Ondas’s own target.",
+          "headlineKo": "온다스, 미 육군 안티드론 계약 소식에 주가 17% 급등",
+          "summaryKo": "국방부의 드론 조달 단축 기조와 자회사의 최대 5억 달러 규모 안티드론 계약 체결에 힘입어 온다스 주가가 한 주간 17% 급등했습니다. 첫 주문 규모는 100만 달러 미만이지만 분석가들의 2027년 매출 전망치는 이미 회사 목표치에 부합하고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=489eb6560165d3a23923ee154e8d039cb2771d88c5090dd118376acd0d76bc8b",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-19T10:34:46.000Z"
+        },
+        {
+          "headline": "Axon (AXON) Stock May Be 9% Undervalued Despite Oakland Drone Vote",
+          "summary": "Axon Enterprise has seen big swings in its share price in recent years, and the question for you today is whether the current valuation lines up with the cash the business is expected to generate. With the stock moving around sharply while the underlying contracts and products evolve, the link between price and long term cash flows is what really matters. Over the past 5 years the stock has returned 174.6%, which puts a lot of weight on whether the underlying cash flow profile can support...",
+          "headlineKo": "액손, 변동성에도 주가 9% 저평가 분석 나와",
+          "summaryKo": "액손 엔터프라이즈 주가가 출렁이는 가운데 현재 주가가 미래 현금 흐름 창출력 대비 저평가되어 있다는 분석이 제기되었습니다. 지난 5년간 주가가 174.6% 상승한 만큼 기업의 기초체력이 현 주가를 뒷받침할 수 있을지가 핵심입니다.",
+          "url": "https://finnhub.io/api/news?id=d76a0baef873d3d4928a93ca171b782888b52be254fbaf7c27a6cfd62de745e7",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-19T06:08:54.000Z"
+        },
+        {
+          "headline": "North America Riot Control Equipment Market Forecast to Grow from $1.20 Billion (2025) to $1.85 Billion by 2035, Profiling Axon, Safariland, Combined Systems & 6 Other Key Players",
+          "summary": "Equipment replacement cycles, evolving use-of-force guidance and connected less-lethal technologies are supporting demand, with personnel protection equipment holding about 45% of market value.Dublin, Dec. 18, 2026 (GLOBE NEWSWIRE) -- \"North America Riot Control Equipment Market Size and Share - Growth Analysis Report and Forecast Trends (2026-2035)\" has been added to ResearchAndMarkets.com's offering. North America Riot Control Equipment Market to Reach USD 1.85 Billion by 2035 The North Americ",
+          "headlineKo": "북미 폭동 진압 장비 시장, 2035년 18억 달러 규모 성장 전망",
+          "summaryKo": "장비 교체 주기와 사용 지침 변화, 비살상 장비 수요에 힘입어 북미 폭동 진압 장비 시장이 꾸준히 성장할 것으로 예상됩니다. 액손 등 주요 보안 장비 제조업체들이 개인 보호 장비를 중심으로 늘어나는 수요의 수혜를 입을 전망입니다.",
+          "url": "https://finnhub.io/api/news?id=a84ff9780fe5818496ab7b8274c7e7aede835c67638cfb4f82d7fcd4fa427029",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-18T21:43:00.000Z"
+        },
+        {
+          "headline": "Ondas Soars 9% on $500 Million Army Counter-Drone Contract for Its DZYNE Unit",
+          "summary": "Key TakeawaysOndas shares jumped 9% after the Army gave its DZYNE unit a counter-drone contract worth up to $500 million through 2029. The $500 million is a ceiling, and the first order is under $1 million, so funded orders will decide the award’s value.",
+          "headlineKo": "온다스, 자회사 DZYNE의 5억 달러 미 육군 계약 소식에 9% 상승",
+          "summaryKo": "온다스 자회사 DZYNE이 2029년까지 미 육군에 최대 5억 달러 규모의 안티드론 장비를 납품하기로 계약하면서 주가가 9% 올랐습니다. 5억 달러는 계약 상한액이며 첫 주문은 100만 달러 미만으로 향후 실제 발주 규모가 실적 가치를 결정하게 됩니다.",
+          "url": "https://finnhub.io/api/news?id=2bcd1b309cbbdeeca48befccadedff81f49be2d3eb205344e3eb7ff46f177552",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-18T19:38:59.000Z"
+        }
+      ],
+      "result": null
+    }
+  ],
+  "topPickReason": "RKLB는 후보군 중 유일하게 거래량 비율 1.68을 기록하며 평소 대비 강한 거래가 유입되고 있습니다. 또한 기술 섹터의 자금 유출과 달리 속해 있는 산업재 섹터 ETF(XLI)로 자금이 순유입되고 있어 수급 환경이 우호적입니다. 연속 상승 일수도 3일로 CEG나 PLTR, ARM의 5~6일 연속 상승에 비해 단기 피로도가 상대적으로 덜합니다.",
+  "sectorBonus": {
+    "etf": "XLC",
+    "sectorName": "커뮤니케이션",
+    "ret5dPct": 5.86,
+    "volumeChangePct": 9.18,
+    "inflow": true,
+    "ticker": "GOOGL",
+    "name": "Alphabet (Class A)",
+    "prevClose": 290.16,
+    "streakType": "up",
+    "streakDays": 4,
+    "streakReturnPct": 10.51,
+    "rsi": 54.3,
+    "volumeRatio": 0.98,
+    "reason": "4일 연속 상승(+10.5%), RSI 54, 거래량 0.98배",
+    "summary": "커뮤니케이션 업종의 강한 자금 유입 속에서 4일 연속 상승세를 이어가며 AI 모멘텀을 받는 알파벳입니다.",
+    "why": "자금 유입이 뚜렷한 커뮤니케이션 업종 내에서 4일 연속 상승하며 견고한 추세를 나타내고 있습니다. 또한 RSI(14)가 54.3으로 과열권에 진입하지 않아 추가 상승 여력을 탐색하기에 유리합니다. Gemini Helium AI 모델에 대한 긍정적인 평가와 경쟁력 강화 기대감도 긍정적으로 작용하고 있습니다.",
+    "reasonChart": "4일 연속 상승하며 해당 기간 10.51%의 수익률을 기록했고, 20일 최고가 대비 하락률은 3.27% 수준에 머물러 있습니다. 전일 종가는 290.16달러이며 RSI(14)는 54.3, 거래량 비율은 0.98배를 나타내고 있습니다.",
+    "reasonNews": "Gemini Helium AI 모델에 대한 호평과 클라우드 수요 관망세 속에 주가가 상승했다는 소식이 전해졌습니다. 아울러 경쟁 AI 에이전트 제한 조치에 따라 경쟁력이 강화될 수 있다는 분석가의 낙관적인 평가가 보도되었습니다.",
+    "reasonFlow": "커뮤니케이션 업종 ETF(XLC)는 5거래일 수익률 5.86%, 거래량 변화율 9.18%를 기록하며 자금 유입세를 보이고 있습니다.",
+    "buyWindow": "05:30~06:00",
+    "sellWindow": "23:30~00:30",
+    "news": [
+      {
+        "headline": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
+        "summary": "Alphabet's rally ties to fresh AI momentum as investors watch whether cloud demand keeps pace, today, Dec. 21, 2026.",
+        "headlineKo": "구글 알파벳, 신규 AI 모델 '제미나이 헬륨' 호평에 상승",
+        "summaryKo": "구글의 신규 AI 모델에 대한 시장의 호평이 이어지며 알파벳 주가가 상승세를 탔습니다. 투자자들은 새로운 AI 모멘텀이 클라우드 수요 확대로 이어질 수 있을지 주목하고 있습니다.",
+        "url": "https://finnhub.io/api/news?id=f9152047b37c74f5c0d09e329863caf740a91d0b3fceee297263c7784a0cecd7",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-21T22:20:15.000Z"
+      },
+      {
+        "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
+        "summary": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 models.",
+        "headlineKo": "앤스로픽, 차세대 AI '클로드 오퍼스·소네트 5.6' 전격 출시",
+        "summaryKo": "앤스로픽이 오픈AI의 신규 모델 공개일에 맞춰 클로드 오퍼스 5.6과 소네트 5.6 모델을 동시에 선보였습니다.",
+        "url": "https://finnhub.io/api/news?id=31b12f5b7132908f98ecb1c870f3d306727373014037b7329e91c3fa6c40a436",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-21T21:48:47.000Z"
+      },
+      {
+        "headline": "Why Berkshire is betting on Delta’s premium-airline model",
+        "summary": "Berkshire Hathaway (BRK-B, BRK-A) is doubling down on Delta Air Lines (DAL), with its second-biggest stock purchase this year bringing its stake in the airline above 10%. Yahoo Finance Senior Business Reporter Brooke DiPalma and Senior Autos Reporter Pras Subramanian break down Berkshire's latest portfolio move and why it makes sense.",
+        "headlineKo": "버크셔 해서웨이, 델타항공 지분 10% 돌파…추가 매수 배경은?",
+        "summaryKo": "버크셔 해서웨이가 델타항공에 대한 투자를 늘려 보유 지분을 10% 이상으로 확대했습니다. 이는 올해 버크셔의 주식 매수 중 두 번째로 큰 규모입니다.",
+        "url": "https://finnhub.io/api/news?id=2863f6ebe3d22875258e4e6c2de10ba1e6a8c0f1a9ffe88efb16bb4044fc92cd",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-21T21:35:12.000Z"
+      },
+      {
+        "headline": "Gene Munster Is Now 'Cautiously Optimistic' About Google After Move to Restrict Muse and Grok",
+        "summary": "Quick Read Deepwater Asset Management’s Gene Munster has shifted from cautious to \"cautiously optimistic\" on Alphabet, saying Google’s latest move to restrict rival AI agents could strengthen its competitive position. Starting Feb. 1, 2027, third-party AI agents such as Elon...",
+        "headlineKo": "진 먼스터 \"구글, 타사 AI 에이전트 제한으로 경쟁 우위 강화\"",
+        "summaryKo": "딥워터 자산운용의 진 먼스터는 구글이 경쟁사 AI 에이전트에 대한 제한 조치를 도입함에 따라 알파벳의 시장 경쟁력이 강화될 것으로 평가했습니다.",
+        "url": "https://finnhub.io/api/news?id=bc0283893848e04ceb970484835b95ca7592b4a80e7f58a8abc05b63a3e382ee",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-21T21:30:04.000Z"
+      },
+      {
+        "headline": "Why I’m Bearish on Anthropic (ANT) Despite Claude’s Growth",
+        "summary": "I’m Bearish on Anthropic (ANT) despite Claude’s growth because I think investors are overly optimistic about how profitable the company can ultimately become. To see why, consider that Claude’s developer grew revenue nearly 47% from Q2 to Q3 2026, and yet adjusted operating profit rose just 10%, according to its November 2026 S-1/A filing. Ordinarily, I’d expect profits to catch up as it becomes cheaper to run Claude. My concern is that artificial intelligence (AI) competition could force Anthro",
+        "headlineKo": "클로드의 질주에도 앤스로픽 투자에 신중해야 하는 이유",
+        "summaryKo": "앤스로픽의 가파른 매출 성장세에도 불구하고 최종적인 수익성에 대한 우려로 투자에 신중해야 한다는 의견이 나왔습니다. 치열해지는 AI 시장 경쟁으로 인해 기대만큼의 마진을 확보하기 어려울 수 있다는 분석입니다.",
+        "url": "https://finnhub.io/api/news?id=cf8b55c936583623610711cfab2c2b998f2e7fa8910447070cbd97f4d8f4d5ef",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-21T21:21:00.000Z"
+      }
+    ]
+  }
+}
