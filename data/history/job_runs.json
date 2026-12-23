@@ -118,5 +118,11 @@
     "finishedAt": "2026-12-22T02:50:43.845Z",
     "status": "success",
     "message": "2026-12-22 추천 생성: RKLB, PLTR, CEG, ARM, AXON. 뉴스 번역 30건. 적중 판정 5건."
+  },
+  {
+    "startedAt": "2026-12-23T01:34:58.056Z",
+    "finishedAt": "2026-12-23T01:35:00.136Z",
+    "status": "skipped",
+    "message": "새 거래일 데이터가 없습니다(기준 거래일 2026-12-21, 휴장 또는 주말). "
   }
 ]
