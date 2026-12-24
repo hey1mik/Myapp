@@ -1,0 +1,675 @@
+{
+  "recDate": "2026-12-24",
+  "sessionDate": "2026-12-22",
+  "generatedAt": "2026-12-24T01:49:44.907Z",
+  "aiStatus": "failed",
+  "market": {
+    "regime": "up",
+    "qqqClose": 669.19,
+    "qqqMa20": 652.72
+  },
+  "sectorFlows": [
+    {
+      "etf": "XLK",
+      "sectorName": "기술",
+      "ret5dPct": 8.38,
+      "volumeChangePct": -15.26,
+      "inflow": false
+    },
+    {
+      "etf": "XLC",
+      "sectorName": "커뮤니케이션",
+      "ret5dPct": 7.61,
+      "volumeChangePct": 10.73,
+      "inflow": true
+    },
+    {
+      "etf": "XLY",
+      "sectorName": "경기소비재",
+      "ret5dPct": 3.89,
+      "volumeChangePct": -9.92,
+      "inflow": false
+    },
+    {
+      "etf": "XLP",
+      "sectorName": "필수소비재",
+      "ret5dPct": 0.07,
+      "volumeChangePct": -13.2,
+      "inflow": false
+    },
+    {
+      "etf": "XLV",
+      "sectorName": "헬스케어",
+      "ret5dPct": 1.51,
+      "volumeChangePct": -9.55,
+      "inflow": false
+    },
+    {
+      "etf": "XLI",
+      "sectorName": "산업재",
+      "ret5dPct": 4.55,
+      "volumeChangePct": -5.02,
+      "inflow": false
+    },
+    {
+      "etf": "XLE",
+      "sectorName": "에너지",
+      "ret5dPct": 7.88,
+      "volumeChangePct": 8.31,
+      "inflow": true
+    },
+    {
+      "etf": "XLF",
+      "sectorName": "금융",
+      "ret5dPct": 4.62,
+      "volumeChangePct": -3.28,
+      "inflow": false
+    },
+    {
+      "etf": "XLB",
+      "sectorName": "소재",
+      "ret5dPct": 1.85,
+      "volumeChangePct": -7.27,
+      "inflow": false
+    },
+    {
+      "etf": "XLU",
+      "sectorName": "유틸리티",
+      "ret5dPct": 2.86,
+      "volumeChangePct": -15.15,
+      "inflow": false
+    },
+    {
+      "etf": "XLRE",
+      "sectorName": "부동산",
+      "ret5dPct": 1.68,
+      "volumeChangePct": -4.19,
+      "inflow": false
+    }
+  ],
+  "picks": [
+    {
+      "rank": 1,
+      "ticker": "MCHP",
+      "name": "Microchip Technology",
+      "sectorEtf": "XLK",
+      "prevClose": 66.14,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 6,
+      "streakReturnPct": 16.73,
+      "drawdownPct": 1.05,
+      "rsi": 55.9,
+      "volumeRatio": 1.18,
+      "signalMet": false,
+      "reasonChart": "6일 연속 상승, 20일 고점 대비 1% 하락, RSI 56",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "03:30~04:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.302
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.247
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.167
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.118
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.099
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.155
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.154
+        }
+      ],
+      "news": [
+        {
+          "headline": "Space DC-DC Converter Market Forecast to Grow from $65.36 Million (2026) to $134.43 Million by 2032, Profiling Texas Instruments, Microchip Technology, Vicor & 22 Other Key Players",
+          "summary": "Satellite constellations, electric propulsion and higher payload power density are driving demand for radiation-tolerant, high-efficiency power conversion across commercial, civil, scientific and defense missions.Dublin, Dec. 23, 2026 (GLOBE NEWSWIRE) -- \"Space DC-DC Converter Market - Global Forecast 2026-2032\" has been added to ResearchAndMarkets.com's offering. The Space DC-DC Converter Market research report provides a detailed assessment of the technologies, mission requirements, regional d",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=63c30f1f6d69fa0eaab9cbc05133de1716f9092e716854fd7780edc99c432fb7",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-23T14:30:00.000Z"
+        },
+        {
+          "headline": "Applied Materials Stock: Are You Really Overpaying?",
+          "summary": "Applied Materials stock has lost nearly half its value since late June, yet it still looks expensive. At Monday's close of $317.75, you pay about 23 times adjusted earnings over the past year, a profit measure that leaves out unusual items and adds back stock pay after tax. That is a lot to pay for one year of profit, but this business is growing fast, and the price reads differently once you look two years out. So are you really overpaying.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=d5b76192c484e31cf7cc9b974f904699f88c2a792129252848ae012f780dbe8d",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-22T19:40:03.000Z"
+        },
+        {
+          "headline": "onsemi Declines 46% in 6 Months: Buy, Sell or Hold the Stock?",
+          "summary": "ON's AI data center revenues are growing rapidly, while near-term automotive weakness and a premium valuation support a hold.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=71adee3b3fea69621a42dd387d64e7954ecf67950666d7e4816ee11ab8e823f2",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-22T15:57:00.000Z"
+        },
+        {
+          "headline": "A Carmaker, a Hotel Group and a Household Brands Giant Join the Nasdaq-100",
+          "summary": "The Nasdaq-100 started the holiday week with a new lineup. Five companies entered the index before the open on Monday, December 21, as part of the annual reconstitution that Nasdaq announced on December 11. The newcomers are Anthropic, which joined under the index's Fast Entry provisions, General Motors, Hilton, Kimberly-Clark and Medline. Alnylam Pharmaceuticals, CoreWeave, DexCom, Microchip Technology and Old Dominion Freight Line left the index. Nasdaq says the Nasdaq-100 is tracked by more t",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=d3d654bea31d0f031beb7b3f3474b6cc27ff65cb38a9fc80ca4ac03f7140a78c",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-22T14:00:00.000Z"
+        },
+        {
+          "headline": "Microchip Technology Is 39% Below Its High. Its CEO Just Bought $2 Million of Stock. Should You Buy Too?",
+          "summary": "Key TakeawaysMicrochip Technology CEO Steve Sanghi bought $1. 98 million of stock on Dec.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=9b14799967120ef1f53107d0613093801910f336d362527464430271de06737f",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-22T11:44:21.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 2,
+      "ticker": "APP",
+      "name": "AppLovin",
+      "sectorEtf": "XLK",
+      "prevClose": 497.6,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 6,
+      "streakReturnPct": 15.2,
+      "drawdownPct": 0,
+      "rsi": 73,
+      "volumeRatio": 0.83,
+      "signalMet": false,
+      "reasonChart": "6일 연속 상승, 20일 고점 대비 0% 하락, RSI 73",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "00:30~01:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.151
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.372
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.347
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.24
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.171
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.225
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.199
+        }
+      ],
+      "news": [
+        {
+          "headline": "AppLovin to Acquire Criteo in $1.5 Billion All-Cash Deal",
+          "summary": "The advertising technology company expands its global reach and targets new opportunities in Europe.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=abe24d3f3221a7b10f5e7be3e3029d0940ea20d85d8a5d809ff718e7c154c4bd",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-23T12:18:14.000Z"
+        },
+        {
+          "headline": "AppLovin Just Gained 15% in a Week After Its Criteo Bid: Take Profits, or Buy More?",
+          "summary": "Key TakeawaysAppLovin stock is up 15% in the past week after a $1. 5 billion cash offer for Criteo, though a broad rally also lifted The Trade Desk and Unity Software.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=f34d1a49450bf554a42cf0e425c084b5aa86d9f1fa6cb54aff4c3bf681933ec4",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-23T03:41:45.000Z"
+        },
+        {
+          "headline": "5 Stocks That Turned $100 a Month Into Over $30,000 in 5 Years",
+          "summary": "Of the five stocks that turned $100 a month into more than $30,000 in five years, the winner may have been the hardest to keep buying. A year into the plan, the first $1,200 you’d invested was worth just $188. Would you have put in the next $100? After 12 monthly purchases, you owned about […]",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=87775d0186a04b0610977c4dcad3639016c595cbb6a53e9386098cec29fab65f",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-23T00:19:33.000Z"
+        },
+        {
+          "headline": "Tracking Lone Pine Capital Portfolio - Q3 2026 Update",
+          "summary": "Lone Pine Capital's Q3 2026 portfolio fell to $15.33B from $16.36B, with holdings down to 31 from 34 and new stakes in Amazon, Danaher, and Meta.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=ab0df457fdd3808210dbf146ad30352e8bb389bb011a69f762c3f80148a673cb",
+          "source": "SeekingAlpha",
+          "publishedAt": "2026-12-22T20:37:35.000Z"
+        },
+        {
+          "headline": "Needham Raises AppLovin Stock Target to $550 on Criteo Deal",
+          "summary": "Needham sees the deal as a low-cost way for AppLovin to diversify beyond mobile gaming ads.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=8a1d142c6bfd9eeb4b302dbd8ce17b1ff090f3e3040149153f5927870cc093dd",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-21T18:33:22.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 3,
+      "ticker": "FTNT",
+      "name": "Fortinet",
+      "sectorEtf": "XLK",
+      "prevClose": 196.73,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 6,
+      "streakReturnPct": 16.84,
+      "drawdownPct": 0,
+      "rsi": 71,
+      "volumeRatio": 0.66,
+      "signalMet": false,
+      "reasonChart": "6일 연속 상승, 20일 고점 대비 0% 하락, RSI 71",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "01:30~02:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.35
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.499
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.52
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.43
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.423
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.33
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.307
+        }
+      ],
+      "news": [
+        {
+          "headline": "3 Cybersecurity Stocks Reaching New Highs: Is There More Upside Ahead?",
+          "summary": "As these cybersecurity stocks reach new highs amid AI expansion, can their impressive growth prospects justify their elevated valuations?",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=87a2fe981da6a014ebd4c9a3aa63ee3964c6d1ec15b7b459359c7c86d0a40453",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-23T22:32:00.000Z"
+        },
+        {
+          "headline": "Enterprise Data Loss Prevention Product Market Forecast to Grow from $4.28 Billion (2026) to $6.91 Billion by 2030, Profiling Microsoft, Palo Alto Networks, Fortinet & Other Key Players",
+          "summary": "Cloud migration, zero-trust security and AI-driven autonomous data protection are driving demand, with North America the largest region in 2025 and Asia-Pacific expected to be the fastest-growing region.Dublin, Dec. 23, 2026 (GLOBE NEWSWIRE) -- \"Enterprise Data Loss Prevention (EDLP) Product Market Report 2026\" has been added to ResearchAndMarkets.com's offering. The global enterprise data loss prevention (EDLP) product market is experiencing rapid expansion as organizations strengthen cybersecu",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=9d889fb605b6caeda2f8a3a57f959a185b80984ef1eadaf5418e7bea7f5ab79f",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-23T15:10:00.000Z"
+        },
+        {
+          "headline": "Fortinet Stock Hits 52-Week High — What's Going On?",
+          "summary": "Fortinet stock hits a new 52-week high as cyberattack fears grow and TD Cowen lifts its FTNT price forecast to $225.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=c9d15f239aba4dcef73131f16a41d1d04ec57e7c3e05ae9dd1064abe0e59ee40",
+          "source": "Benzinga",
+          "publishedAt": "2026-12-23T06:44:58.000Z"
+        },
+        {
+          "headline": "Jim Cramer Weighs In On 2027 AI Trade: Why Micron Beats SanDisk And Neoclouds Remain Risky",
+          "summary": "Cramer prefers Micron over cheaper SanDisk, citing its HBM business and long-term supply agreements.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=d2ad3710a859b4ab097d98d499412a95af35c4e07a4f3710cc1c014e52ff3efd",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-23T06:17:25.000Z"
+        },
+        {
+          "headline": "What You Really Own In The HACK Cybersecurity ETF",
+          "summary": "The Amplify Cybersecurity ETF (HACK), a fund of companies that protect business computers from hackers, closed at a record on Monday. It rose about 12% in five trading days, while an S&P 500 fund, which holds the 500 largest US companies, gained about 5%. For people who own a lot of HACK, that is good news with a catch. The run has made the fund a bigger part of their savings than many of them chose.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=c505ab721168257693d1db97f5e54f29b2211d208ceff6ce6d700fcc964288e9",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-22T20:27:08.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 4,
+      "ticker": "META",
+      "name": "Meta Platforms",
+      "sectorEtf": "XLC",
+      "prevClose": 732.04,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 5,
+      "streakReturnPct": 11.3,
+      "drawdownPct": 0,
+      "rsi": 68,
+      "volumeRatio": 0.78,
+      "signalMet": false,
+      "reasonChart": "5일 연속 상승, 20일 고점 대비 0% 하락, RSI 68",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "00:30~01:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.215
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.091
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.115
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.155
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.289
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.345
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.4
+        }
+      ],
+      "news": [
+        {
+          "headline": "Sell iShares Tech ETF (IGM) 15% Below Its High?",
+          "summary": "The iShares Expanded Tech Sector ETF (IGM), a fund of mostly US tech companies, still sits more than 15% below its high of early October. Owners with a big part of their savings in it are asking whether to sell before it drops further. The fund's own record gives no clear signal either way. What fits you depends on what you paid and when you need the money.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=6a8f17fbaad0aee6dcef917d62b50f2be9888e936ef474296632ec518e6ecbe7",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-23T22:45:00.000Z"
+        },
+        {
+          "headline": "Meta Stock: What the EU's TikTok Addictive-Design Fine Means for Meta Platforms",
+          "summary": "Europe just put a price on one app’s endless scrolling, and a bigger social media company could be next.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=cbb6d105a03b3b870dfe379251071d97182ba84fb1f229233ba32fe49d644180",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-23T22:20:03.000Z"
+        },
+        {
+          "headline": "Meta Faces a Competition Review Over WhatsApp AI Access in a 500 Million-User Market",
+          "summary": "Meta shares edged 0.05% lower to $731.70 on Wednesday morning as India's competition commission reviewed a complaint about rival AI agents on WhatsApp.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=ca102d6aa8a120ba700db06e810290903175592e24558b379a989f81a4660f5d",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-23T20:27:11.000Z"
+        },
+        {
+          "headline": "VOX ETF: Almost Half Is Meta and Alphabet",
+          "summary": "The Vanguard Communication Services ETF (VOX) rose almost 8% in the week to December 22, against about 6% for an S&P 500 fund, which holds the 500 largest US companies. Its two largest holdings today are Meta Platforms, which runs social media apps, and Alphabet, which runs an internet search engine and a video site. So a big VOX holding is really a bet on two companies that make most of their money selling ads. Whether to spread that bet depends on how much of your savings it is.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=1ac8e9a97e1e14f0da8fc14ff960410aa814a1248453693d997580302b87791d",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-23T20:20:06.000Z"
+        },
+        {
+          "headline": "Does AOM ETF Protect Your Savings In A Crash?",
+          "summary": "This is for people who keep a large part of their savings in the iShares Core 40/60 Moderate Allocation ETF (AOM), which rose only about 1.4% over the past week. The S&P 500 fund, which holds about 500 of the largest US companies, rose about 6%. AOM mixes stocks and bonds, mostly bonds, as the 40/60 in its name says, so on a typical day over the past year it moved a little under half as much as the S&P 500 fund. It has lost less than stocks in every big fall that began after its launch, but it h",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=cd68d81bfd844102bd1c3ef96064b74ef62f17165e37c2aa4d8c96d015160fce",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-23T19:40:04.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 5,
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "sectorEtf": "XLY",
+      "prevClose": 272.83,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 4,
+      "streakReturnPct": 9.01,
+      "drawdownPct": 0,
+      "rsi": 63,
+      "volumeRatio": 0.92,
+      "signalMet": false,
+      "reasonChart": "4일 연속 상승, 20일 고점 대비 0% 하락, RSI 63",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "01:30~02:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.013
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.02
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.067
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.013
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.065
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.104
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.12
+        }
+      ],
+      "news": [
+        {
+          "headline": "Jim Cramer’s 5 Stocks to Gift a Child for the Next 10 to 20 Years",
+          "summary": "Jim Cramer says to split a child's gift evenly across five stocks, but two of them have never turned a profit and one just stumbled on day one. Which picks carry the real risk for the next two decades?",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=5334b076f26eebd26aebcc4995567079e10908f888d93e268f3a58bc3714d92d",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-23T21:32:56.000Z"
+        },
+        {
+          "headline": "Prediction: Here's What a $1,000 Investment in Amazon Could Be Worth by 2036",
+          "summary": "Amazon's earnings could grow much faster than its share price over the next decade.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=b74234834367b5960bf64d57b7d33dbd1bab2d07752308643aeea13ae882e515",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-23T21:20:02.000Z"
+        },
+        {
+          "headline": "Does iShares AOA Really Make Your Money Safer?",
+          "summary": "Over the past week an S&P 500 fund, which holds the 500 largest US companies, gained about 6% while the iShares Core 80/20 Aggressive Allocation ETF (AOA) rose less than 4%. Whether you hold AOA as one part of your money beside an S&P 500 fund or as most of it, the fair question is whether it really makes your money safer. Its record says yes, but only a little when held as a tenth of your money. Owned on its own, it still lost more than a quarter of its value in 2020.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=c8b331ad8bd55de6a19a5f0be7ef98737f157a4bc104daad18b8f546ffbb6bb1",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-23T19:50:07.000Z"
+        },
+        {
+          "headline": "Is A 60/40 Portfolio Still Right For Retirees?",
+          "summary": "If you are close to retiring or already retired, with a few million dollars saved, you have likely heard the old rule for splitting it. It says to keep about 60% in stocks to grow and 40% in bonds to hold steady. In 2022 bonds fell along with stocks, and many retirees began to doubt the rule. The choice in front of you is whether that split fits your needs, or whether you want more in stocks or less.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=b16cdc9698d2c57c912f5837bbda2daca040436c690e354ca1e38d1afd0c348c",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-23T19:50:07.000Z"
+        },
+        {
+          "headline": "How Would You Fix Take-Two's Profit Margin?",
+          "summary": "Take-Two Interactive Software, the maker of Grand Theft Auto, brought in about $6.4 billion in revenue over the twelve months to September, yet the stock has lagged for years. Counting dividends, the shares returned about 27% over the past five years, against about 70% for the S&P 500.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=63d52d8fdd6c1ec1ea8157c91adf400ebe6f123fa9739a67394a24d0b0c309a1",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-23T19:48:39.000Z"
+        }
+      ],
+      "result": null
+    }
+  ],
+  "topPickReason": null,
+  "sectorBonus": {
+    "etf": "XLE",
+    "sectorName": "에너지",
+    "ret5dPct": 7.88,
+    "volumeChangePct": 8.31,
+    "inflow": true,
+    "ticker": "FANG",
+    "name": "Diamondback Energy",
+    "prevClose": 173.05,
+    "streakType": "up",
+    "streakDays": 4,
+    "streakReturnPct": 6.43,
+    "rsi": 45.6,
+    "volumeRatio": 0.97,
+    "reason": "4일 연속 상승(+6.4%), RSI 46, 거래량 0.97배",
+    "summary": "자금 유입이 뚜렷한 에너지 업종 내에서 4일 연속 상승 흐름을 이어가며 추가 반등 여력을 보이는 종목입니다.",
+    "why": "강한 자금 유입세를 나타내는 에너지 업종 내에서 4일 연속 상승세를 기록하며 견고한 단기 모멘텀을 형성하고 있습니다. 전일 종가 173.05달러 기준 RSI가 45.6으로 과열 부담이 없어 추가적인 상승 추세를 기대해볼 수 있습니다. 시장 전반의 상승세 속에서 바넷 셰일 개발 확장에 따른 시추 인벤토리 확대 가능성도 긍정적인 요인으로 작용합니다.",
+    "reasonChart": "최근 4일 연속 상승하며 해당 기간 6.43%의 수익률을 기록했고, 20일 고점 대비 7.84% 밀린 위치에 있습니다. RSI 14 지표는 45.6으로 과열권 진입 전 상태이며 거래량 비율은 0.97 수준을 나타냅니다.",
+    "reasonNews": "최근 뉴스에서는 다이아몬드백의 바넷 풀필드 개발 추진이 시추 인벤토리를 확장할 수 있다는 분석이 제시되었습니다. 또한 장전 시장에서 에너지 관련 종목들이 전반적으로 상승세를 나타내며 긍정적인 분위기를 보였습니다.",
+    "reasonFlow": "에너지 업종 ETF인 XLE는 5거래일 수익률 7.88%와 거래량 변화율 8.31%를 기록하며 뚜렷한 자금 유입세를 보이고 있습니다.",
+    "buyWindow": "05:30~06:00",
+    "sellWindow": "23:30~00:30",
+    "news": [
+      {
+        "headline": "EOG Resources vs. Diamondback: Which Oil Stock Has the Edge?",
+        "summary": "EOG's lower leverage gives it flexibility if crude prices fall, while FANG's push toward full-field Barnett development could expand its drilling inventory.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=3ab0e8ba52ce8925f3bf736f2f647dbd17245c9d68f9dab5831c703f23228ea6",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-23T15:19:00.000Z"
+      },
+      {
+        "headline": "Vista Energy: Valuation Disconnected From $80/bbl Oil",
+        "summary": "The bull case for Vista Energy: it targets 250,000 barrels per day by 2030, and Brent above $50 could fund capex without additional debt.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=de98ddd2ea884f0655a2021a36acf12d037c41572824b4f581d02777b68cc82c",
+        "source": "SeekingAlpha",
+        "publishedAt": "2026-12-23T12:02:19.000Z"
+      },
+      {
+        "headline": "S&P 500 Premarket Movers: Gilead and Energy Stocks Rise, Chip Equipment Shares Fall",
+        "summary": "Premarket S&P 500 movers include Gilead Sciences and energy stocks advancing, while semiconductor equipment and optical shares decline.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=974b8d68eef80022ce4fdc6f1db6be73b4827ca3d231d4148dfdd1a8a24917ad",
+        "source": "ChartMill",
+        "publishedAt": "2026-12-22T13:36:16.000Z"
+      }
+    ]
+  }
+}

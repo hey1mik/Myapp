@@ -192,7 +192,14 @@
           "publishedAt": "2026-12-21T15:35:25.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-22",
+        "open": 59.825,
+        "close": 56.24,
+        "returnPct": -5.99,
+        "isHit": false,
+        "judgedAt": "2026-12-24T01:42:24.107Z"
+      }
     },
     {
       "rank": 2,
@@ -298,7 +305,14 @@
           "publishedAt": "2026-12-21T19:40:30.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-22",
+        "open": 203.96,
+        "close": 205.75,
+        "returnPct": 0.88,
+        "isHit": false,
+        "judgedAt": "2026-12-24T01:42:24.107Z"
+      }
     },
     {
       "rank": 3,
@@ -404,7 +418,14 @@
           "publishedAt": "2026-12-21T17:51:31.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-22",
+        "open": 276.51,
+        "close": 279.81,
+        "returnPct": 1.19,
+        "isHit": true,
+        "judgedAt": "2026-12-24T01:42:24.107Z"
+      }
     },
     {
       "rank": 4,
@@ -510,7 +531,14 @@
           "publishedAt": "2026-12-20T10:20:02.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-22",
+        "open": 186.36,
+        "close": 187.13,
+        "returnPct": 0.41,
+        "isHit": false,
+        "judgedAt": "2026-12-24T01:42:24.107Z"
+      }
     },
     {
       "rank": 5,
@@ -616,7 +644,14 @@
           "publishedAt": "2026-12-18T19:38:59.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-22",
+        "open": 443.64,
+        "close": 431.99,
+        "returnPct": -2.63,
+        "isHit": false,
+        "judgedAt": "2026-12-24T01:42:24.107Z"
+      }
     }
   ],
   "topPickReason": "RKLB는 후보군 중 유일하게 거래량 비율 1.68을 기록하며 평소 대비 강한 거래가 유입되고 있습니다. 또한 기술 섹터의 자금 유출과 달리 속해 있는 산업재 섹터 ETF(XLI)로 자금이 순유입되고 있어 수급 환경이 우호적입니다. 연속 상승 일수도 3일로 CEG나 PLTR, ARM의 5~6일 연속 상승에 비해 단기 피로도가 상대적으로 덜합니다.",
