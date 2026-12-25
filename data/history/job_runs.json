@@ -130,5 +130,11 @@
     "finishedAt": "2026-12-24T01:49:44.908Z",
     "status": "success",
     "message": "2026-12-24 추천 생성: MCHP, APP, FTNT, META, AMZN (AI 근거 생성 실패, 규칙 기반 대체). [AI 실패: AI 추천 HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. / 번역 실패: 뉴스 번역 HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.] 적중 판정 5건."
+  },
+  {
+    "startedAt": "2026-12-25T01:33:44.848Z",
+    "finishedAt": "2026-12-25T01:41:24.211Z",
+    "status": "success",
+    "message": "2026-12-25 추천 생성: NFLX, FTNT, MCHP, ISRG, CPRT. [번역 실패: 뉴스 번역 HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.] 적중 판정 5건."
   }
 ]

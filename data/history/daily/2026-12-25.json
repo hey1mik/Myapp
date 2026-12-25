@@ -1,0 +1,647 @@
+{
+  "recDate": "2026-12-25",
+  "sessionDate": "2026-12-23",
+  "generatedAt": "2026-12-25T01:41:24.210Z",
+  "aiStatus": "ok",
+  "market": {
+    "regime": "up",
+    "qqqClose": 677.26,
+    "qqqMa20": 654.68
+  },
+  "sectorFlows": [
+    {
+      "etf": "XLK",
+      "sectorName": "기술",
+      "ret5dPct": 6.56,
+      "volumeChangePct": -25.15,
+      "inflow": false
+    },
+    {
+      "etf": "XLC",
+      "sectorName": "커뮤니케이션",
+      "ret5dPct": 7.19,
+      "volumeChangePct": 1.93,
+      "inflow": true
+    },
+    {
+      "etf": "XLY",
+      "sectorName": "경기소비재",
+      "ret5dPct": 4.46,
+      "volumeChangePct": -15.6,
+      "inflow": false
+    },
+    {
+      "etf": "XLP",
+      "sectorName": "필수소비재",
+      "ret5dPct": 0.74,
+      "volumeChangePct": -25.04,
+      "inflow": false
+    },
+    {
+      "etf": "XLV",
+      "sectorName": "헬스케어",
+      "ret5dPct": 1.94,
+      "volumeChangePct": -21,
+      "inflow": false
+    },
+    {
+      "etf": "XLI",
+      "sectorName": "산업재",
+      "ret5dPct": 5.28,
+      "volumeChangePct": -17.94,
+      "inflow": false
+    },
+    {
+      "etf": "XLE",
+      "sectorName": "에너지",
+      "ret5dPct": 7.61,
+      "volumeChangePct": 3.59,
+      "inflow": true
+    },
+    {
+      "etf": "XLF",
+      "sectorName": "금융",
+      "ret5dPct": 4.42,
+      "volumeChangePct": -18.98,
+      "inflow": false
+    },
+    {
+      "etf": "XLB",
+      "sectorName": "소재",
+      "ret5dPct": 2.86,
+      "volumeChangePct": -17.88,
+      "inflow": false
+    },
+    {
+      "etf": "XLU",
+      "sectorName": "유틸리티",
+      "ret5dPct": 3.31,
+      "volumeChangePct": -23.28,
+      "inflow": false
+    },
+    {
+      "etf": "XLRE",
+      "sectorName": "부동산",
+      "ret5dPct": 2.01,
+      "volumeChangePct": -8.16,
+      "inflow": false
+    }
+  ],
+  "picks": [
+    {
+      "rank": 1,
+      "ticker": "NFLX",
+      "name": "Netflix",
+      "sectorEtf": "XLC",
+      "prevClose": 64.75,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 6,
+      "streakReturnPct": 10.55,
+      "drawdownPct": 0,
+      "rsi": 62.3,
+      "volumeRatio": 0.84,
+      "signalMet": false,
+      "reasonChart": "상승장 흐름 속에서 6일 연속 상승하며 10.55% 상승률을 기록했고 20일 최고가 대비 하락률 0%를 유지하고 있습니다. RSI(14) 62.3에 거래량 비율 0.84를 기록하여 과열 신호 없이 견조한 상승 탄력을 보이고 있습니다.",
+      "reasonNews": "주가가 이전 고점 대비 50% 이상 하락해 포워드 PER 20배 이하에 진입하며 매수 기회가 열렸다는 분석과 함께 광고형 요금제 부문의 빠른 성장이 주목받고 있습니다. 다만 월드컵 중계 유료화에 대한 의회 반발 및 연간 30% 이상 하락 등 부정적 이슈도 함께 언급되고 있습니다.",
+      "reasonFlow": "소속된 커뮤니케이션 섹터 ETF(XLC)는 5일 수익률 7.19%와 거래량 변화율 1.93%를 기록하며 주요 업종 중 자금 유입이 확인되었습니다.",
+      "summary": "유일하게 자금 유입을 기록한 커뮤니케이션 섹터 내에서 6일 연속 상승세를 이어가는 종목입니다.",
+      "buyWindow": "04:30~05:30",
+      "sellWindow": "23:30~00:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.008
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.055
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.071
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.059
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.126
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.142
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.076
+        }
+      ],
+      "news": [
+        {
+          "headline": "Is Netflix Stock Cheap Right Now?",
+          "summary": "Netflix has tumbled more than 50% from its June 2025 peak, pushing shares below 20 times forward earnings for the first time ever. Here is why Wall Street's gloom may have opened a rare buying window.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=7910839a023bd49ba591b1044de7f3ff6ed48c9294e901840fafd10725524dde",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-24T20:11:01.000Z"
+        },
+        {
+          "headline": "Netflix World Cup deal sparks 'paywall' backlash in Washington",
+          "summary": "Netflix already has a plan for fans who don’t subscribe. Lawmakers want something far more valuable.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=ddf412c137ab0a14037a063f0bc3575b806ac5c9167a6aff9c024a566370c486",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-24T17:33:00.000Z"
+        },
+        {
+          "headline": "Everything that's gone wrong for Netflix this year",
+          "summary": "Netflix stock lost more than 30% in 2026 as hits, talent, and viewers headed for the exits.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=32fada7c1810f4fcd8a7844c578df3352fff1d2113203c6aae92af34c684da08",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-24T16:51:03.000Z"
+        },
+        {
+          "headline": "What Can Make Netflix Stock A Buy?",
+          "summary": "You may still think of Netflix as a subscription business whose fastest growth is behind it. The stock lost about 30% over the past year, while the S&P 500 gained about 9%, both counting dividends. Yet the ads Netflix shows on its ad-supported plan are growing far faster than the rest of the company, and that could matter for the shares if the growth keeps up and starts to show in total sales. So how fast are the ads growing.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=1aa6aa7ab02d80d26bce60751ad6a311f5b448efc7833f9e3da652fe2d1fc9b5",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-24T16:30:16.000Z"
+        },
+        {
+          "headline": "Jim Cramer vs. Wall Street: 5 Stocks They Disagree On",
+          "summary": "The recent sell-off in the US stock market has exposed differences in how investors view corporate earnings, artificial intelligence spending, and stock valuations heading into 2027. While some see the decline as an opportunity to invest in companies at more attractive prices, others believe that earnings expectations have yet to fully reflect the challenges facing […]",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=0852687a77e275f56963c10c5e316ce16a7125686edb55133b5fea9de7050d96",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-24T12:54:10.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 2,
+      "ticker": "FTNT",
+      "name": "Fortinet",
+      "sectorEtf": "XLK",
+      "prevClose": 199.41,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 7,
+      "streakReturnPct": 18.44,
+      "drawdownPct": 0,
+      "rsi": 71.9,
+      "volumeRatio": 0.51,
+      "signalMet": false,
+      "reasonChart": "상승장 환경에서 7일 연속 상승하며 18.44% 상승해 20일 최고가 대비 하락률 0%를 기록 중입니다. 다만 RSI(14)가 71.9로 과매수권에 진입했고 거래량 비율은 0.51 수준입니다.",
+      "reasonNews": "사이버보안 랠리가 강화되며 주가가 신고가를 경신하고 있다는 소식과 함께 영국 Next DLP를 인수하여 엔터프라이즈 데이터 보호 및 제로 트러스트 솔루션을 확장했다는 소식이 전해졌습니다.",
+      "reasonFlow": "기술 섹터 ETF(XLK)는 5일 수익률 6.56%를 나타냈으나 거래량 변화율 -25.15%로 자금 유출을 나타냈습니다.",
+      "summary": "보안 기업 인수 및 업종 랠리 호재로 7일 연속 상승하며 신고가를 달성한 기술주입니다.",
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "01:30~02:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.393
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.529
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.556
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.472
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.452
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.37
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.344
+        }
+      ],
+      "news": [
+        {
+          "headline": "CIBR, HACK, BUG Hit Record Highs As Cybersecurity Rally Gains Steam — FTNT, PANW Scale New Peaks",
+          "summary": "Cybersecurity is emerging as a top investment theme heading into 2027 as investors bet AI-powered attacks will push businesses to spend more on defense.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=c6c10bbf3665a6839988150c6ddd905a18b705421f2a828ff598e87703f8aa56",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-24T17:33:07.000Z"
+        },
+        {
+          "headline": "Fortinet (FTNT) Adds Enterprise DLP Capabilities With A UK Security Acquisition",
+          "summary": "Fortinet (NasdaqGS:FTNT) has acquired UK based data loss prevention specialist Next DLP, expanding its enterprise data protection toolkit. The deal adds insider risk management, endpoint focused data protection and user behavior monitoring technology to Fortinet's security portfolio. Management is positioning the purchase as part of a push into enterprise DLP solutions aligned with zero trust and AI driven security trends. Fortinet's purchase of Next DLP sits within a wider shift in its...",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=a22ff2011d204aef7f18939267634c0e977a77d4df29bac6e1067e0233349d12",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-24T17:09:41.000Z"
+        },
+        {
+          "headline": "What Next For Synopsys Stock After The Drop?",
+          "summary": "Synopsys stock fell 10.7% on Tuesday, December 22, a day the S&P 500 dipped 0.4% and Cadence Design Systems, on Trefis's peer list for Synopsys, fell even more. The earnings calendar and S&P index releases showed nothing for Synopsys from December 19 to December 22, and the company filed nothing with the SEC on December 21 or 22. If you own the stock, the next thing to watch is its first-quarter report, expected in February 2027, and whether revenue lands inside management's range.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=fcf62504fb56b9d26b1d3253a411af45f263a701846ffbf956d89f640e0b6efa",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-24T14:32:43.000Z"
+        },
+        {
+          "headline": "Any Investor Could Have Made Money on Palo Alto’s Earnings, If They Looked",
+          "summary": "At 4:05 PM on Nov. 18, Palo Alto Networks reported earnings. Within ten minutes six other stocks were rising, and three of its largest competitors were not. A list in its annual report separates them, and an investor who had read it could have made money by morning.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=487c9e6729f5f4334beeb359aa270e9f3ade5e3daf2e0a20e1e6e2b0182d8e84",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-24T02:36:51.000Z"
+        },
+        {
+          "headline": "3 Cybersecurity Stocks Reaching New Highs: Is There More Upside Ahead?",
+          "summary": "As these cybersecurity stocks reach new highs amid AI expansion, can their impressive growth prospects justify their elevated valuations?",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=87a2fe981da6a014ebd4c9a3aa63ee3964c6d1ec15b7b459359c7c86d0a40453",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-23T22:32:00.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 3,
+      "ticker": "MCHP",
+      "name": "Microchip Technology",
+      "sectorEtf": "XLK",
+      "prevClose": 66.85,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 7,
+      "streakReturnPct": 17.98,
+      "drawdownPct": 0,
+      "rsi": 57,
+      "volumeRatio": 0.7,
+      "signalMet": false,
+      "reasonChart": "상승장 국면에서 7일 연속 상승세를 지속하며 17.98%의 상승률을 기록하고 20일 최고가 대비 하락률 0%를 유지하고 있습니다. RSI(14) 57과 거래량 비율 0.7로 안정적인 상승 궤적을 보이고 있습니다.",
+      "reasonNews": "우주 DC-DC 컨버터 시장이 2026년 6,536만 달러에서 2032년 1억 3,443만 달러 규모로 성장할 것으로 전망되는 가운데 주요 핵심 기업으로 선정되었습니다.",
+      "reasonFlow": "기술 섹터 ETF(XLK)는 5일간 6.56% 상승했으나 거래량 변화율이 -25.15%를 기록하며 자금 유출 상태를 보였습니다.",
+      "summary": "우주용 전력 변환 시장의 핵심 기업으로 주목받으며 7일 연속 상승 중인 반도체 종목입니다.",
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.313
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.256
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.208
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.152
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.168
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.234
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.232
+        }
+      ],
+      "news": [
+        {
+          "headline": "Insiders Make $1 Million+ Bets on These 2 Beaten-Down ‘Strong Buy’ Stocks",
+          "summary": "When you go looking for the ‘right’ stocks to buy, you’ll find no shortage of advice, opinions, and strategies. Sometimes, it seems that everyone and their mother on Wall Street wants to tell you what to do. The only real trick in stock-picking is sorting through that noise, and one of the surest ways to do that is to follow the corporate insiders. These are the high-placed company officers, responsible to Boards and shareholders for ensuring growth and profits over the long haul, and they know",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=a0c24018b3805455f44b455bf8c59576155a57c55425c087280fb150456c34c5",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-24T19:00:25.000Z"
+        },
+        {
+          "headline": "Lattice Semiconductor Is “Guiding to 60% Growth” With Backlog Into 2028, per Josh Brown. Time to Buy?",
+          "summary": "Key TakeawaysLattice Semiconductor expects revenue to grow at least 60% in 2027 and says its backlog runs into 2028. Analysts have already priced that in.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=20a40db2fefa06cfaf7c2b5d87eb908b9cfeb5953705f5900b9433540bacb28d",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-24T02:52:42.000Z"
+        },
+        {
+          "headline": "Space DC-DC Converter Market Forecast to Grow from $65.36 Million (2026) to $134.43 Million by 2032, Profiling Texas Instruments, Microchip Technology, Vicor & 22 Other Key Players",
+          "summary": "Satellite constellations, electric propulsion and higher payload power density are driving demand for radiation-tolerant, high-efficiency power conversion across commercial, civil, scientific and defense missions.Dublin, Dec. 23, 2026 (GLOBE NEWSWIRE) -- \"Space DC-DC Converter Market - Global Forecast 2026-2032\" has been added to ResearchAndMarkets.com's offering. The Space DC-DC Converter Market research report provides a detailed assessment of the technologies, mission requirements, regional d",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=63c30f1f6d69fa0eaab9cbc05133de1716f9092e716854fd7780edc99c432fb7",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-23T14:30:00.000Z"
+        },
+        {
+          "headline": "Applied Materials Stock: Are You Really Overpaying?",
+          "summary": "Applied Materials stock has lost nearly half its value since late June, yet it still looks expensive. At Monday's close of $317.75, you pay about 23 times adjusted earnings over the past year, a profit measure that leaves out unusual items and adds back stock pay after tax. That is a lot to pay for one year of profit, but this business is growing fast, and the price reads differently once you look two years out. So are you really overpaying.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=d5b76192c484e31cf7cc9b974f904699f88c2a792129252848ae012f780dbe8d",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-22T19:40:03.000Z"
+        },
+        {
+          "headline": "onsemi Declines 46% in 6 Months: Buy, Sell or Hold the Stock?",
+          "summary": "ON's AI data center revenues are growing rapidly, while near-term automotive weakness and a premium valuation support a hold.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=71adee3b3fea69621a42dd387d64e7954ecf67950666d7e4816ee11ab8e823f2",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-22T15:57:00.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 4,
+      "ticker": "ISRG",
+      "name": "Intuitive Surgical",
+      "sectorEtf": "XLV",
+      "prevClose": 436,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 6,
+      "streakReturnPct": 8.51,
+      "drawdownPct": 0,
+      "rsi": 57.9,
+      "volumeRatio": 0.91,
+      "signalMet": false,
+      "reasonChart": "상승장 속에서 6일 연속 상승해 8.51% 상승률을 기록 중이며 20일 최고가 대비 하락률 0%입니다. RSI(14) 57.9와 함께 거래량 비율 0.91을 나타내어 상대적으로 활발한 거래가 뒷받침되고 있습니다.",
+      "reasonNews": "독일 서비스 로봇 시장이 2026년부터 2034년까지 연평균 35% 성장해 281억 5천만 달러 규모에 이를 것으로 전망되는 보고서에서 주요 경쟁 기업으로 포함되었습니다.",
+      "reasonFlow": "헬스케어 섹터 ETF(XLV)는 5일 수익률 1.94%, 거래량 변화율 -21%로 자금 유출을 나타냈습니다.",
+      "summary": "서비스 로봇 시장 성장세의 주요 주자로 꼽히며 6일 연속 상승 및 높은 거래량 비율을 유지 중입니다.",
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "01:30~02:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.213
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.265
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.285
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.282
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.234
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.172
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.128
+        }
+      ],
+      "news": [
+        {
+          "headline": "Can SYK Stock Bounce 50% After Its Latest Drop?",
+          "summary": "Stryker stock closed Wednesday at about $295, roughly 12% below its highest close of the past month, on November 27. The slide began earlier, from a close near $387 in late February, though the maker of joint implants and hospital beds is still about 10% above its lowest close of the past year, on September 24. If you're tempted to buy, the question is whether Stryker can rebound the way it did after its past big drops.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=c1cb4642f74bf719f51f8836db9d2e8416318481dd5787763f8bfc4b5e77ad92",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-24T17:06:07.000Z"
+        },
+        {
+          "headline": "Are You Sure You Understand JNJ Stock's Risk?",
+          "summary": "Owning Johnson & Johnson has felt comfortable. The stock returned about 26% over the past year with dividends, and you may hold it as the steady name that holds up when riskier stocks fall. The shares now sit about 10% below their mid-November high. If the market turns, how much would J&J really fall, and how long would you be stuck.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=20b678be69ae53113ecd5f5673447a71d9e391c077162485c82b4b556e71bb26",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-24T16:30:16.000Z"
+        },
+        {
+          "headline": "Compass Pathways' COMP360 NDA Wins FDA Acceptance for Priority Review",
+          "summary": "CMPS' COMP360 NDA earns FDA Priority Review, bringing the TRD therapy closer to a decision while approval and DEA rescheduling remain key.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=337e8e70eb9cad41db97437e50e7c3cb652ebecf9bf1a2915cf2e356dd953c7d",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-24T11:43:00.000Z"
+        },
+        {
+          "headline": "Germany Service Robotics Market Forecast 2026-2034 | AI Automation and Labor Gaps Fuel 35% CAGR and a $28.15 Billion Opportunity",
+          "summary": "Featuring Competitive Analysis of Key Players - KUKA, iRobot Corporation, Intuitive Surgical, Panasonic Corporation, Fanuc, ABB, and Stryker CorporationDublin, Dec. 23, 2026 (GLOBE NEWSWIRE) -- \"Germany Service Robotics Market Forecast 2026-2034\" has been added to ResearchAndMarkets.com's offering. The report projects that the Germany service robotics market will increase from US$ 1.89 billion in 2025 to US$ 28.15 billion by 2034, representing a CAGR of 35% from 2026 to 2034. Growth is supported",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=373e841fd51ed3077929f6ad1632ae6de7b8a67ea95150ac2fc0920fe2aa5f4f",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-23T16:29:00.000Z"
+        },
+        {
+          "headline": "Here is What to Know Beyond Why Intuitive Surgical, Inc. (ISRG) is a Trending Stock",
+          "summary": "Intuitive Surgical (ISRG) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=25ecd5da121627c6ae36af9bd07035a414b332412a04a322b3413c6044c59f63",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-23T13:00:03.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 5,
+      "ticker": "CPRT",
+      "name": "Copart",
+      "sectorEtf": "XLI",
+      "prevClose": 33.83,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 3,
+      "streakReturnPct": 4.7,
+      "drawdownPct": 0,
+      "rsi": 64.9,
+      "volumeRatio": 0.76,
+      "signalMet": false,
+      "reasonChart": "상승장 속에서 3일 연속 상승하며 4.7% 올랐고 20일 최고가 대비 하락률 0%에 위치해 있습니다. RSI(14) 64.9 및 거래량 비율 0.76으로 단기 모멘텀을 형성하고 있습니다.",
+      "reasonNews": "관련 뉴스 없음",
+      "reasonFlow": "산업재 섹터 ETF(XLI)는 5일 수익률 5.28%를 기록했으나 거래량 변화율 -17.94%로 자금 유출을 보였습니다.",
+      "summary": "뉴스 부재에도 신고가권에서 3일 연속 상승하며 안정적인 차트 흐름을 형성하고 있습니다.",
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "01:30~02:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.13
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.348
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.466
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.44
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.412
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.395
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.374
+        }
+      ],
+      "news": [],
+      "result": null
+    }
+  ],
+  "topPickReason": "NFLX는 후보군 중 유일하게 ETF 자금 유입을 기록한 커뮤니케이션 섹터(XLC 5일 수익률 7.19%, 거래량 변화율 1.93%)에 속해 섹터 수급 뒷받침이 가장 우수합니다. 반면 FTNT, MCHP, ISRG, CPRT 등은 각 섹터 ETF에서 자금 유출이 확인되어 개별 수급 부담이 존재합니다. 또한 NFLX는 6일 연속 상승에도 RSI 62.3으로 과매수 부담이 적고 거래량 비율 0.84를 기록하여 데이트레이딩 관점에서 가장 균형 잡힌 진입 기회를 제공합니다.",
+  "sectorBonus": {
+    "etf": "XLE",
+    "sectorName": "에너지",
+    "ret5dPct": 7.61,
+    "volumeChangePct": 3.59,
+    "inflow": true,
+    "ticker": "BKR",
+    "name": "Baker Hughes",
+    "prevClose": 48.28,
+    "streakType": "up",
+    "streakDays": 1,
+    "streakReturnPct": 1.11,
+    "rsi": 52.3,
+    "volumeRatio": 0.58,
+    "reason": "1일 연속 상승(+1.1%), RSI 52, 거래량 0.58배",
+    "summary": "자금 유입세가 강한 에너지 업종 내에서 안정적인 RSI 지표와 대형 수주 및 사업 재편 모멘텀을 보유한 종목입니다.",
+    "why": "상승장 속에서 최근 5거래일간 강한 자금 유입을 기록한 에너지 업종의 수혜가 기대되는 종목입니다. 14일 RSI가 52.3으로 과열권에 진입하지 않아 진입 부담이 적습니다. 대규모 유전 서비스 사업 매각 및 장기 LNG 서비스 계약 등 굵직한 기업 이벤트가 이어지고 있어 시장의 관심을 받을 가능성이 있습니다.",
+    "reasonChart": "직전 거래일 1.11% 상승하며 1일 연속 상승을 기록했고 전고점 대비 하락률은 2.5% 수준에 머물러 있습니다. 14일 RSI는 52.3으로 과열되지 않은 중립 수준을 유지하고 있습니다.",
+    "reasonNews": "Expro에 해저 및 지상 압력 시스템 사업을 약 35억 달러에 매각하며 47% 지분을 유지하기로 했고, Rio Grande LNG 확장을 지원하는 주요 장기 서비스 계약을 체결했습니다. 반면 바클레이즈는 투자의견을 동일가중으로 유지하며 목표주가를 62달러에서 61달러로 낮췄습니다.",
+    "reasonFlow": "에너지 업종 ETF(XLE)는 최근 5거래일 동안 7.61% 상승하고 거래량이 3.59% 증가하며 강한 순유입세를 보이고 있습니다.",
+    "buyWindow": "05:30~06:00",
+    "sellWindow": "23:30~00:30",
+    "news": [
+      {
+        "headline": "Disney To Rally Over 21%? Here Are 10 Top Analyst Forecasts For Wednesday",
+        "summary": "Analysts raised targets for Disney, Regeneron and Paychex, while cutting targets for Legend Biotech, Baker Hughes, Circle and Cactus.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=56110825a1d6a87f7fa6e8e9024d46ff9ca81530acf73d05edde7f49f2da7c16",
+        "source": "Benzinga",
+        "publishedAt": "2026-12-23T09:46:49.000Z"
+      },
+      {
+        "headline": "Barclays Maintains Equal-Weight on Baker Hughes, Lowers Price Target to $61",
+        "summary": "Barclays  analyst David Anderson   maintains Baker Hughes (NASDAQ:BKR) with a Equal-Weight and lowers the price target from $62 to $61.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=58d83d00230d7651c4295656ed6d2a2b503b7f7cdebe9d76103ab4d1b14a1639",
+        "source": "Benzinga",
+        "publishedAt": "2026-12-23T09:15:55.000Z"
+      },
+      {
+        "headline": "Baker Hughes Is Selling a $3.5 Billion Oilfield Business Without Walking Away",
+        "summary": "Baker Hughes is selling its Subsea & Surface Pressure Systems business to Expro for about $3.5 billion, keeping a 47% stake as it pivots toward industrial and energy technology.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=bb96a990892aad335df7aeaf254df34c5bfb2b2c752d3c0d21ee678feaf32ba9",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-22T17:15:00.000Z"
+      },
+      {
+        "headline": "Nike downgraded, Affirm upgraded: Wall Street's top analyst calls",
+        "summary": "Nike downgraded, Affirm upgraded: Wall Street's top analyst calls",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=6e96303de5f6dad844eb7868427c0bb213472da9938bca4c8df34c62f5d6ac34",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-22T14:37:22.000Z"
+      },
+      {
+        "headline": "Baker Hughes Wins Major Long-Term Deal for Rio Grande LNG Services",
+        "summary": "BKR strengthens its LNG services presence with a long-term agreement supporting the Rio Grande LNG expansion and improving business visibility.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=c5ce8614c2b8af1e59f245297be647dc94ce8b3247dc78aeb202cdd0b2baa7ca",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-22T12:32:00.000Z"
+      }
+    ]
+  }
+}
