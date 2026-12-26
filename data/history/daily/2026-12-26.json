@@ -1,0 +1,693 @@
+{
+  "recDate": "2026-12-26",
+  "sessionDate": "2026-12-24",
+  "generatedAt": "2026-12-26T01:40:45.462Z",
+  "aiStatus": "failed",
+  "market": {
+    "regime": "up",
+    "qqqClose": 680.84,
+    "qqqMa20": 657.03
+  },
+  "sectorFlows": [
+    {
+      "etf": "XLK",
+      "sectorName": "기술",
+      "ret5dPct": 1.26,
+      "volumeChangePct": -40.57,
+      "inflow": false
+    },
+    {
+      "etf": "XLC",
+      "sectorName": "커뮤니케이션",
+      "ret5dPct": 6.22,
+      "volumeChangePct": -12.89,
+      "inflow": false
+    },
+    {
+      "etf": "XLY",
+      "sectorName": "경기소비재",
+      "ret5dPct": 3.16,
+      "volumeChangePct": -26.51,
+      "inflow": false
+    },
+    {
+      "etf": "XLP",
+      "sectorName": "필수소비재",
+      "ret5dPct": 1.12,
+      "volumeChangePct": -32.35,
+      "inflow": false
+    },
+    {
+      "etf": "XLV",
+      "sectorName": "헬스케어",
+      "ret5dPct": 2.07,
+      "volumeChangePct": -31.22,
+      "inflow": false
+    },
+    {
+      "etf": "XLI",
+      "sectorName": "산업재",
+      "ret5dPct": 3.68,
+      "volumeChangePct": -31.28,
+      "inflow": false
+    },
+    {
+      "etf": "XLE",
+      "sectorName": "에너지",
+      "ret5dPct": 5.78,
+      "volumeChangePct": -4.99,
+      "inflow": false
+    },
+    {
+      "etf": "XLF",
+      "sectorName": "금융",
+      "ret5dPct": 3.41,
+      "volumeChangePct": -34.4,
+      "inflow": false
+    },
+    {
+      "etf": "XLB",
+      "sectorName": "소재",
+      "ret5dPct": 2.6,
+      "volumeChangePct": -29.34,
+      "inflow": false
+    },
+    {
+      "etf": "XLU",
+      "sectorName": "유틸리티",
+      "ret5dPct": 2.27,
+      "volumeChangePct": -39.73,
+      "inflow": false
+    },
+    {
+      "etf": "XLRE",
+      "sectorName": "부동산",
+      "ret5dPct": 2.17,
+      "volumeChangePct": -18.72,
+      "inflow": false
+    }
+  ],
+  "picks": [
+    {
+      "rank": 1,
+      "ticker": "FTNT",
+      "name": "Fortinet",
+      "sectorEtf": "XLK",
+      "prevClose": 202.14,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 8,
+      "streakReturnPct": 20.06,
+      "drawdownPct": 0,
+      "rsi": 72.9,
+      "volumeRatio": 0.34,
+      "signalMet": false,
+      "reasonChart": "8일 연속 상승, 20일 고점 대비 0% 하락, RSI 73",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "01:30~02:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.393
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.529
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.556
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.458
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.452
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.37
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.344
+        }
+      ],
+      "news": [
+        {
+          "headline": "Warning for Palo Alto: Cyber’s 74% Margins Mean a Fight “Into the Stone Age,” per Josh Brown",
+          "summary": "Key TakeawaysPalo Alto Networks closed above $500 for the first time on Dec. 24, which puts it up 172% in 2026.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=89df2917371cc6b4be1e053ec7ebe28ac0bda1a91bebfa13c8c65f6b5974d293",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-25T19:50:19.000Z"
+        },
+        {
+          "headline": "Fortinet Stock Is Up 70% From Its Post-Crash Low. Time to Take Profits Above $200?",
+          "summary": "A earnings beat sent Fortinet tumbling 20% in one day, yet eight weeks later the stock sits at a record. Overbought signals, fading tailwinds, and a split Wall Street raise the question of whether this rebound has earned its premium.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=7aa957cc3040f2a17a10f0b3bfa6ffdf6d128115981bc7333b02a4d1179d4631",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-25T16:12:06.000Z"
+        },
+        {
+          "headline": "Cybersecurity Momentum Leaders Trade at Premium Multiples With Little Room for Error",
+          "summary": "Cybersecurity stocks lead on resilient spending and momentum, but premium valuations leave little room for execution misses and risk-appetite shifts.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=7a680912533515e6c0c93d797fae70bd959948c52323831d14a8f3f58bfac635",
+          "source": "ChartMill",
+          "publishedAt": "2026-12-25T13:06:05.000Z"
+        },
+        {
+          "headline": "Palo Alto Stock Closes Above $500 for the First Time, Up 172% in 2026. Buy or Sell?",
+          "summary": "Palo Alto Networks now outweighs five of software's biggest names combined, yet its profits look tiny next to theirs. Michael Burry is betting against it, analysts sit below the price, and holders face a tougher question than whether the business is good.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=87709de67038a76c311d6eef78f78501a8147429b790f8a53a1dec26f68f7195",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-25T12:32:17.000Z"
+        },
+        {
+          "headline": "CIBR, HACK, BUG Hit Record Highs As Cybersecurity Rally Gains Steam — FTNT, PANW Scale New Peaks",
+          "summary": "Cybersecurity is emerging as a top investment theme heading into 2027 as investors bet AI-powered attacks will push businesses to spend more on defense.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=c6c10bbf3665a6839988150c6ddd905a18b705421f2a828ff598e87703f8aa56",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-24T17:33:07.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 2,
+      "ticker": "MCHP",
+      "name": "Microchip Technology",
+      "sectorEtf": "XLK",
+      "prevClose": 67.3,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 8,
+      "streakReturnPct": 18.78,
+      "drawdownPct": 0,
+      "rsi": 57.6,
+      "volumeRatio": 0.28,
+      "signalMet": false,
+      "reasonChart": "8일 연속 상승, 20일 고점 대비 0% 하락, RSI 58",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "03:30~04:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.313
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.256
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.208
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.169
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.168
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.234
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.232
+        }
+      ],
+      "news": [
+        {
+          "headline": "Insiders Make $1 Million+ Bets on These 2 Beaten-Down ‘Strong Buy’ Stocks",
+          "summary": "When you go looking for the ‘right’ stocks to buy, you’ll find no shortage of advice, opinions, and strategies. Sometimes, it seems that everyone and their mother on Wall Street wants to tell you what to do. The only real trick in stock-picking is sorting through that noise, and one of the surest ways to do that is to follow the corporate insiders. These are the high-placed company officers, responsible to Boards and shareholders for ensuring growth and profits over the long haul, and they know",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=a0c24018b3805455f44b455bf8c59576155a57c55425c087280fb150456c34c5",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-24T19:00:25.000Z"
+        },
+        {
+          "headline": "Lattice Semiconductor Is “Guiding to 60% Growth” With Backlog Into 2028, per Josh Brown. Time to Buy?",
+          "summary": "Key TakeawaysLattice Semiconductor expects revenue to grow at least 60% in 2027 and says its backlog runs into 2028. Analysts have already priced that in.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=20a40db2fefa06cfaf7c2b5d87eb908b9cfeb5953705f5900b9433540bacb28d",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-24T02:52:42.000Z"
+        },
+        {
+          "headline": "Space DC-DC Converter Market Forecast to Grow from $65.36 Million (2026) to $134.43 Million by 2032, Profiling Texas Instruments, Microchip Technology, Vicor & 22 Other Key Players",
+          "summary": "Satellite constellations, electric propulsion and higher payload power density are driving demand for radiation-tolerant, high-efficiency power conversion across commercial, civil, scientific and defense missions.Dublin, Dec. 23, 2026 (GLOBE NEWSWIRE) -- \"Space DC-DC Converter Market - Global Forecast 2026-2032\" has been added to ResearchAndMarkets.com's offering. The Space DC-DC Converter Market research report provides a detailed assessment of the technologies, mission requirements, regional d",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=63c30f1f6d69fa0eaab9cbc05133de1716f9092e716854fd7780edc99c432fb7",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-23T14:30:00.000Z"
+        },
+        {
+          "headline": "Applied Materials Stock: Are You Really Overpaying?",
+          "summary": "Applied Materials stock has lost nearly half its value since late June, yet it still looks expensive. At Monday's close of $317.75, you pay about 23 times adjusted earnings over the past year, a profit measure that leaves out unusual items and adds back stock pay after tax. That is a lot to pay for one year of profit, but this business is growing fast, and the price reads differently once you look two years out. So are you really overpaying.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=d5b76192c484e31cf7cc9b974f904699f88c2a792129252848ae012f780dbe8d",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-22T19:40:03.000Z"
+        },
+        {
+          "headline": "onsemi Declines 46% in 6 Months: Buy, Sell or Hold the Stock?",
+          "summary": "ON's AI data center revenues are growing rapidly, while near-term automotive weakness and a premium valuation support a hold.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=71adee3b3fea69621a42dd387d64e7954ecf67950666d7e4816ee11ab8e823f2",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-22T15:57:00.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 3,
+      "ticker": "NFLX",
+      "name": "Netflix",
+      "sectorEtf": "XLC",
+      "prevClose": 65.59,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 7,
+      "streakReturnPct": 11.99,
+      "drawdownPct": 0,
+      "rsi": 64.7,
+      "volumeRatio": 0.45,
+      "signalMet": false,
+      "reasonChart": "7일 연속 상승, 20일 고점 대비 0% 하락, RSI 65",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "04:30~05:30",
+      "sellWindow": "23:30~00:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.008
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.055
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.071
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.07
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.126
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.142
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.076
+        }
+      ],
+      "news": [
+        {
+          "headline": "The Best 4 Stocks to Own for 2027 That Aren't Nvidia",
+          "summary": "Netflix, Apple, Verizon, and American Express are all worth owning going into 2027, but I think one is the most attractive of the four.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=386059a864dd1acf7b49ff04cacf0a2a408b406433c700887cd98a5f605b91b3",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-25T18:03:01.000Z"
+        },
+        {
+          "headline": "Spotify Cuts 5% of Staff, Citing the “Biggest Shift Since Piracy.” The Stock Is Up 6.6% in 2026",
+          "summary": "Key TakeawaysSpotify is cutting about 400 jobs, or 5% of its workforce, and says around 250 more roles could be affected in 2027. A €40 million to €45 million fourth-quarter charge comes out of the €820 million operating income outlook, which didn’t include it.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=9963adf9db8f2ee7efa382cabdfc3fdc5599e3d1da58404da859199ed059a541",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-25T11:18:11.000Z"
+        },
+        {
+          "headline": "Netflix Stock Fell 33% in 2026. Is It Finally a Buy?",
+          "summary": "Netflix's challenges have created a much cheaper valuation.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=7bf56c827ec7ad5e4a137bfca8d4d2039891c8b5584a4569295c80d94f4da8c4",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-25T02:11:02.000Z"
+        },
+        {
+          "headline": "Is Netflix Stock Cheap Right Now?",
+          "summary": "Netflix has tumbled more than 50% from its June 2025 peak, pushing shares below 20 times forward earnings for the first time ever. Here is why Wall Street's gloom may have opened a rare buying window.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=7910839a023bd49ba591b1044de7f3ff6ed48c9294e901840fafd10725524dde",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-24T20:11:01.000Z"
+        },
+        {
+          "headline": "Most-Active S&P 500 Stocks on December 24",
+          "summary": "Most-active S&P 500 stocks on December 24 include NVIDIA, Sandisk, Intel, Ford, Netflix, Micron, Robinhood, Rocket, Walmart and Super Micro, with volume and price moves.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=61e626562926ae261d9d19a2a205a115bd0756a917c8c58109e71cf670527aec",
+          "source": "ChartMill",
+          "publishedAt": "2026-12-24T19:05:43.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 4,
+      "ticker": "TMUS",
+      "name": "T-Mobile US",
+      "sectorEtf": "XLC",
+      "prevClose": 172.89,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 6,
+      "streakReturnPct": 12.22,
+      "drawdownPct": 0.42,
+      "rsi": 62.5,
+      "volumeRatio": 0.32,
+      "signalMet": false,
+      "reasonChart": "6일 연속 상승, 20일 고점 대비 0.4% 하락, RSI 62",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "23:30~00:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.31
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.223
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.227
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.275
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.165
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.149
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.131
+        }
+      ],
+      "news": [
+        {
+          "headline": "AST SpaceMobile Is Up 18% in a Month. Is AT&T, T-Mobile and Verizon’s Satellite Pick Really That Good?",
+          "summary": "Key TakeawaysAST SpaceMobile is up 18% in the past month. Over that stretch, a joint venture of AT&T, T-Mobile and Verizon agreed in principle to make it the venture’s first satellite partner.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=45c72da2c7fda731845bd7a5b3f505e3e38c64a7751a43fb09e41ad3dd016da3",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-25T15:36:37.000Z"
+        },
+        {
+          "headline": "Starlink’s Next-Gen Phone Satellites Promise “100x the Data Density.” That’s a Big Problem for AST SpaceMobile",
+          "summary": "Key TakeawaysSpaceX signed SoftBank for its next-gen Starlink V2 phone network, which Starlink says brings 100x the data density of V1, with native calls and streaming. That puts Starlink in AST SpaceMobile’s business, days after a venture of AT&T, Verizon and T-Mobile agreed in principle to make AST its first satellite partner.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=6f2023f846d2db415050f7fc35f29fc1fbb25eeadb83bf8e78dc83d30a4108f2",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-24T20:36:27.000Z"
+        },
+        {
+          "headline": "Starlink Mobile V2 Promises SoftBank Users “Native Calls, High-Speed Apps, Streaming.” Will Verizon and AT&T Have to Sign Up Too?",
+          "summary": "Key TakeawaysSoftBank Corp. signed a contract on Dec.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=eaa92f31d86316301a23dc272186d8c1e6e51a780647c63087b3e5d179bcd967",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-24T16:51:54.000Z"
+        },
+        {
+          "headline": "Is T-Mobile Stock's 10% Cash Yield A Value Signal Or A Warning?",
+          "summary": "T-Mobile US stock closed at $169.48 on Wednesday, about 38% below its highest close of the past two years, set in March 2025. Yet its free cash flow, the cash left after running and building the business, came to nearly 10% of its market value over the twelve months to September. That is more than twice the 4.3% of the median S&P 500 company, and still about 6% once you count its large debt.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=7cf6be9fd48f6047f1ee76caec818460cc7fc245eee3ca5b65d4e6ae28eb983b",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-24T16:25:24.000Z"
+        },
+        {
+          "headline": "What Is AT&T Stock's Biggest Opportunity Now?",
+          "summary": "If you own AT&T, or are thinking about buying it, the thing most likely to lift the stock from here is not yet fully in its yearly results. It is something the company is still building, and the figures from the quarter that ended in September suggest it has started to work. So what is AT&T building, and how far along is it.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=4a477015a05b876db8522a1aadc3a01d7f9a3e98aa42fb706169587bf8b8f57d",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-24T16:20:25.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 5,
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "sectorEtf": "XLK",
+      "prevClose": 466.63,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 7,
+      "streakReturnPct": 10.5,
+      "drawdownPct": 5.32,
+      "rsi": 49.8,
+      "volumeRatio": 0.26,
+      "signalMet": false,
+      "reasonChart": "7일 연속 상승, 20일 고점 대비 5.3% 하락, RSI 50",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "23:30~00:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.145
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.198
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.244
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.341
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.309
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.351
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.403
+        }
+      ],
+      "news": [
+        {
+          "headline": "Is Microsoft (MSFT) Fully Valued Following Its Bosch AI Partnership?",
+          "summary": "Event-driven interest in Microsoft stock Microsoft (MSFT) has expanded its work with Robert Bosch GmbH to push artificial intelligence deeper into vehicles through Bosch’s Ally.Cockpit assistant, tying in-car functions directly to the tech group’s cloud and productivity tools. The collaboration links Microsoft’s generative AI and data platforms with Bosch’s cockpit computing, infotainment and driver assistance systems, creating a single conversational interface that can interact with both...",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=0edfffdf21d90f4a2d0311bf54ee1d8dcdb1d43804af4992a16dad169e1cc488",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-25T19:07:40.000Z"
+        },
+        {
+          "headline": "Opinion: AI’s Capex Boom Will Probably “Crest” by End of 2027, per Gary Gensler. That’s a Warning for Nvidia Holders",
+          "summary": "Key TakeawaysFormer SEC Chair Gary Gensler said the AI spending boom will probably crest by the end of 2027, and that stock markets usually crest before the spending does. Analysts still expect Nvidia’s revenue to grow 27% in its year ending January 2029, which comes right after the crest Gensler sees.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=afb8083b60e2861010a8e620187a9ed8b26c8a49220933a1d3c6af38e7d5c7c9",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-25T17:55:56.000Z"
+        },
+        {
+          "headline": "Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More",
+          "summary": "AMD's data center business is booming, yet a unanimous House vote and a Commerce Secretary's warning put its China revenue in the crosshairs. Three specific milestones could decide whether this volatile stock earns a bigger position or a hard second look.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=43a3ff4307056dbfc8a21fbdb3f6711a6dc5278e5b05f247c25b4f15250a97ee",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-25T17:47:51.000Z"
+        },
+        {
+          "headline": "VIG Pays Quarterly. WisdomTree’s $16 Billion Dividend Growth ETF Pays Every Month and Has Averaged About 12.5% a Year Since 2013",
+          "summary": "A dividend growth fund with one-seventh of Vanguard's assets pays investors twelve times a year and quietly outran the giant for over a decade. Before you switch, check what the monthly checks cost you and where the risks hide.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=4c354741c7dd5fb4610486d8a1546ebfc28d7bf53ed5e99aea1bc63fc777f6fd",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-25T17:33:18.000Z"
+        },
+        {
+          "headline": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
+          "summary": "ServiceNow pairs strong revenue growth with $4.6 billion in annual free cash flow, while Palantir boasts a net margin over 50%.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=6cbba4336fbf70bdf2c15e3e4c948c0b9c4eadd6d50b3f213753218b1d6a3f7f",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-25T16:28:08.000Z"
+        }
+      ],
+      "result": null
+    }
+  ],
+  "topPickReason": null,
+  "sectorBonus": {
+    "etf": "XLC",
+    "sectorName": "커뮤니케이션",
+    "ret5dPct": 6.22,
+    "volumeChangePct": -12.89,
+    "inflow": false,
+    "ticker": "GOOGL",
+    "name": "Alphabet (Class A)",
+    "prevClose": 292.91,
+    "streakType": "up",
+    "streakDays": 1,
+    "streakReturnPct": 1.21,
+    "rsi": 56.2,
+    "volumeRatio": 0.37,
+    "reason": "1일 연속 상승(+1.2%), RSI 56, 거래량 0.37배",
+    "summary": null,
+    "why": null,
+    "reasonChart": null,
+    "reasonNews": null,
+    "reasonFlow": null,
+    "buyWindow": "05:30~06:00",
+    "sellWindow": "23:30~00:30",
+    "news": [
+      {
+        "headline": "Mumbai TV Rental Price List for 2027: Rentomojo's 32-Inch LED From ₹458 a Month, Smart LED at ₹685, Google TV at ₹748 and 55-Inch Samsung Ultra HD at ₹2,939",
+        "summary": "TV on rent in Mumbai and smart TV rental in Mumbai across nine in-stock models from 32 to 55 inches, LED, smart LED, Google TV and Samsung sets, with what each costs on the 36-month plan, which size fits a studio in Andheri, a 1BHK in Malad or a 2BHK in Powai, Thane or Navi Mumbai, and how free installation, a one-month deposit, 72-hour repairs, screen upgrades and free relocation work. LED TV - 32\" Mumbai TV Rental Price List for 2027: TV rental from Rentomojo is available across Mumbai, includ",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=c27ae63594e6c86539570c358cf2ec199ba3faf06f355aa4159490b54125c5eb",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-25T22:42:00.000Z"
+      },
+      {
+        "headline": "Michael Burry is buying a chip supplier to Google",
+        "summary": "Burry’s latest buy works behind the scenes for some of tech’s biggest spenders. He thinks the market is missing where its sales are headed.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=4b6197a265dab3fae4287f775eb9a2a4790052a1bbf386656f98a297342a1918",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-25T18:47:00.000Z"
+      },
+      {
+        "headline": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight",
+        "summary": "One of Berkshire’s core businesses could help it capitalize on the AI boom.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=60823f91c131495bccce4ad34b0034220bd8f57d8d192afcb5d83ff9f4fe36c0",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-25T18:35:02.000Z"
+      },
+      {
+        "headline": "Prediction: This Stock Could Double by the End of 2027",
+        "summary": "Oracle's cloud business is growing at triple digits, yet the stock has lost more than a third of its value this year. The gap between the two raises one question: what would have to go right for investors to change their minds?",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=92fcd289aef0cc00b6c89c9ae69cecc1ea6e4d168fb42a65d4ba23d8ed23dfab",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-25T17:04:15.000Z"
+      },
+      {
+        "headline": "Opinion: Cyber Names “Like Okta Are Going to Be on the Table.” Microsoft and Alphabet Have the Cash to Buy",
+        "summary": "Key TakeawaysInvestor Rick Heitzman expects hyperscalers to start buying smaller public security companies like Okta (OKTA:NASDAQ) in 2027. CrowdStrike has already agreed to buy a security company for about $43.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=9595467d4ab56b3a530f2ae1f209d46196adc07720c11b1a866ed727e67e3800",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-25T16:07:57.000Z"
+      }
+    ]
+  }
+}

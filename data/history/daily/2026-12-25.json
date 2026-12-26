@@ -192,7 +192,14 @@
           "publishedAt": "2026-12-24T12:54:10.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-24",
+        "open": 65.28,
+        "close": 65.59,
+        "returnPct": 0.47,
+        "isHit": false,
+        "judgedAt": "2026-12-26T01:29:33.433Z"
+      }
     },
     {
       "rank": 2,
@@ -298,7 +305,14 @@
           "publishedAt": "2026-12-23T22:32:00.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-24",
+        "open": 200.54,
+        "close": 202.14,
+        "returnPct": 0.8,
+        "isHit": false,
+        "judgedAt": "2026-12-26T01:29:33.433Z"
+      }
     },
     {
       "rank": 3,
@@ -404,7 +418,14 @@
           "publishedAt": "2026-12-22T15:57:00.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-24",
+        "open": 66.75,
+        "close": 67.3,
+        "returnPct": 0.82,
+        "isHit": false,
+        "judgedAt": "2026-12-26T01:29:33.433Z"
+      }
     },
     {
       "rank": 4,
@@ -510,7 +531,14 @@
           "publishedAt": "2026-12-23T13:00:03.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-24",
+        "open": 437.45,
+        "close": 438.28,
+        "returnPct": 0.19,
+        "isHit": false,
+        "judgedAt": "2026-12-26T01:29:33.433Z"
+      }
     },
     {
       "rank": 5,
@@ -570,7 +598,14 @@
         }
       ],
       "news": [],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-24",
+        "open": 33.93,
+        "close": 34.14,
+        "returnPct": 0.62,
+        "isHit": false,
+        "judgedAt": "2026-12-26T01:29:33.433Z"
+      }
     }
   ],
   "topPickReason": "NFLX는 후보군 중 유일하게 ETF 자금 유입을 기록한 커뮤니케이션 섹터(XLC 5일 수익률 7.19%, 거래량 변화율 1.93%)에 속해 섹터 수급 뒷받침이 가장 우수합니다. 반면 FTNT, MCHP, ISRG, CPRT 등은 각 섹터 ETF에서 자금 유출이 확인되어 개별 수급 부담이 존재합니다. 또한 NFLX는 6일 연속 상승에도 RSI 62.3으로 과매수 부담이 적고 거래량 비율 0.84를 기록하여 데이트레이딩 관점에서 가장 균형 잡힌 진입 기회를 제공합니다.",
