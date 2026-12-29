@@ -1,0 +1,594 @@
+{
+  "recDate": "2026-12-29",
+  "sessionDate": "2026-12-28",
+  "generatedAt": "2026-12-29T04:00:00.869Z",
+  "aiStatus": "ok",
+  "market": {
+    "regime": "up",
+    "qqqClose": 678.67,
+    "qqqMa20": 658.41
+  },
+  "sectorFlows": [
+    {
+      "etf": "XLK",
+      "sectorName": "기술",
+      "ret5dPct": -0.55,
+      "volumeChangePct": -50.36,
+      "inflow": false
+    },
+    {
+      "etf": "XLC",
+      "sectorName": "커뮤니케이션",
+      "ret5dPct": 2.64,
+      "volumeChangePct": -15.87,
+      "inflow": false
+    },
+    {
+      "etf": "XLY",
+      "sectorName": "경기소비재",
+      "ret5dPct": 0.71,
+      "volumeChangePct": -43.72,
+      "inflow": false
+    },
+    {
+      "etf": "XLP",
+      "sectorName": "필수소비재",
+      "ret5dPct": 0.17,
+      "volumeChangePct": -48.26,
+      "inflow": false
+    },
+    {
+      "etf": "XLV",
+      "sectorName": "헬스케어",
+      "ret5dPct": 1.86,
+      "volumeChangePct": -45.57,
+      "inflow": false
+    },
+    {
+      "etf": "XLI",
+      "sectorName": "산업재",
+      "ret5dPct": 2.22,
+      "volumeChangePct": -45.03,
+      "inflow": false
+    },
+    {
+      "etf": "XLE",
+      "sectorName": "에너지",
+      "ret5dPct": 3.75,
+      "volumeChangePct": -28.52,
+      "inflow": false
+    },
+    {
+      "etf": "XLF",
+      "sectorName": "금융",
+      "ret5dPct": 1.95,
+      "volumeChangePct": -48.42,
+      "inflow": false
+    },
+    {
+      "etf": "XLB",
+      "sectorName": "소재",
+      "ret5dPct": 1.86,
+      "volumeChangePct": -42.91,
+      "inflow": false
+    },
+    {
+      "etf": "XLU",
+      "sectorName": "유틸리티",
+      "ret5dPct": 1.54,
+      "volumeChangePct": -50.8,
+      "inflow": false
+    },
+    {
+      "etf": "XLRE",
+      "sectorName": "부동산",
+      "ret5dPct": 1.99,
+      "volumeChangePct": -40.41,
+      "inflow": false
+    }
+  ],
+  "picks": [
+    {
+      "rank": 1,
+      "ticker": "GILD",
+      "name": "Gilead Sciences",
+      "sectorEtf": "XLV",
+      "prevClose": 165.6,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 4,
+      "streakReturnPct": 6.39,
+      "drawdownPct": 5.4,
+      "rsi": 52.6,
+      "volumeRatio": 0.65,
+      "signalMet": false,
+      "reasonChart": "상승장 흐름 속에서 4일 연속 상승하며 6.39% 올랐고, 20일 고점 대비 5.4% 하락한 수준입니다. RSI14는 52.6으로 과열 부담 없이 안정적인 반등 흐름을 이어가고 있습니다.",
+      "reasonNews": "다발성 골수종 치료제 ZENDDMYA의 FDA 가속 승인을 획득해 신약 모멘텀이 부각되었으며 우수한 배당 성장 종목으로 언급되었습니다.",
+      "reasonFlow": "헬스케어 섹터 ETF(XLV)는 5일간 1.86% 상승했으나 거래량이 -45.57% 감소해 순유입은 발생하지 않았습니다.",
+      "summary": "신약 승인 호재와 안정적인 기술 지표를 바탕으로 4일 연속 상승세를 잇는 종목",
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.157
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.203
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.154
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.211
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.097
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.062
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.024
+        }
+      ],
+      "news": [
+        {
+          "headline": "The Zacks Analyst Blog Highlights Eli Lilly, AbbVie, Amgen, Biogen and Gilead",
+          "summary": "Eli Lilly, AbbVie, Amgen, Biogen and Gilead are included in this Analyst Blog.",
+          "headlineKo": "잭스 애널리스트 블로그, 일라이릴리·애브비·암젠·바이오젠·길리어드 주목",
+          "summaryKo": "이번 애널리스트 블로그에서는 일라이릴리, 애브비, 암젠, 바이오젠, 길리어드를 주요 분석 대상으로 다룹니다.",
+          "url": "https://finnhub.io/api/news?id=3542c37a6e82a9445866874f0f6d3274ce69e7c24691cf3f3dd17b5f4767c94c",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-28T06:14:00.000Z"
+        },
+        {
+          "headline": "Gilead Sciences (GILD), What Is Behind The Fresh Attention?",
+          "summary": "Gilead Sciences (GILD) just picked up accelerated FDA approval for ZENDDMYA, a BCMA-directed CAR T-cell therapy for heavily pretreated multiple myeloma, putting fresh attention on how this new product might influence the stock. Gilead Sciences has enjoyed strong momentum, with the share price delivering a 34.3% year to date share price return and a 34.0% 1 year total shareholder return, although the stock is still down 7.6% on a 1 month share price basis. Recent catalysts like the ZENDDMYA...",
+          "headlineKo": "길리어드 사이언스, 다시 시장의 관심이 쏠리는 이유는?",
+          "summaryKo": "길리어드 사이언스가 다발성 골수종 치료제 '젠디미아'의 FDA 신속 승인을 받으며 주가 반등에 대한 기대감을 모으고 있습니다. 최근 1개월간 주가는 7.6% 하락했으나, 연초 대비 34.3% 상승하며 견조한 흐름을 유지하고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=00cbc9f0bea04597bef725a64e624d655a74b37a589552218a025bf719c8c890",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-26T06:06:04.000Z"
+        },
+        {
+          "headline": "Meet the Dividend Stock Delivering Its Best Growth in More Than a Decade",
+          "summary": "Gilead’s recent growth resurgence could result in further price appreciation and dividend growth.",
+          "headlineKo": "10여 년 만에 최대 성장세 기록 중인 배당주 길리어드",
+          "summaryKo": "길리어드의 최근 성장세 회복은 향후 추가적인 주가 상승과 배당 확대로 이어질 가능성이 큽니다.",
+          "url": "https://finnhub.io/api/news?id=b260500c1edf04493a34f951548eb0d6d00c7259ff00827e72ebe5efc7e59947",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-25T11:20:03.000Z"
+        },
+        {
+          "headline": "Dividend Champion, Contender, And Challenger Highlights: Week Of December 27",
+          "summary": "Dividend activity for Champions, Contenders and Challengers in the week of December 27 includes dividend changes and upcoming ex-dividend and pay dates.",
+          "headlineKo": "배당 챔피언·컨텐더·챌린저 주요 동향: 12월 27일 주간",
+          "summaryKo": "12월 27일 주간 배당 챔피언, 컨텐더, 챌린저 기업들의 배당 정책 변경 사항과 향후 배당락일 및 지급일 일정을 다룹니다.",
+          "url": "https://finnhub.io/api/news?id=f12449888cf1bd62202bb06dac677d511d51ca12e0c5d1b493e9ae603444ddc5",
+          "source": "SeekingAlpha",
+          "publishedAt": "2026-12-25T06:03:19.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 2,
+      "ticker": "PAYX",
+      "name": "Paychex",
+      "sectorEtf": "XLI",
+      "prevClose": 113.92,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 4,
+      "streakReturnPct": 6.01,
+      "drawdownPct": 2.04,
+      "rsi": 55.4,
+      "volumeRatio": 0.79,
+      "signalMet": false,
+      "reasonChart": "상승장에서 4일 연속 상승하며 6.01%의 상승률을 기록했고 20일 고점 대비 하락률은 2.04%입니다. RSI14는 55.4이며 거래량 비율은 0.79로 후보군 내에서 비교적 활발합니다.",
+      "reasonNews": "AI 기반 인력 인텔리전스 엔진 WISE를 Claude 및 Microsoft 365 Copilot에 연동해 분석 기능을 확장했습니다.",
+      "reasonFlow": "산업재 ETF(XLI)는 5일 수익률 2.22%를 기록했으나 거래량이 -45.03% 줄어 자금 순유입은 나타나지 않았습니다.",
+      "summary": "AI 생산성 툴 연동 이슈와 비교적 높은 거래량 비율로 4일 연속 상승 흐름 유지",
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "00:30~01:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.039
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.18
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.148
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.105
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.044
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.069
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.062
+        }
+      ],
+      "news": [
+        {
+          "headline": "A $300,000 Portfolio in Paychex, Spire and Camden Property Trust Pays $12,632 a Year in Dividends. Here’s What Happens if One Cuts",
+          "summary": "Key TakeawaysA hypothetical $300,000 portfolio split evenly across Paychex, Spire and Camden Property Trust pays about $1,050 a month in dividends at today’s prices, a 4. 2% yield.",
+          "headlineKo": "페이첵스·스파이어·캠든에 30만 달러 투자 시 연 1만 2,632달러 배당... 삭감 시 영향은?",
+          "summaryKo": "페이첵스, 스파이어, 캠든 프로퍼티 트러스트에 균등 분산 투자한 30만 달러 가상 포트폴리오는 현재 주가 기준 4.2%의 수익률로 월 약 1,050달러의 배당금을 지급합니다.",
+          "url": "https://finnhub.io/api/news?id=9a8698c571116eff08f4ed2a0df6ca018b9002236f86360c01357b4ea65c6710",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-28T18:32:53.000Z"
+        },
+        {
+          "headline": "Paychex (PAYX) Brings WISE Workforce Intelligence Into More Everyday AI Tools",
+          "summary": "Paychex (NasdaqGS:PAYX) reported that its AI-powered WISE workforce intelligence engine is now available on Claude and Microsoft 365 Copilot. The company said customers can access WISE insights directly inside supported chat interfaces to query and organize workforce data. Paychex described the broader rollout as part of its effort to extend workforce analytics tools into clients' existing productivity platforms. The new WISE integrations with Claude and Microsoft 365 Copilot are only one...",
+          "headlineKo": "페이첵스, 주요 AI 협업 도구로 'WISE' 인력 인텔리전스 확대 적용",
+          "summaryKo": "페이첵스는 자사의 AI 인력 인텔리전스 엔진 'WISE'를 클로드(Claude) 및 마이크로소프트 365 코파일럿에 연동했다고 밝혔습니다. 이를 통해 고객은 지원되는 채팅 창에서 직접 인력 인사이트를 조회하고 관련 데이터를 효율적으로 관리할 수 있습니다.",
+          "url": "https://finnhub.io/api/news?id=32cc41b5d85aae1c9c766740dd37a05d4f85c5afa77ff92e74d275cbb51605f0",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-26T17:08:55.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 3,
+      "ticker": "AEP",
+      "name": "American Electric Power",
+      "sectorEtf": "XLU",
+      "prevClose": 126.9,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 8,
+      "streakReturnPct": 4.86,
+      "drawdownPct": 2.61,
+      "rsi": 54.8,
+      "volumeRatio": 0.86,
+      "signalMet": false,
+      "reasonChart": "상승장 환경에서 8일 연속 상승하며 4.86% 완만하게 올랐고, 20일 고점 대비로는 2.61% 밀려 있습니다. RSI14는 54.8이며 거래량 비율은 0.86으로 양호합니다.",
+      "reasonNews": "X-Energy와 12기 개발 계약을 체결했으며 22억 달러 규모 펀드의 매수 종목으로 포함되었으나 텍사스 송전선 관련 법적 문제도 제기되었습니다.",
+      "reasonFlow": "유틸리티 섹터 ETF(XLU)는 5일 수익률 1.54%를 나타냈으나 거래량이 -50.8% 감소하며 유입은 없었습니다.",
+      "summary": "원전 개발 계약 호재 및 안정적인 거래량 비율 속에 8일 연속 견조한 상승세",
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.085
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.043
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.018
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.025
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.001
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.023
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.057
+        }
+      ],
+      "news": [
+        {
+          "headline": "Bloom Energy vs. Vistra: Which Energy Stock Is a Better Buy for 2027?",
+          "summary": "Bloom Energy's on-site fuel cells target AI data center power, while Vistra's nuclear-heavy portfolio carries a far lower price tag, so which fits your portfolio?",
+          "headlineKo": "블룸에너지 vs 비스트라: 2027년을 위한 최적의 에너지주는?",
+          "summaryKo": "블룸에너지의 현장 연료전지가 AI 데이터센터 전력 수요를 겨냥하는 반면, 비스트라의 원자력 중심 포트폴리오는 훨씬 저렴한 밸류에이션을 자랑해 투자자 성향에 따른 선택이 요구됩니다.",
+          "url": "https://finnhub.io/api/news?id=c73d5ecc3911cbb02b03ab465102d067a530fd6d58affa4fc20a7d4e6c3bddd8",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-28T17:35:01.000Z"
+        },
+        {
+          "headline": "A $2.2 Billion Fund Bought These 3 Stocks Last Quarter",
+          "summary": "Key TakeawaysHITE Hedge Asset Management, a firm managing $2. 2 billion, added to three electric utilities last quarter: Portland General Electric, Xcel Energy and American Electric Power.",
+          "headlineKo": "22억 달러 규모 펀드가 지난 분기 사들인 전력주 3선",
+          "summaryKo": "22억 달러 규모 자산을 운용하는 하이트 헤지 자산운용은 지난 분기에 포틀랜드 제너럴 일렉트릭, 엑셀 에너지, 아메리칸 일렉트릭 파워(AEP) 등 3개 전력주 비중을 확대했습니다.",
+          "url": "https://finnhub.io/api/news?id=6c69759b54f36100c41de5c773403d215eeb38f380e94d40ce39bade1bd9a78c",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-28T01:45:27.000Z"
+        },
+        {
+          "headline": "How Many Shares of Xcel Energy, AEP or NextEra Energy Pay $1,000 a Month in Dividends?",
+          "summary": "Key TakeawaysAt today’s prices, AEP’s stock takes about $392,000 to pay $1,000 a month in dividends, against about $406,200 for Xcel Energy and about $404,600 for NextEra Energy. All three pay out roughly 60% of their normalized earnings, so none of the three checks looks stretched.",
+          "headlineKo": "월 1,000달러 배당 받으려면 엑셀·AEP·넥스트에라 얼마나 투자해야 할까?",
+          "summaryKo": "현재 주가 기준 월 1,000달러 배당을 받으려면 AEP에 약 39만 2,000달러, 엑셀 에너지에 40만 6,200달러, 넥스트에라 에너지에 40만 4,600달러를 투자해야 합니다. 세 기업 모두 정상화 순이익의 약 60%를 배당해 지급 여력은 충분한 편입니다.",
+          "url": "https://finnhub.io/api/news?id=69841126767f1f5a48a3a5adf70e2c2093cab8269bdef02f3eb2e59aeb55aaaf",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-27T22:38:38.000Z"
+        },
+        {
+          "headline": "X-Energy's Q3: An Early Permit and a 12-Unit Deal",
+          "summary": "X-Energy won an NRC construction permit ahead of schedule, signed a 12-unit development deal with AEP, and ended the quarter with $1.8 billion in cash and investments.",
+          "headlineKo": "X-에너지의 3분기 성과: 조기 인허가 획득 및 12기 공급 계약 체결",
+          "summaryKo": "X-에너지는 미국 원자력규제위원회(NRC)의 건설 허가를 조기에 획득하고 AEP와 12기 규모의 원자로 개발 계약을 체결했습니다. 이 회사는 분기 말 기준 18억 달러의 현금 및 투자 자산을 보유하고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=ac4329a4aab994702451e011055c7d4ebc4ab8fa6f8713d266074b6acde24a7d",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-25T15:35:31.000Z"
+        },
+        {
+          "headline": "Is American Electric Power Company (AEP) Fully Valued After The Texas Transmission Challenge?",
+          "summary": "American Electric Power Company (AEP) is back in focus after a legal challenge targeted a 765-kilovolt transmission line tied to the Howard to Solstice project in Texas, part of the Permian Basin Reliability Plan. Recent filings with the Federal Energy Regulatory Commission on dam safety and emergency planning sit in the background as American Electric Power Company trades at US$126.73, with a 7-day share price return of 2.58% and a 90-day share price return of 7.08% pointing to building...",
+          "headlineKo": "텍사스 송전망 소송 직면한 AEP, 주가 적정 수준 도달했나",
+          "summaryKo": "아메리칸 일렉트릭 파워(AEP)가 텍사스 퍼미안 분지 신뢰도 계획에 포함된 초고압 송전선 소송에 휘말리며 다시 주목받고 있습니다. 주가는 최근 90일간 7.08% 상승하며 126.73달러에 거래되고 있으며, 연방에너지규제위원회(FERC) 관련 안전성 신고도 주요 변수입니다.",
+          "url": "https://finnhub.io/api/news?id=df3519a7b16cba4c6a68dfa312c44d0191e23616f5ca4eb40e5f3f4d56c39ede",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-25T05:12:43.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 4,
+      "ticker": "CMCSA",
+      "name": "Comcast",
+      "sectorEtf": "XLC",
+      "prevClose": 27.53,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 4,
+      "streakReturnPct": 4.96,
+      "drawdownPct": 0,
+      "rsi": 65.1,
+      "volumeRatio": 0.52,
+      "signalMet": false,
+      "reasonChart": "상승장 속에서 4일 연속 상승하며 4.96% 올랐고 20일 고점 대비 하락률 0%로 고점 부근에 위치합니다. RSI14는 65.1로 단기 모멘텀이 강하게 유지되고 있습니다.",
+      "reasonNews": "7.75배의 선행 PER과 4.9% 배당수익률, 피콕 수익성 개선 등 저평가 현금흐름 주로 긍정적 평가를 받았습니다.",
+      "reasonFlow": "커뮤니케이션 ETF(XLC)는 5일간 2.64% 상승했으나 거래량이 -15.87% 줄어 순유입은 없었습니다.",
+      "summary": "밸류에이션 매력과 배당 기대감 속에 고점 권역에서 4일 연속 상승세 기록",
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.079
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.197
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.186
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.211
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.102
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.14
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.211
+        }
+      ],
+      "news": [
+        {
+          "headline": "Disney's Avengers Hits $1.54 Billion in Just 12 Days",
+          "summary": "Marvel's latest blockbuster continues to draw audiences despite growing competition.",
+          "headlineKo": "디즈니 '어벤져스', 개봉 단 12일 만에 흥행 수입 15.4억 달러 돌파",
+          "summaryKo": "마블의 최신 흥행 대작이 치열해지는 엔터테인먼트 경쟁 속에서도 압도적인 관객 동원력을 입증하고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=dbc23cba9e2fed2d82482d73e75589091f3f0cc5f3d621afcbd10adb89a51f1e",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-28T15:56:17.000Z"
+        },
+        {
+          "headline": "Michael Burry Sends Stark Warning on Netflix Stock",
+          "summary": "Michael Burry Backs Broadcom While Casting Sharp Doubts on Netflix",
+          "headlineKo": "마이클 버리, 넷플릭스 주가 향방에 강력한 경고음",
+          "summaryKo": "영화 '빅쇼트'의 실제 주인공 마이클 버리가 브로드컴을 지지하는 한편, 넷플릭스의 주가 전망에 대해서는 강한 의구심을 제기했습니다.",
+          "url": "https://finnhub.io/api/news?id=4f14f83e092eb6325d621ce674323fb0b54f7600fe1740b30df9512f2e6f0910",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-28T15:33:57.000Z"
+        },
+        {
+          "headline": "Comcast: Buy This Cash Flow Giant While It's Still Cheap",
+          "summary": "The bull case for Comcast: 7.75x forward earnings and a well-covered 4.9% dividend yield accompany improving Peacock profitability.",
+          "headlineKo": "컴캐스트: 주가 매력적인 현금흐름 대장주에 주목할 때",
+          "summaryKo": "컴캐스트는 7.75배의 선행 PER, 안정적인 4.9% 배당수익률, 피콕의 수익성 개선 흐름을 갖추고 있어 매력적인 매수 기회로 평가받습니다.",
+          "url": "https://finnhub.io/api/news?id=9511afe767c71cb0d2c87bef5acbc683189accd67ac7a3ab9695fdea1147a158",
+          "source": "SeekingAlpha",
+          "publishedAt": "2026-12-28T08:27:30.000Z"
+        },
+        {
+          "headline": "Michael Burry Warns Netflix Could Make a “Big Dumb Deal.” Its Easy Subscriber Growth Is Over, He Says",
+          "summary": "Key TakeawaysMichael Burry says Netflix’s easy subscriber growth is over and warns it could make a “big dumb deal,” possibly for Comcast’s NBCUniversal. Revenue still grows at double digits, but U.",
+          "headlineKo": "마이클 버리 \"넷플릭스 손쉬운 성장 끝나... 무리한 대형 M&A 우려\"",
+          "summaryKo": "마이클 버리는 넷플릭스의 가입자 순증세가 둔화하면서 컴캐스트의 NBC유니버설 등을 인수하는 무리한 베팅에 나설 수 있다고 경고했습니다.",
+          "url": "https://finnhub.io/api/news?id=6d519dd64b75ba578c9bff77a9c7824e2d470abc993c36baf314a98d61710d33",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-27T13:25:37.000Z"
+        },
+        {
+          "headline": "Charter Stock Is Up 23% Since Its CEO Waved Off Starlink",
+          "summary": "Charter's CEO downplayed Starlink, then added a warning about its limitless capital. Since then, the stock has surged on two news-heavy days, but the numbers underneath tell a messier story that investors may be overlooking.",
+          "headlineKo": "CEO의 '스타링크 일축' 발언 이후 차터 주가 23% 급등",
+          "summaryKo": "차터의 최고경영자가 스타링크의 경쟁 위협을 평가절하한 후 주가가 23% 급등했습니다. 하지만 내부 실적 지표를 자세히 살펴보면 투자자들이 간과하기 쉬운 불안 요소들이 남아 있습니다.",
+          "url": "https://finnhub.io/api/news?id=5f7f79fb94168d76657efe00a26fa434d551345bb5c88711e06371c932d351e3",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-26T13:07:30.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 5,
+      "ticker": "MCHP",
+      "name": "Microchip Technology",
+      "sectorEtf": "XLK",
+      "prevClose": 68.04,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 9,
+      "streakReturnPct": 20.08,
+      "drawdownPct": 0,
+      "rsi": 58.6,
+      "volumeRatio": 0.53,
+      "signalMet": false,
+      "reasonChart": "상승장 내에서 9일 연속 상승하며 20.08%의 높은 상승률을 보였고 20일 고점 대비 0% 수준입니다. 다만 RSI14가 58.6인 반면 거래량 비율은 0.53에 그쳤습니다.",
+      "reasonNews": "중국 경기 우려 및 침체 리스크 속에서 중국 익스포저가 제한적인 수출 유망주 중 하나로 거론되었습니다.",
+      "reasonFlow": "기술 섹터 ETF(XLK)는 5일 수익률 -0.55%, 거래량 변화 -50.36%로 약세를 보이며 순유입이 발생하지 않았습니다.",
+      "summary": "중국 리스크 회피 매력 속에 9일 연속 상승하며 고가권을 형성 중인 반도체주",
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "03:30~04:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.321
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.246
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.217
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.167
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.145
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.211
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.206
+        }
+      ],
+      "news": [
+        {
+          "headline": "Are There Signs ADI Stock Could Swing Big?",
+          "summary": "Analog Devices said on its November 24 earnings call that about 30% of its sales come from markets where demand is running strong, while the rest of the business, though growing, is still selling below its long-term trend. Whether that strong buying lasts matters for the share price, because it decides how much of the past year's growth carries into the year ahead. So are there signs Analog Devices stock could swing big.",
+          "headlineKo": "아날로그 디바이스(ADI) 주가, 대규모 변동성 나타날까",
+          "summaryKo": "아날로그 디바이스는 매출의 30%가 강한 수요처에서 나오고 있지만, 나머지 부문은 여전히 장기 추세를 밑돌고 있다고 밝혔습니다. 이 견조한 수요가 지속될지 여부가 향후 주가의 큰 폭 변동을 결정지을 전망입니다.",
+          "url": "https://finnhub.io/api/news?id=47c44c643377141b2537db7281add198d3f6a9cdaa8f88ff997285a38cb6ab69",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-28T15:00:07.000Z"
+        },
+        {
+          "headline": "3 Export Stocks With Limited China Exposure as Recession Fears Rise",
+          "summary": "China’s government bond yields are sliding toward record lows, growth worries are flaring, and global funds are suddenly talking about a China recession risk again. That kind of stress can reset where money flows next. Exporters with limited direct exposure to Chinese demand may end up on more watchlists. This article walks through three stocks from that group and how this backdrop might influence their investment story. The three exporters in focus below are just a small sample, and the full...",
+          "headlineKo": "중국 경기 침체 우려 속 대중국 익스포저 적은 수출주 3선",
+          "summaryKo": "중국 국채 금리가 최저 수준으로 떨어지고 경기 둔화 우려가 확산되면서 글로벌 자금의 흐름이 재편되고 있습니다. 중국 수요에 대한 직접적인 노출도가 낮아 안전지대로 꼽히는 주요 수출주 3곳을 분석합니다.",
+          "url": "https://finnhub.io/api/news?id=af68cb26011f5023d02f5238357a1e77fc7fc0ab4a570e89640d10bd23eb7e8e",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-27T04:09:25.000Z"
+        }
+      ],
+      "result": null
+    }
+  ],
+  "topPickReason": "GILD는 최근 FDA 가속 승인이라는 명확한 개별 촉매를 보유하고 있으며 RSI14가 52.6으로 단기 과열 부담이 적습니다. 9일 연속 급등하여 단기 피로감이 누적된 MCHP나 FTNT에 비해 상승 여력이 안정적입니다. 또한 불확실한 AI 노이즈를 겪는 기술주 후보들보다 탄탄한 파이프라인 뉴스를 갖추고 있어 최우선 후보로 추천합니다.",
+  "sectorBonus": {
+    "etf": "XLE",
+    "sectorName": "에너지",
+    "ret5dPct": 3.75,
+    "volumeChangePct": -28.52,
+    "inflow": false,
+    "ticker": "FANG",
+    "name": "Diamondback Energy",
+    "prevClose": 175.01,
+    "streakType": "up",
+    "streakDays": 2,
+    "streakReturnPct": 1.64,
+    "rsi": 48.9,
+    "volumeRatio": 0.58,
+    "reason": "2일 연속 상승(+1.6%), RSI 49, 거래량 0.58배",
+    "summary": "상승장 속 에너지 업종에서 2일 연속 상승세를 보이며 RSI가 안정적인 종목입니다.",
+    "why": "상승장 흐름 속에서 5일간 3.75% 오른 에너지 업종 내에서 2일 연속 상승하며 회복세를 나타내고 있습니다. RSI14가 48.9로 과열 기준인 62 미만 상태를 유지해 부담이 적습니다. 최근 공급 충격 위험과 관련해 주목받는 에너지 생산 기업 중 하나로 언급되고 있어 관심이 유효합니다.",
+    "reasonChart": "2일 연속 상승하며 이 기간 1.64% 상승했고 20일 고점 대비 하락률은 6.8%입니다. RSI14는 48.9이며 거래량 비율은 0.58 수준입니다.",
+    "reasonNews": "지정학적 충격에 따른 공급 위험과 관련해 주목할 미국 에너지 생산 업체 중 하나로 다이아몬드백 에너지가 언급되었습니다. 안보 및 공급망 재편 이슈 속에서 자금 이동의 영향을 받을 수 있는 종목으로 다뤄졌습니다.",
+    "reasonFlow": "에너지 업종 ETF(XLE)는 거래량 변화율 -28.52%를 기록했으나 최근 5거래일간 3.75% 상승했습니다.",
+    "buyWindow": "05:30~06:00",
+    "sellWindow": "23:30~00:30",
+    "news": [
+      {
+        "headline": "Occidental Petroleum Stock And 2 US Energy Producers Tied To Supply Shock Risk",
+        "summary": "Markets are on edge after a US strike on Cuban military sites and fresh export limits on advanced AI chips to China, and that kind of shock often reshuffles where money quietly flows next. Defense-oriented energy and commodity producers can sit closer to the fault lines when governments rethink security, supply chains and stockpiles. This article walks through 3 stocks exposed to those headlines, and why some investors will not want to ignore them. The stocks covered below are only a sample,...",
+        "headlineKo": "옥시덴탈 페트롤리움과 공급망 충격 리스크 수혜 미국 에너지주 2선",
+        "summaryKo": "미국의 쿠바 군사시설 타격과 대중국 반도체 수출 제한 등으로 지정학적 긴장감이 고조되면서 투자 자금의 이동이 빨라지고 있습니다. 공급망과 안보 리스크 부각에 따라 주목받는 옥시덴탈 페트롤리움 등 관련 에너지 수혜주를 점검합니다.",
+        "url": "https://finnhub.io/api/news?id=829223dac69cd457e1fc7c4594929e031497c8a22b74e93cb62902d94b53cea0",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-28T18:07:03.000Z"
+      }
+    ]
+  }
+}

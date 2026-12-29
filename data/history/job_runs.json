@@ -154,5 +154,11 @@
     "finishedAt": "2026-12-28T01:29:13.290Z",
     "status": "skipped",
     "message": "새 거래일 데이터가 없습니다(기준 거래일 2026-12-24, 휴장 또는 주말). "
+  },
+  {
+    "startedAt": "2026-12-29T03:54:38.215Z",
+    "finishedAt": "2026-12-29T04:00:00.870Z",
+    "status": "success",
+    "message": "2026-12-29 추천 생성: GILD, PAYX, AEP, CMCSA, MCHP. 뉴스 번역 19건. 적중 판정 5건."
   }
 ]

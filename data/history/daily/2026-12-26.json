@@ -192,7 +192,14 @@
           "publishedAt": "2026-12-24T17:33:07.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-28",
+        "open": 202.26,
+        "close": 202.79,
+        "returnPct": 0.26,
+        "isHit": false,
+        "judgedAt": "2026-12-29T03:54:39.782Z"
+      }
     },
     {
       "rank": 2,
@@ -298,7 +305,14 @@
           "publishedAt": "2026-12-22T15:57:00.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-28",
+        "open": 66.93,
+        "close": 68.04,
+        "returnPct": 1.66,
+        "isHit": true,
+        "judgedAt": "2026-12-29T03:54:39.782Z"
+      }
     },
     {
       "rank": 3,
@@ -404,7 +418,14 @@
           "publishedAt": "2026-12-24T19:05:43.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-28",
+        "open": 65.12,
+        "close": 64.6,
+        "returnPct": -0.8,
+        "isHit": false,
+        "judgedAt": "2026-12-29T03:54:39.782Z"
+      }
     },
     {
       "rank": 4,
@@ -510,7 +531,14 @@
           "publishedAt": "2026-12-24T16:20:25.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-28",
+        "open": 173,
+        "close": 171.25,
+        "returnPct": -1.01,
+        "isHit": false,
+        "judgedAt": "2026-12-29T03:54:39.782Z"
+      }
     },
     {
       "rank": 5,
@@ -616,7 +644,14 @@
           "publishedAt": "2026-12-25T16:28:08.000Z"
         }
       ],
-      "result": null
+      "result": {
+        "sessionDate": "2026-12-28",
+        "open": 465.92,
+        "close": 463.73,
+        "returnPct": -0.47,
+        "isHit": false,
+        "judgedAt": "2026-12-29T03:54:39.782Z"
+      }
     }
   ],
   "topPickReason": null,
