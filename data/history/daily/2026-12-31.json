@@ -1,0 +1,657 @@
+{
+  "recDate": "2026-12-31",
+  "sessionDate": "2026-12-29",
+  "generatedAt": "2026-12-31T01:59:30.175Z",
+  "aiStatus": "failed",
+  "market": {
+    "regime": "up",
+    "qqqClose": 674.72,
+    "qqqMa20": 659.24
+  },
+  "sectorFlows": [
+    {
+      "etf": "XLK",
+      "sectorName": "기술",
+      "ret5dPct": -1.36,
+      "volumeChangePct": -50.54,
+      "inflow": false
+    },
+    {
+      "etf": "XLC",
+      "sectorName": "커뮤니케이션",
+      "ret5dPct": 0.69,
+      "volumeChangePct": -33.11,
+      "inflow": false
+    },
+    {
+      "etf": "XLY",
+      "sectorName": "경기소비재",
+      "ret5dPct": 0.75,
+      "volumeChangePct": -46.7,
+      "inflow": false
+    },
+    {
+      "etf": "XLP",
+      "sectorName": "필수소비재",
+      "ret5dPct": 2.27,
+      "volumeChangePct": -57.31,
+      "inflow": false
+    },
+    {
+      "etf": "XLV",
+      "sectorName": "헬스케어",
+      "ret5dPct": 2.05,
+      "volumeChangePct": -50.11,
+      "inflow": false
+    },
+    {
+      "etf": "XLI",
+      "sectorName": "산업재",
+      "ret5dPct": 1.43,
+      "volumeChangePct": -50.43,
+      "inflow": false
+    },
+    {
+      "etf": "XLE",
+      "sectorName": "에너지",
+      "ret5dPct": 4.23,
+      "volumeChangePct": -27.43,
+      "inflow": false
+    },
+    {
+      "etf": "XLF",
+      "sectorName": "금융",
+      "ret5dPct": 1.86,
+      "volumeChangePct": -56.55,
+      "inflow": false
+    },
+    {
+      "etf": "XLB",
+      "sectorName": "소재",
+      "ret5dPct": 2.31,
+      "volumeChangePct": -45.87,
+      "inflow": false
+    },
+    {
+      "etf": "XLU",
+      "sectorName": "유틸리티",
+      "ret5dPct": 1.75,
+      "volumeChangePct": -52.93,
+      "inflow": false
+    },
+    {
+      "etf": "XLRE",
+      "sectorName": "부동산",
+      "ret5dPct": 2.12,
+      "volumeChangePct": -43.04,
+      "inflow": false
+    }
+  ],
+  "picks": [
+    {
+      "rank": 1,
+      "ticker": "FTNT",
+      "name": "Fortinet",
+      "sectorEtf": "XLK",
+      "prevClose": 208.01,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 10,
+      "streakReturnPct": 23.54,
+      "drawdownPct": 0,
+      "rsi": 75.1,
+      "volumeRatio": 0.66,
+      "signalMet": false,
+      "reasonChart": "10일 연속 상승, 20일 고점 대비 0% 하락, RSI 75",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "04:30~05:30",
+      "sellWindow": "01:30~02:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.418
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.536
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.576
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.464
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.406
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.312
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.315
+        }
+      ],
+      "news": [
+        {
+          "headline": "Gemini Code Theft Triggers Cybersecurity Stock Rally: CRWD, OKTA, FTNT, PANW Longs Up Nearly $1B, Says S3 Partners",
+          "summary": "Hedge funds have made roughly $6.7 billion in paper profits this December on long positions in ten cybersecurity stocks, including about $1.5 billion on Wednesday, S3 Partners said.",
+          "headlineKo": "제미나이 코드 유출에 사이버보안주 랠리…크라우드스트라이크·포티넷 등 롱포지션 급증",
+          "summaryKo": "S3 파트너스에 따르면 헤지펀드들은 12월 들어 10개 사이버보안주 롱포지션을 통해 약 67억 달러의 평가이익을 거두었으며, 수요일 하루에만 약 15억 달러의 수익을 올렸습니다.",
+          "url": "https://finnhub.io/api/news?id=df3bfcc922777a7808a2691ab09bad73a33b27cb0981d3d54f509f6277d534e3",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-30T23:22:50.000Z"
+        },
+        {
+          "headline": "Fortinet (FTNT) Unveiled FortiAgent For AI Driven Security Operations",
+          "summary": "Fortinet (NasdaqGS:FTNT) introduced FortiAgent, a new agentic AI workspace, as part of its AI-Native Security Fabric. FortiAgent is designed to unify network and security operations for customers within a single AI driven console. The new workspace targets automated security posture management and collaborative threat investigations across Fortinet deployments. FortiAgent is only one part of the wider shift in how Fortinet is using AI across its security platform today. Our analysis turns up...",
+          "headlineKo": "포티넷, AI 기반 보안 운영 플랫폼 '포티에이전트' 공개",
+          "summaryKo": "포티넷은 AI 네이티브 보안 패브릭의 일환으로 신규 에이전틱 AI 작업 공간인 '포티에이전트'를 선보였습니다. 단일 AI 콘솔 내에서 네트워크와 보안 운영을 통합하고 위협 조사를 자동화하도록 설계되었습니다.",
+          "url": "https://finnhub.io/api/news?id=1e8952ee476322a69df785236c1b1f3890da1cdfe56ff3b381cbd25479f172d9",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-30T23:12:32.000Z"
+        },
+        {
+          "headline": "What Moved SentinelOne Stock On Tuesday?",
+          "summary": "SentinelOne stock climbed 5% to close at a 52-week high of $36.58 on Tuesday, December 29, far outpacing the S&P 500’s 0.3% dip and a modest 0.6% median gain across software peers. With no company-specific earnings or SEC filings driving the move, the rally followed Google’s disclosure that a hacker copied code from two of its Gemini AI models, lifting cybersecurity names broadly. The jump extends SentinelOne’s 1-year gain to roughly 144%, leaving the shares trading at 11 times trailing revenue",
+          "headlineKo": "센티넬원 주가 급등 배경은?",
+          "summaryKo": "센티넬원 주가는 화요일 5% 상승하며 52주 신고가인 36.58달러에 마감했습니다. 구글의 제미나이 AI 모델 코드 유출 소식에 사이버보안 관련주 전반에 매수세가 유입된 영향으로 풀이됩니다.",
+          "url": "https://finnhub.io/api/news?id=a4585ab19ce7e504e66726461148a5dd9c9a7ee68a19e6934c1da5bc0400f6df",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-30T22:37:14.000Z"
+        },
+        {
+          "headline": "Sector Update: Tech Stocks Fall Late Afternoon",
+          "summary": "Tech stocks were lower late Wednesday afternoon, with the State Street Technology Select Sector SPDR",
+          "headlineKo": "[섹터 동향] 기술주, 장 후반 하락세",
+          "summaryKo": "수요일 늦은 오후 기술주가 약세를 보인 가운데 테크놀로지 셀렉트 섹터 SPDR 펀드도 하락세를 나타냈습니다.",
+          "url": "https://finnhub.io/api/news?id=dd5aaf025d048ddbfb4a27cb5670eda811b7807aa9cc5a4f8b9c35601573d5f4",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-30T20:58:56.000Z"
+        },
+        {
+          "headline": "EigenQ Soars 26% in Second Day After SPAC Merger as CEO Pitches Quantum-Safe Security on CNBC",
+          "summary": "Key TakeawaysEigenQ shares jumped 26% in their second day on Nasdaq after its CEO pitched quantum-safe security on CNBC. The company is still working toward its first commercial sales, so the move rests on the story.",
+          "headlineKo": "아이겐Q, SPAC 합병 상장 이틀째 26% 급등…양자 보안 기대감",
+          "summaryKo": "나스닥 상장 이틀째를 맞은 아이겐Q 주가는 CEO가 방송에서 양자 내성 보안을 강조한 뒤 26% 급등했습니다. 다만 아직 첫 상용 매출을 달성하기 전 단계여서 기대감에 주가가 움직이고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=848659b7b85c3bbddc90274e908278970ea7f7b34f1a2e58f966df66cf63f2bd",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-30T20:43:41.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 2,
+      "ticker": "GILD",
+      "name": "Gilead Sciences",
+      "sectorEtf": "XLV",
+      "prevClose": 165.89,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 5,
+      "streakReturnPct": 6.57,
+      "drawdownPct": 5.16,
+      "rsi": 53.1,
+      "volumeRatio": 0.57,
+      "signalMet": false,
+      "reasonChart": "5일 연속 상승, 20일 고점 대비 5.2% 하락, RSI 53",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.181
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.218
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.185
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.232
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.112
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.089
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.058
+        }
+      ],
+      "news": [
+        {
+          "headline": "Invesco Health Care Fund Q3 2026 Portfolio Update",
+          "summary": "At quarter end, Invesco Health Care Fund's largest industry weights were in pharmaceuticals and biotechnology.",
+          "headlineKo": "인베스코 헬스케어 펀드, 2026년 3분기 포트폴리오 공개",
+          "summaryKo": "분기 말 기준 인베스코 헬스케어 펀드에서 가장 큰 비중을 차지한 업종은 제약과 바이오테크놀로지였습니다.",
+          "url": "https://finnhub.io/api/news?id=d31f81329b8c4e9d87774dee25c8b8d2bc2e9254a013945370d22daa4e62c9f7",
+          "source": "SeekingAlpha",
+          "publishedAt": "2026-12-30T00:50:00.000Z"
+        },
+        {
+          "headline": "Gilead Stock Once Took Nine Years To Recover",
+          "summary": "After a year like this one, most owners of Gilead Sciences, the drug maker, see little reason to sell. Counting dividends, it is up about 36% over the past year, while an S&P 500 fund, which holds the 500 largest US companies, gained about 8%. But Gilead once took more than nine years to climb back to an old high. If you are near retirement or living on your savings, we think selling some depends on when you will spend the money.",
+          "headlineKo": "길리어드 주가, 전고점 회복에 9년 걸렸던 과거 교훈은",
+          "summaryKo": "길리어드 사이언스는 배당 포함 지난 1년간 약 36% 상승하며 호조를 보이고 있지만, 과거 전고점 회복에 9년 이상 걸린 적이 있습니다. 은퇴를 앞두고 있거나 저축에 의존하는 투자자라면 자금 사용 시점에 따라 일부 차익 실현을 고민해 볼 만합니다.",
+          "url": "https://finnhub.io/api/news?id=156af471082d169b992775de45d165963893637d4a4ace2cd1fc286bac5406eb",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-29T15:25:19.000Z"
+        },
+        {
+          "headline": "C4 Therapeutics: Risky Play Given Lead Asset's Similarity To Rival Drugs",
+          "summary": "C4 Therapeutics, Inc.'s cemsidomide lacks proven superiority in multiple myeloma; management projects funding through 2028, with $275 million cash at Q3 2026.",
+          "headlineKo": "C4 테라퓨틱스, 주요 신약 경쟁력 한계에 투자 주의보",
+          "summaryKo": "C4 테라퓨틱스의 셈시도마이드는 다발성 골수종 치료에서 경쟁 약물 대비 우수성이 입증되지 않았습니다. 회사는 2026년 3분기 기준 2억 7,500만 달러의 현금을 보유해 2028년까지 자금 운용이 가능할 것으로 전망했습니다.",
+          "url": "https://finnhub.io/api/news?id=142416d675550e0d629404446b7f12b0b6248db9e3c6f5c9a2e6e4fad309af9a",
+          "source": "SeekingAlpha",
+          "publishedAt": "2026-12-29T15:00:19.000Z"
+        },
+        {
+          "headline": "Why Pfizer's Flat Sales Hide A Growing Business",
+          "summary": "You may still think of Pfizer as a drugmaker shrinking from its COVID boom, a stock you hold mostly for the dividend. Its total sales rose only about 1% over the past year. Yet inside those flat sales, the medicines Pfizer has launched or bought in recent years grew 32% in the quarter that ended in September, by the company's operational measure. We think a growing drug business sits under a fading one, and the real question is whether that growth can outrun the patent losses ahead.",
+          "headlineKo": "화이자, 정체된 매출 속 신약 성장세 주목해야 하는 이유",
+          "summaryKo": "화이자의 지난 1년간 전체 매출은 1% 증가에 그쳤으나 최근 출시 및 인수한 신약 매출은 9월 분기 기준 전년 대비 32% 성장했습니다. 향후 특허 만료에 따른 손실을 신약 성장세가 상쇄할 수 있을지가 핵심 관건입니다.",
+          "url": "https://finnhub.io/api/news?id=b78856f5a7a09e6575fde151bce4cdd22c3919eebd062b0359278571d6871077",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-29T13:15:19.000Z"
+        },
+        {
+          "headline": "Gilead Sciences (NASDAQ:GILD): A Dividend Investor Case Study in Quality and Coverage Risks",
+          "summary": "Gilead (GILD) passes ChartMill's Best Dividend Stocks screen with a 3.98% yield, strong profitability, no debt, but payout coverage and liquidity risks.",
+          "headlineKo": "길리어드 사이언스, 배당 매력과 지급 여력 리스크 점검",
+          "summaryKo": "길리어드는 3.98%의 배당수익률과 견고한 수익성을 보이지만, 배당 지급 여력과 유동성 위험 측면에서는 점검이 필요합니다.",
+          "url": "https://finnhub.io/api/news?id=1ac7103a9c853dad36b61bc56cd1e39d6674ecde9cba1453ed0052b2e67dabf9",
+          "source": "ChartMill",
+          "publishedAt": "2026-12-29T11:30:35.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 3,
+      "ticker": "PAYX",
+      "name": "Paychex",
+      "sectorEtf": "XLI",
+      "prevClose": 114.23,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 5,
+      "streakReturnPct": 6.3,
+      "drawdownPct": 1.77,
+      "rsi": 56.1,
+      "volumeRatio": 0.53,
+      "signalMet": false,
+      "reasonChart": "5일 연속 상승, 20일 고점 대비 1.8% 하락, RSI 56",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "00:30~01:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.061
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.171
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.131
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.1
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.033
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.054
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.065
+        }
+      ],
+      "news": [
+        {
+          "headline": "Intuit Boosts Buybacks to $1.5B: Will Returns Improve?",
+          "summary": "INTU pairs higher profits and dividend growth with a major buyback push, including proceeds from its Mailchimp sale.",
+          "headlineKo": "인튜이트, 자사주 매입 규모 15억 달러로 확대…수익률 개선될까",
+          "summaryKo": "인튜이트는 순이익 증가와 배당 확대에 이어 메일침프 매각 대금을 포함한 대규모 자사주 매입을 추진하고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=09ea3c4f132342b29ed7edabd75bae8a687be6e372501fb9d5c921ed88d74831",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-30T13:36:00.000Z"
+        },
+        {
+          "headline": "Paychex: I'm Still Buying, You Should, Too",
+          "summary": "The bull case for Paychex, Inc.: a Q2 double beat preceded higher FY 2027 PEO revenue and EPS growth guidance; WISE cut human-assisted interactions 6%.",
+          "headlineKo": "페이첵스, 2분기 깜짝 실적에 목표 상향…매수 전략 유효",
+          "summaryKo": "페이첵스는 2분기 실적이 시장 전망치를 웃돈 데 이어 2027 회계연도 PEO 매출과 주당순이익 전망치를 상향 조정했습니다. AI 기반 플랫폼 WISE 도입을 통해 사람의 개입이 필요한 문의도 6% 줄였습니다.",
+          "url": "https://finnhub.io/api/news?id=bfa68de7c313b83e787600f7a40365574a8e4cdeaac7bee822d5ee558607ab1c",
+          "source": "SeekingAlpha",
+          "publishedAt": "2026-12-30T08:30:00.000Z"
+        },
+        {
+          "headline": "Paychex Stock Rises 14.7% in Three Months: How Should Investors Play?",
+          "summary": "PAYX's PEO growth and AI gains support its outlook, but hiring constraints and rising costs complicate the investment case. Is it time to buy or hold?",
+          "headlineKo": "페이첵스, 최근 3개월간 14.7% 상승…투자 전략은?",
+          "summaryKo": "PEO 성장과 AI 도입 효과가 페이첵스의 실적 전망을 뒷받침하고 있으나, 고용 둔화와 비용 증가는 부담 요인입니다.",
+          "url": "https://finnhub.io/api/news?id=bb7992c605c24563ee9a76efa8161a441ac7641703ce502bb30a043b7a218151",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-29T14:17:00.000Z"
+        },
+        {
+          "headline": "A $300,000 Portfolio in Paychex, Spire and Camden Property Trust Pays $12,632 a Year in Dividends. Here’s What Happens if One Cuts",
+          "summary": "Key TakeawaysA hypothetical $300,000 portfolio split evenly across Paychex, Spire and Camden Property Trust pays about $1,050 a month in dividends at today’s prices, a 4. 2% yield.",
+          "headlineKo": "페이첵스·스파이어·캠든 프로퍼티 배당 포트폴리오, 배당 삭감 시 영향은",
+          "summaryKo": "페이첵스, 스파이어, 캠든 프로퍼티 트러스트에 동일 비중으로 30만 달러를 분산 투자할 경우 현재 주가 기준 연 4.2%의 수익률로 월 약 1,050달러의 배당금을 받습니다.",
+          "url": "https://finnhub.io/api/news?id=9a8698c571116eff08f4ed2a0df6ca018b9002236f86360c01357b4ea65c6710",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-28T18:32:53.000Z"
+        },
+        {
+          "headline": "Dianthus Therapeutics To Rally Over 30%? Here Are Top Analyst Forecasts For Monday",
+          "summary": "Analysts raised targets for DNTH, UTI, TLS and KO; cut targets for DAVE, KBH and XIFR, with XIFR downgraded.",
+          "headlineKo": "디안투스 테라퓨틱스 30% 급등 전망…월가 주요 투자의견",
+          "summaryKo": "애널리스트들은 DNTH, UTI, TLS, 코카콜라(KO)의 목표주가를 상향한 반면 DAVE, KBH, XIFR의 목표주가는 하향 조정했습니다.",
+          "url": "https://finnhub.io/api/news?id=d25549d9debb145226a9d8d8b172d0d8ba22c9ff7c748e8561b24b6e66576caa",
+          "source": "Benzinga",
+          "publishedAt": "2026-12-28T13:45:31.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 4,
+      "ticker": "ORLY",
+      "name": "O'Reilly Automotive",
+      "sectorEtf": "XLY",
+      "prevClose": 90.84,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 6,
+      "streakReturnPct": 5.35,
+      "drawdownPct": 2.41,
+      "rsi": 54.3,
+      "volumeRatio": 0.54,
+      "signalMet": false,
+      "reasonChart": "6일 연속 상승, 20일 고점 대비 2.4% 하락, RSI 54",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "04:30~05:30",
+      "sellWindow": "00:30~01:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.043
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.076
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.013
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.003
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.036
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.069
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.063
+        }
+      ],
+      "news": [
+        {
+          "headline": "O'Reilly Automotive (ORLY) Upgraded to Buy: Here's What You Should Know",
+          "summary": "O'Reilly Automotive (ORLY) might move higher on growing optimism about its earnings prospects, which is reflected by its upgrade to a Zacks Rank #2 (Buy).",
+          "headlineKo": "오라일리 오토모티브, 투자의견 '매수' 상향…주가 상승 기대",
+          "summaryKo": "오라일리 오토모티브는 실적 전망 개선에 힘입어 잭스 랭크 2단계(매수)로 상향 조정되며 추가 상승 가능성이 커졌습니다.",
+          "url": "https://finnhub.io/api/news?id=4de380c5adad29e305e29a32a1fd9e212b4129f925883e645351c3141b19def8",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-30T16:00:03.000Z"
+        },
+        {
+          "headline": "Genuine Parts Is Splitting in Two—Can Growth Offset an 80% Dividend Cut?",
+          "summary": "Genuine Parts plans to spin off its Motion industrial unit from NAPA auto parts in February 2027, a move that could cut the combined dividend payout by roughly 80%.",
+          "headlineKo": "제뉴인 파츠, 기업 분할 추진…배당 80% 삭감 우려",
+          "summaryKo": "제뉴인 파츠는 2027년 2월 모션 산업 부문을 NAPA 자동차 부품 부문에서 분할할 계획입니다. 이번 분할로 합산 배당 지급액이 약 80% 줄어들 수 있습니다.",
+          "url": "https://finnhub.io/api/news?id=73c0a2715d76618c26ffd0bc0ea6d497436fe9be2fa928a2e2b212b00f3e4ac4",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-29T13:45:00.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 5,
+      "ticker": "ADP",
+      "name": "Automatic Data Processing",
+      "sectorEtf": "XLI",
+      "prevClose": 321.36,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 5,
+      "streakReturnPct": 4.42,
+      "drawdownPct": 0.16,
+      "rsi": 62.3,
+      "volumeRatio": 0.52,
+      "signalMet": false,
+      "reasonChart": "5일 연속 상승, 20일 고점 대비 0.2% 하락, RSI 62",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.059
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.21
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.201
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.239
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.161
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.148
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.165
+        }
+      ],
+      "news": [
+        {
+          "headline": "Intuit Boosts Buybacks to $1.5B: Will Returns Improve?",
+          "summary": "INTU pairs higher profits and dividend growth with a major buyback push, including proceeds from its Mailchimp sale.",
+          "headlineKo": "인튜이트, 자사주 매입 규모 15억 달러로 확대…수익률 개선될까",
+          "summaryKo": "인튜이트는 수익성 개선과 배당 확대에 더해 메일침프 매각 대금을 활용한 대규모 자사주 매입에 나서고 있습니다.",
+          "url": "https://finnhub.io/api/news?id=09ea3c4f132342b29ed7edabd75bae8a687be6e372501fb9d5c921ed88d74831",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-30T13:36:00.000Z"
+        },
+        {
+          "headline": "Buying Intuit Cheap Only Works If QuickBooks Keeps Growing",
+          "summary": "Most investors now see Intuit as a tax-software company in trouble, and the stock has lost about 58% over the past year. Yet its free cash flow rose to about $9 billion in the year to October, from about $6.4 billion a year earlier. Most of its sales also come from QuickBooks, not TurboTax. That makes it worth knowing you can be paid now for agreeing to buy the shares far below today's price.",
+          "headlineKo": "인튜이트 저가 매수, 퀵북스 지속 성장에 달렸다",
+          "summaryKo": "인튜이트 주가는 지난 1년간 약 58% 급락했으나 잉여현금흐름은 10월 기준 연간 약 90억 달러로 증가했습니다. 매출 대부분이 터보택스가 아닌 퀵북스에서 발생하는 만큼, 주가 급락 국면에서 현금 확보 기회를 살필 필요가 있습니다.",
+          "url": "https://finnhub.io/api/news?id=1a09331c2ab0ae71c0db982969e97d43906202f92fab7bfe1d87dca07760c39a",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-30T12:30:27.000Z"
+        },
+        {
+          "headline": "DIVB: Its Dividend Growth Is Just Getting Started",
+          "summary": "The bull case for DIVB: its 2.3% trailing yield and 44% free-cash-flow payout support expectations for mid-to-high single-digit dividend growth.",
+          "headlineKo": "DIVB ETF, 본격적인 배당 성장 국면 진입",
+          "summaryKo": "DIVB ETF는 2.3%의 과거 배당수익률과 44%의 잉여현금흐름 배당성향을 바탕으로 한 자릿수 중후반대의 배당 성장을 이어갈 것으로 기대됩니다.",
+          "url": "https://finnhub.io/api/news?id=f59dcbf47d4f1077d1f9c58e2eee5b12498cfa6e2eb0917cdb1718d87fdc8c75",
+          "source": "SeekingAlpha",
+          "publishedAt": "2026-12-30T08:29:30.000Z"
+        },
+        {
+          "headline": "Paychex Stock Rises 14.7% in Three Months: How Should Investors Play?",
+          "summary": "PAYX's PEO growth and AI gains support its outlook, but hiring constraints and rising costs complicate the investment case. Is it time to buy or hold?",
+          "headlineKo": "페이첵스, 최근 3개월간 14.7% 상승…투자 전략은?",
+          "summaryKo": "PEO 성장과 AI 도입 효과가 실적 전망을 뒷받침하고 있으나, 고용 둔화와 비용 증가는 투자 판단을 복잡하게 만드는 요인입니다.",
+          "url": "https://finnhub.io/api/news?id=bb7992c605c24563ee9a76efa8161a441ac7641703ce502bb30a043b7a218151",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-29T14:17:00.000Z"
+        },
+        {
+          "headline": "Is Automatic Data Processing (ADP) Outperforming Other Computer and Technology Stocks This Year?",
+          "summary": "Here is how Automatic Data Processing (ADP) and Applied Materials (AMAT) have performed compared to their sector so far this year.",
+          "headlineKo": "오토매틱 데이터 프로세싱(ADP), 올해 기술주 대비 초과 성과 거둘까",
+          "summaryKo": "오토매틱 데이터 프로세싱(ADP)과 어플라이드 머티어리얼즈(AMAT)의 올해 업종 대비 주가 수익률을 비교 점검했습니다.",
+          "url": "https://finnhub.io/api/news?id=6f112e65a785fe4ef01d71c20aa0a0c21835524a424c825ba21fa5f681e7113a",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-29T13:40:03.000Z"
+        }
+      ],
+      "result": null
+    }
+  ],
+  "topPickReason": null,
+  "sectorBonus": {
+    "etf": "XLE",
+    "sectorName": "에너지",
+    "ret5dPct": 4.23,
+    "volumeChangePct": -27.43,
+    "inflow": false,
+    "ticker": "FANG",
+    "name": "Diamondback Energy",
+    "prevClose": 176.65,
+    "streakType": "up",
+    "streakDays": 3,
+    "streakReturnPct": 2.6,
+    "rsi": 51.4,
+    "volumeRatio": 0.65,
+    "reason": "3일 연속 상승(+2.6%), RSI 51, 거래량 0.65배",
+    "summary": null,
+    "why": null,
+    "reasonChart": null,
+    "reasonNews": null,
+    "reasonFlow": null,
+    "buyWindow": "05:30~06:00",
+    "sellWindow": "23:30~00:30",
+    "news": [
+      {
+        "headline": "Occidental Cut $10.4B in Debt. What Comes Next?",
+        "summary": "Occidental Petroleum shares have returned about 36% over the past year, dividends included, and you may still think of the company as a simple bet on oil prices. Yet Occidental has been paying off debt quickly, and it plans to need less money each year just to keep production from shrinking. Higher oil prices helped speed up the debt payments, management said on its November 10 call, so how far has the debt come down, and what does that save.",
+        "headlineKo": "옥시덴탈, 부채 104억 달러 감축…다음 행보는?",
+        "summaryKo": "옥시덴탈 페트롤리움은 유가 상승에 힘입어 부채를 빠르게 상환하고 있으며 생산 유지를 위한 필요 자본도 줄여가고 있습니다. 지난 1년간 배당 포함 약 36%의 수익률을 기록한 가운데 재무구조 개선 효과에 관심이 쏠립니다.",
+        "url": "https://finnhub.io/api/news?id=12fe946f45f62b48421a109ebbd17da456270c068b8359c80d7f693c4ba3a2aa",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-30T19:29:29.000Z"
+      },
+      {
+        "headline": "Oil Could Hit $90 in 2027, per Paul Sankey. Exxon Holders Should Hope He’s Right",
+        "summary": "Key TakeawaysExxonMobil (XOM) could see stronger earnings and better buyback coverage if oil reaches $90 in 2027, as Sankey Research’s Paul Sankey suggests. ConocoPhillips (COP) more than doubled adjusted third-quarter EPS, while Diamondback Energy (FANG) expects broadly flat sequential fourth-quarter oil production.",
+        "headlineKo": "\"2027년 유가 90달러 간다\"…엑슨모빌 수혜 기대",
+        "summaryKo": "생키 리서치는 유가가 2027년 90달러에 도달하면 엑슨모빌의 수익성과 자사주 매입 여력이 크게 개선될 것으로 분석했습니다. 코노코필립스는 3분기 주당순이익이 2배 이상 늘었고 다이아몬드백 에너지는 4분기 원유 생산량이 전분기와 비슷한 수준을 유지할 것으로 예상됩니다.",
+        "url": "https://finnhub.io/api/news?id=c655c717dc5a69beabf2f490ce8e86001fe1cba199b8775a29625959d52fc370",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-30T00:50:21.000Z"
+      },
+      {
+        "headline": "Too Late To Buy ConocoPhillips After A 55% Year?",
+        "summary": "If you own ConocoPhillips, the oil and gas producer, you may wonder whether it is too late to buy more. Most owners treat that as a question about the stock. If you will retire soon and live on this money, the bigger question is what it costs you to be wrong. A stock can be a good one and still be wrong for money you need soon.",
+        "headlineKo": "1년간 55% 급등한 코노코필립스, 지금 사도 늦지 않을까",
+        "summaryKo": "코노코필립스가 1년간 55% 상승한 가운데 추가 매수를 고민하는 투자자라면 은퇴 시점 등 자금 계획에 맞는지 따져봐야 합니다. 좋은 주식이라도 단기적으로 필요한 자금을 운용하는 데는 위험할 수 있습니다.",
+        "url": "https://finnhub.io/api/news?id=3106b5e5f2e056921ba071946c0368085c13e4d66279bd3246da628326b44ace",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-29T15:15:32.000Z"
+      },
+      {
+        "headline": "Occidental Petroleum Stock And 2 US Energy Producers Tied To Supply Shock Risk",
+        "summary": "Markets are on edge after a US strike on Cuban military sites and fresh export limits on advanced AI chips to China, and that kind of shock often reshuffles where money quietly flows next. Defense-oriented energy and commodity producers can sit closer to the fault lines when governments rethink security, supply chains and stockpiles. This article walks through 3 stocks exposed to those headlines, and why some investors will not want to ignore them. The stocks covered below are only a sample,...",
+        "headlineKo": "공급 충격 리스크에 주목받는 옥시덴탈 등 미 에너지 3선",
+        "summaryKo": "미국의 쿠바 군사시설 타격과 대중국 AI 칩 수출 규제로 시장 불안이 커지면서 에너지 및 원자재 관련주로 자금이 이동하고 있습니다. 안보와 공급망 재편 속에서 공급 충격 위험에 직접 노출된 대표 수혜 종목들을 살펴봅니다.",
+        "url": "https://finnhub.io/api/news?id=829223dac69cd457e1fc7c4594929e031497c8a22b74e93cb62902d94b53cea0",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-28T18:07:03.000Z"
+      }
+    ]
+  }
+}

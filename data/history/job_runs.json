@@ -166,5 +166,11 @@
     "finishedAt": "2026-12-30T02:03:50.594Z",
     "status": "skipped",
     "message": "새 거래일 데이터가 없습니다(기준 거래일 2026-12-28, 휴장 또는 주말). "
+  },
+  {
+    "startedAt": "2026-12-31T01:50:36.640Z",
+    "finishedAt": "2026-12-31T01:59:30.176Z",
+    "status": "success",
+    "message": "2026-12-31 추천 생성: FTNT, GILD, PAYX, ORLY, ADP (AI 근거 생성 실패, 규칙 기반 대체). 뉴스 번역 26건. [AI 실패: AI 추천 HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. / 번외편 근거 실패: 번외편 근거 HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.] 적중 판정 5건."
   }
 ]
