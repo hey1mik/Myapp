@@ -1,0 +1,684 @@
+{
+  "recDate": "2027-01-01",
+  "sessionDate": "2026-12-30",
+  "generatedAt": "2027-01-01T02:06:12.443Z",
+  "aiStatus": "failed",
+  "market": {
+    "regime": "up",
+    "qqqClose": 669.63,
+    "qqqMa20": 659.22
+  },
+  "sectorFlows": [
+    {
+      "etf": "XLK",
+      "sectorName": "기술",
+      "ret5dPct": 0.31,
+      "volumeChangePct": -50.25,
+      "inflow": false
+    },
+    {
+      "etf": "XLC",
+      "sectorName": "커뮤니케이션",
+      "ret5dPct": -1.49,
+      "volumeChangePct": -26.89,
+      "inflow": false
+    },
+    {
+      "etf": "XLY",
+      "sectorName": "경기소비재",
+      "ret5dPct": -0.34,
+      "volumeChangePct": -44.59,
+      "inflow": false
+    },
+    {
+      "etf": "XLP",
+      "sectorName": "필수소비재",
+      "ret5dPct": 0.16,
+      "volumeChangePct": -59.47,
+      "inflow": false
+    },
+    {
+      "etf": "XLV",
+      "sectorName": "헬스케어",
+      "ret5dPct": 1.21,
+      "volumeChangePct": -51.85,
+      "inflow": false
+    },
+    {
+      "etf": "XLI",
+      "sectorName": "산업재",
+      "ret5dPct": 0.87,
+      "volumeChangePct": -51.91,
+      "inflow": false
+    },
+    {
+      "etf": "XLE",
+      "sectorName": "에너지",
+      "ret5dPct": 1.99,
+      "volumeChangePct": -37.44,
+      "inflow": false
+    },
+    {
+      "etf": "XLF",
+      "sectorName": "금융",
+      "ret5dPct": 0.33,
+      "volumeChangePct": -57.77,
+      "inflow": false
+    },
+    {
+      "etf": "XLB",
+      "sectorName": "소재",
+      "ret5dPct": 0.49,
+      "volumeChangePct": -48.73,
+      "inflow": false
+    },
+    {
+      "etf": "XLU",
+      "sectorName": "유틸리티",
+      "ret5dPct": -0.21,
+      "volumeChangePct": -52.47,
+      "inflow": false
+    },
+    {
+      "etf": "XLRE",
+      "sectorName": "부동산",
+      "ret5dPct": 0.11,
+      "volumeChangePct": -37.11,
+      "inflow": false
+    }
+  ],
+  "picks": [
+    {
+      "rank": 1,
+      "ticker": "FTNT",
+      "name": "Fortinet",
+      "sectorEtf": "XLK",
+      "prevClose": 214.82,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 11,
+      "streakReturnPct": 27.59,
+      "drawdownPct": 0,
+      "rsi": 77.3,
+      "volumeRatio": 0.85,
+      "signalMet": false,
+      "reasonChart": "11일 연속 상승, 20일 고점 대비 0% 하락, RSI 77",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "01:30~02:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.393
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.501
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.551
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.44
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.383
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.307
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.303
+        }
+      ],
+      "news": [
+        {
+          "headline": "Cyber Budgets Are “Going to Double” Over the Next 2 or 3 Years, per Dan Ives. That’s Great News for Palo Alto",
+          "summary": "Key TakeawaysDan Ives forecasts that cybersecurity budgets will double over the next two or three years, after AI-assisted attacks hit Wyoming’s state systems and hackers reportedly stole code from Google’s Gemini models. Budgets that double in three years grow about 26% a year, well above the roughly 15% a year analysts expect from Palo Alto Networks after fiscal 2027.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=3a45347db529febbe55929c02e99527cac9dc9fae2fa65255e1fa314697f6956",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-31T18:22:14.000Z"
+        },
+        {
+          "headline": "Rubrik Stock Is Cheaper Than Palo Alto On Sales",
+          "summary": "When Washington tells everyone to replace old encryption faster, it's easy to assume every cybersecurity stock wins. It's just as easy to assume that a stock like Rubrik, up about 115% in 2026, must be the one priced for perfection. Set it next to Palo Alto Networks, though, and Rubrik is the cheaper of the two for the sales and growth you get. Its weak spot is cash. Rubrik still hands its staff more in stock each year than it brings in as free cash, and that is the number that will tell you whe",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=89a0b5fb21eb35eb34c2bbeec919e56b5ab56cf6d8bc3cb50e9fcfa0a109c000",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-31T16:20:05.000Z"
+        },
+        {
+          "headline": "Why SentinelOne's Losses Matter More Than Its Jump",
+          "summary": "When a stock jumps on a day the market falls, the first place to look is the company itself. SentinelOne rose 7.7% on Wednesday, December 30. The S&P 500 fell 0.8% that day. Yet neither the earnings calendar nor S&P's index announcements showed anything for the company from December 27 to December 30, and it filed nothing with the SEC on December 30. What it had was a good day for cybersecurity stocks, and it rose much further than they did. That session shows how hard this stock swings, but the",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=5b7c5a135623ee6702b5f4919594dcf8a032e1924d67cf0687a7db6a7d1fc0b2",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-31T15:45:23.000Z"
+        },
+        {
+          "headline": "Top cybersecurity stocks to watch for 2027: PANW, CRWD and FTNT",
+          "summary": "Investing.com -- For 2027, the strongest mix of growth, platform breadth, and cash generation is:",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=4b2d000f7536c66f80075f5ce7030a2d4ce516dea01c8b890029c52137487540",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-31T13:28:18.000Z"
+        },
+        {
+          "headline": "Missed Fortinet (FTNT)'s 176% Run? Here Is What Holders Saw",
+          "summary": "Fortinet’s launch of its FortiAIGate partnership with NVIDIA put a concrete product in front of boards that were suddenly worrying about how to secure AI workloads, not just office networks. Holding Fortinet from the start of the year would have returned 175.8%, including dividends. If you had been deciding on 1 January whether to buy, what would you really have needed to believe about AI security demand and Fortinet’s ability to turn it into durable earnings power? Narratives are how...",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=d65ad364c5280115efa8bc8399f82b668007886e9e96c2590a40a11aeef3a443",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-31T13:08:40.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 2,
+      "ticker": "PAYX",
+      "name": "Paychex",
+      "sectorEtf": "XLI",
+      "prevClose": 114.3,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 6,
+      "streakReturnPct": 6.37,
+      "drawdownPct": 1.71,
+      "rsi": 56.3,
+      "volumeRatio": 0.68,
+      "signalMet": false,
+      "reasonChart": "6일 연속 상승, 20일 고점 대비 1.7% 하락, RSI 56",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "00:30~01:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.061
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.176
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.134
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.114
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.053
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.075
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.083
+        }
+      ],
+      "news": [
+        {
+          "headline": "NSP's Per-Employee Cost Gap Tightens: Can It Break Even Going Forward?",
+          "summary": "Insperity narrows its operating loss per worksite employee by 93%. Reaching break-even may depend on pricing discipline and cost control.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=9e14065bf61de01269b1fee4538e1031e8bef22805695335515be3cc0ade99d5",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-31T12:38:00.000Z"
+        },
+        {
+          "headline": "Paychex Stock Rises 14.7% in Three Months: How Should Investors Play? (Revised)",
+          "summary": "PAYX's PEO growth and AI gains support its outlook, but hiring constraints and rising costs complicate the investment case. Is it time to buy or hold?",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=655e29dd003988089010702bc751a0de3c76476198391f885bba86723a79db4a",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-31T06:31:00.000Z"
+        },
+        {
+          "headline": "Intuit Boosts Buybacks to $1.5B: Will Returns Improve?",
+          "summary": "INTU pairs higher profits and dividend growth with a major buyback push, including proceeds from its Mailchimp sale.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=09ea3c4f132342b29ed7edabd75bae8a687be6e372501fb9d5c921ed88d74831",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-30T13:36:00.000Z"
+        },
+        {
+          "headline": "Paychex: I'm Still Buying, You Should, Too",
+          "summary": "The bull case for Paychex, Inc.: a Q2 double beat preceded higher FY 2027 PEO revenue and EPS growth guidance; WISE cut human-assisted interactions 6%.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=bfa68de7c313b83e787600f7a40365574a8e4cdeaac7bee822d5ee558607ab1c",
+          "source": "SeekingAlpha",
+          "publishedAt": "2026-12-30T08:30:00.000Z"
+        },
+        {
+          "headline": "Paychex Stock Rises 14.7% in Three Months: How Should Investors Play?",
+          "summary": "PAYX's PEO growth and AI gains support its outlook, but hiring constraints and rising costs complicate the investment case. Is it time to buy or hold?",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=bb7992c605c24563ee9a76efa8161a441ac7641703ce502bb30a043b7a218151",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-29T14:17:00.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 3,
+      "ticker": "ADP",
+      "name": "Automatic Data Processing",
+      "sectorEtf": "XLI",
+      "prevClose": 321.51,
+      "priorityGroup": 1,
+      "streakType": "up",
+      "streakDays": 6,
+      "streakReturnPct": 4.47,
+      "drawdownPct": 0.12,
+      "rsi": 62.5,
+      "volumeRatio": 0.41,
+      "signalMet": false,
+      "reasonChart": "6일 연속 상승, 20일 고점 대비 0.1% 하락, RSI 62",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.081
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.223
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.216
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.26
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.188
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.176
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.211
+        }
+      ],
+      "news": [
+        {
+          "headline": "NSP's Per-Employee Cost Gap Tightens: Can It Break Even Going Forward?",
+          "summary": "Insperity narrows its operating loss per worksite employee by 93%. Reaching break-even may depend on pricing discipline and cost control.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=9e14065bf61de01269b1fee4538e1031e8bef22805695335515be3cc0ade99d5",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-31T12:38:00.000Z"
+        },
+        {
+          "headline": "Paychex Stock Rises 14.7% in Three Months: How Should Investors Play? (Revised)",
+          "summary": "PAYX's PEO growth and AI gains support its outlook, but hiring constraints and rising costs complicate the investment case. Is it time to buy or hold?",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=655e29dd003988089010702bc751a0de3c76476198391f885bba86723a79db4a",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-31T06:31:00.000Z"
+        },
+        {
+          "headline": "Tracking Francois Rochon's Giverny Capital 13F Portfolio - Q3 2026 Update",
+          "summary": null,
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=715574e0811d3f163e384bc97735f92f4b8b9d01b40002799f02a51c4ed09045",
+          "source": "SeekingAlpha",
+          "publishedAt": "2026-12-30T21:36:35.000Z"
+        },
+        {
+          "headline": "Intuit Boosts Buybacks to $1.5B: Will Returns Improve?",
+          "summary": "INTU pairs higher profits and dividend growth with a major buyback push, including proceeds from its Mailchimp sale.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=09ea3c4f132342b29ed7edabd75bae8a687be6e372501fb9d5c921ed88d74831",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-30T13:36:00.000Z"
+        },
+        {
+          "headline": "Buying Intuit Cheap Only Works If QuickBooks Keeps Growing",
+          "summary": "Most investors now see Intuit as a tax-software company in trouble, and the stock has lost about 58% over the past year. Yet its free cash flow rose to about $9 billion in the year to October, from about $6.4 billion a year earlier. Most of its sales also come from QuickBooks, not TurboTax. That makes it worth knowing you can be paid now for agreeing to buy the shares far below today's price.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=1a09331c2ab0ae71c0db982969e97d43906202f92fab7bfe1d87dca07760c39a",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-30T12:30:27.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 4,
+      "ticker": "AEP",
+      "name": "American Electric Power",
+      "sectorEtf": "XLU",
+      "prevClose": 124.86,
+      "priorityGroup": 3,
+      "streakType": "down",
+      "streakDays": 2,
+      "streakReturnPct": -1.61,
+      "drawdownPct": 4.17,
+      "rsi": 47.5,
+      "volumeRatio": 2.6,
+      "signalMet": false,
+      "reasonChart": "2일 연속 하락, 20일 고점 대비 4.2% 하락, RSI 48",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.118
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.095
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.07
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.012
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.036
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.06
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.081
+        }
+      ],
+      "news": [
+        {
+          "headline": "Southern's Data Center Growth Faces Dilution Risk",
+          "summary": "Southern says it has raised its dividend for 25 years in a row, which makes it look like a stock you hold for income rather than growth. Yet its sales have grown close to 8% or faster in each of the past two years, after barely growing the year before. The shares returned about 11.5% over the past year with dividends, ahead of the S&P 500. How much upside is left depends on whether that faster growth lasts.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=4636453227ad2e76faa7ce794f07d500ee6d903641699fa76257526f5fe5b0d6",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-30T18:20:50.000Z"
+        },
+        {
+          "headline": "Can FE's Increased Capital Investments Drive Sustainable Growth?",
+          "summary": "FirstEnergy expands grid and generation investments to meet rising demand, with regulatory recovery supporting its growth plans.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=3baba6173f3ca27a1cf79e17101f55c38151f7b9c44d36c065a18e6098d47535",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-30T15:37:00.000Z"
+        },
+        {
+          "headline": "3 Utility Dividend Stocks to Buy in January Including One Yielding Nearly 4%",
+          "summary": "Data centers are turning sleepy utilities into income plays, but one pick carries a dividend cut in its past and a pending merger that leaves regulators holding the cards. Which of three power providers deserves a retiree's money?",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=6e74b2face484a9ce9a5d7b56d22295b326cc81363703c31de2c8a5a8f48f4e2",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-30T13:47:07.000Z"
+        },
+        {
+          "headline": "Bloom Energy’s $4.6 Billion Revenue Target Could Change Its Stock Outlook",
+          "summary": "Bloom Energy has already doubled this year, yet the stock still sits well below its peak. Analysts keep raising estimates, but one hungry multiple and a heavy dose of volatility will decide whether 2027 delivers another monster run.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=d5a90fff92086de23a19f4e4414b962aa81a435f07de20e523fe005b7384a466",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-30T12:47:33.000Z"
+        },
+        {
+          "headline": "Bloom Energy vs. Vistra: Which Energy Stock Is a Better Buy for 2027?",
+          "summary": "Bloom Energy's on-site fuel cells target AI data center power, while Vistra's nuclear-heavy portfolio carries a far lower price tag, so which fits your portfolio?",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=c73d5ecc3911cbb02b03ab465102d067a530fd6d58affa4fc20a7d4e6c3bddd8",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-28T17:35:01.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 5,
+      "ticker": "MRNA",
+      "name": "Moderna",
+      "sectorEtf": "XLV",
+      "prevClose": 259.88,
+      "priorityGroup": 3,
+      "streakType": "up",
+      "streakDays": 2,
+      "streakReturnPct": 10.67,
+      "drawdownPct": 0,
+      "rsi": 59.5,
+      "volumeRatio": 0.74,
+      "signalMet": false,
+      "reasonChart": "2일 연속 상승, 20일 고점 대비 0% 하락, RSI 60",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "03:30~04:30",
+      "sellWindow": "00:30~01:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.321
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.608
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.569
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.595
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.31
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.467
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.589
+        }
+      ],
+      "news": [
+        {
+          "headline": "Moderna (MRNA) Suffers a Larger Drop Than the General Market: Key Insights",
+          "summary": "Moderna (MRNA) reached $255.01 at the closing of the latest trading day, reflecting a -1.87% change compared to its last close.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=d92874f608b2deb217669d1b014ce69f4749a77d45f5e8a9e746c1b7d70f4d03",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-31T21:50:04.000Z"
+        },
+        {
+          "headline": "The Stock Nobody Expected Just Delivered Wall Street's Biggest 2026 Rally",
+          "summary": "Moderna stock rose 781% in 2026 alone, the best in the S&P 500. See what past winners did the following year.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=90036b24adba03aceb22495b59679b09d56d3684b05067b229bdf2f010004b1a",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-31T16:10:27.000Z"
+        },
+        {
+          "headline": "You Missed Moderna's Cheap Price, Not Its Proof",
+          "summary": "After a run like Moderna's, it is natural to feel you have missed it. The stock is up more than 700% over the past year and has climbed since the end of September while the S&P 500 slipped. Yet Moderna still lost money over the past four quarters, and COVID shots made up about 94% of its 2025 sales. You missed the cheap price, but the proof that today's price is fair is still to come.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=f7c4b6776ee715d4319c398ccc934ffde9e7a7bc99aec3ca9ead6c8d2896b3f2",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-31T16:10:04.000Z"
+        },
+        {
+          "headline": "Can Merck's New Drugs Offer a Growth Cushion Ahead of Keytruda LOE?",
+          "summary": "MRK is building its next wave of growth as newer drugs, acquisitions and pipeline progress take center stage ahead of Keytruda's LOE.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=d31851090042d765d2cb3402ccccdf51f77079eb49e2d0fe7b1298ba33fe235a",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-31T12:22:00.000Z"
+        },
+        {
+          "headline": "Should Government Contractor Shielding Require Action From Roivant Sciences Stock Investors?",
+          "summary": "Roivant Sciences was removed from the Russell Small Cap Comp Value Index in December 2026, shortly after a U.S. appeals court applied government contractor protections to Moderna, which limited patent infringement claims by Arbutus and Genevant, the latter involving Roivant. The court decision cut off prospects for certain litigation related contingent payments tied to Genevant, which sharpens investor focus on Roivant Sciences' core drug portfolio and capital allocation rather than...",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=f16802d56c895818998589f2c723e721c7c4c7149c93989d1b17827d2c790b2e",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-31T12:10:50.000Z"
+        }
+      ],
+      "result": null
+    }
+  ],
+  "topPickReason": null,
+  "sectorBonus": {
+    "etf": "XLE",
+    "sectorName": "에너지",
+    "ret5dPct": 1.99,
+    "volumeChangePct": -37.44,
+    "inflow": false,
+    "ticker": "FANG",
+    "name": "Diamondback Energy",
+    "prevClose": 174.69,
+    "streakType": "down",
+    "streakDays": 1,
+    "streakReturnPct": -1.11,
+    "rsi": 48.5,
+    "volumeRatio": 0.73,
+    "reason": "1일 연속 하락(-1.1%), RSI 48, 거래량 0.73배",
+    "summary": null,
+    "why": null,
+    "reasonChart": null,
+    "reasonNews": null,
+    "reasonFlow": null,
+    "buyWindow": "05:30~06:00",
+    "sellWindow": "23:30~00:30",
+    "news": [
+      {
+        "headline": "Occidental Cut $10.4B in Debt. What Comes Next?",
+        "summary": "Occidental Petroleum shares have returned about 36% over the past year, dividends included, and you may still think of the company as a simple bet on oil prices. Yet Occidental has been paying off debt quickly, and it plans to need less money each year just to keep production from shrinking. Higher oil prices helped speed up the debt payments, management said on its November 10 call, so how far has the debt come down, and what does that save.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=12fe946f45f62b48421a109ebbd17da456270c068b8359c80d7f693c4ba3a2aa",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-30T19:29:29.000Z"
+      },
+      {
+        "headline": "Oil Could Hit $90 in 2027, per Paul Sankey. Exxon Holders Should Hope He’s Right",
+        "summary": "Key TakeawaysExxonMobil (XOM) could see stronger earnings and better buyback coverage if oil reaches $90 in 2027, as Sankey Research’s Paul Sankey suggests. ConocoPhillips (COP) more than doubled adjusted third-quarter EPS, while Diamondback Energy (FANG) expects broadly flat sequential fourth-quarter oil production.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=c655c717dc5a69beabf2f490ce8e86001fe1cba199b8775a29625959d52fc370",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-30T00:50:21.000Z"
+      },
+      {
+        "headline": "Too Late To Buy ConocoPhillips After A 55% Year?",
+        "summary": "If you own ConocoPhillips, the oil and gas producer, you may wonder whether it is too late to buy more. Most owners treat that as a question about the stock. If you will retire soon and live on this money, the bigger question is what it costs you to be wrong. A stock can be a good one and still be wrong for money you need soon.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=3106b5e5f2e056921ba071946c0368085c13e4d66279bd3246da628326b44ace",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-29T15:15:32.000Z"
+      },
+      {
+        "headline": "Occidental Petroleum Stock And 2 US Energy Producers Tied To Supply Shock Risk",
+        "summary": "Markets are on edge after a US strike on Cuban military sites and fresh export limits on advanced AI chips to China, and that kind of shock often reshuffles where money quietly flows next. Defense-oriented energy and commodity producers can sit closer to the fault lines when governments rethink security, supply chains and stockpiles. This article walks through 3 stocks exposed to those headlines, and why some investors will not want to ignore them. The stocks covered below are only a sample,...",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=829223dac69cd457e1fc7c4594929e031497c8a22b74e93cb62902d94b53cea0",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-28T18:07:03.000Z"
+      }
+    ]
+  }
+}
