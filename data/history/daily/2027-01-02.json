@@ -1,0 +1,666 @@
+{
+  "recDate": "2027-01-02",
+  "sessionDate": "2026-12-31",
+  "generatedAt": "2027-01-02T02:12:26.079Z",
+  "aiStatus": "failed",
+  "market": {
+    "regime": "up",
+    "qqqClose": 662.52,
+    "qqqMa20": 659.03
+  },
+  "sectorFlows": [
+    {
+      "etf": "XLK",
+      "sectorName": "기술",
+      "ret5dPct": -2.29,
+      "volumeChangePct": -45.98,
+      "inflow": false
+    },
+    {
+      "etf": "XLC",
+      "sectorName": "커뮤니케이션",
+      "ret5dPct": -2.32,
+      "volumeChangePct": -24.52,
+      "inflow": false
+    },
+    {
+      "etf": "XLY",
+      "sectorName": "경기소비재",
+      "ret5dPct": -1.32,
+      "volumeChangePct": -44.89,
+      "inflow": false
+    },
+    {
+      "etf": "XLP",
+      "sectorName": "필수소비재",
+      "ret5dPct": -0.55,
+      "volumeChangePct": -58.68,
+      "inflow": false
+    },
+    {
+      "etf": "XLV",
+      "sectorName": "헬스케어",
+      "ret5dPct": -0.06,
+      "volumeChangePct": -49.18,
+      "inflow": false
+    },
+    {
+      "etf": "XLI",
+      "sectorName": "산업재",
+      "ret5dPct": -1.89,
+      "volumeChangePct": -49.67,
+      "inflow": false
+    },
+    {
+      "etf": "XLE",
+      "sectorName": "에너지",
+      "ret5dPct": 1.95,
+      "volumeChangePct": -36.21,
+      "inflow": false
+    },
+    {
+      "etf": "XLF",
+      "sectorName": "금융",
+      "ret5dPct": -1.12,
+      "volumeChangePct": -54.45,
+      "inflow": false
+    },
+    {
+      "etf": "XLB",
+      "sectorName": "소재",
+      "ret5dPct": -0.79,
+      "volumeChangePct": -41.62,
+      "inflow": false
+    },
+    {
+      "etf": "XLU",
+      "sectorName": "유틸리티",
+      "ret5dPct": -1.68,
+      "volumeChangePct": -51,
+      "inflow": false
+    },
+    {
+      "etf": "XLRE",
+      "sectorName": "부동산",
+      "ret5dPct": -2.11,
+      "volumeChangePct": -35.69,
+      "inflow": false
+    }
+  ],
+  "picks": [
+    {
+      "rank": 1,
+      "ticker": "MSTR",
+      "name": "MicroStrategy",
+      "sectorEtf": "XLK",
+      "prevClose": 64.1,
+      "priorityGroup": 3,
+      "streakType": "up",
+      "streakDays": 1,
+      "streakReturnPct": 2.69,
+      "drawdownPct": 9.67,
+      "rsi": 40,
+      "volumeRatio": 1.11,
+      "signalMet": false,
+      "reasonChart": "1일 연속 상승, 20일 고점 대비 9.7% 하락, RSI 40",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "04:30~05:30",
+      "sellWindow": "00:30~01:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.271
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.147
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.497
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.569
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.67
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.67
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.614
+        }
+      ],
+      "news": [
+        {
+          "headline": "Is Strategy (MSTR) A Bargain After Bitcoin’s 45% Slide?",
+          "summary": "Bitcoin's roughly 45% slide in 2026 has turned Strategy (MSTR) into a high-stakes case study, as its payout structure leans heavily on future bitcoin performance and an early February earnings update. Recent moves in Strategy have mirrored that tension between bitcoin exposure and balance sheet risk. The share price closed at US$64.10 after a 1 day share price gain of 2.69%, yet the 30 day share price return is down 24.93% and the year to date share price return is down 59.21%, with a 1 year...",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=6d6f2d037e3a5365d67e6e7fa301bbf688728531b6fb87303463c5f8576dd67e",
+          "source": "Yahoo",
+          "publishedAt": "2027-01-01T17:08:23.000Z"
+        },
+        {
+          "headline": "‘I Buy Bitcoin on Every Floor,’ Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin’s Slide Weighed on MSTR",
+          "summary": "Michael Saylor vows to keep buying Bitcoin no matter how far it falls, yet Strategy quietly paused purchases in December. What does funding every floor cost common shareholders, and why did rival miners fare so differently?",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=4e68422b7835e630d35b83d6f66c4c6cf7827e526e0417c87a3b839bfec7cfe4",
+          "source": "Yahoo",
+          "publishedAt": "2027-01-01T15:09:18.000Z"
+        },
+        {
+          "headline": "Opinion: Bitcoin Won’t “Ever Hit an All-Time High Again,” per Jason Calacanis. Strategy Holders Have the Most at Stake",
+          "summary": "Key TakeawaysBitcoin fell about 45% in 2026, and Jason Calacanis said on All-In he doesn’t think it will ever hit an all-time high again. Strategy has the most at stake: its $1.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=8c74ca6181e2431bfe772ec0e0c009b492a3e3899d53228db238ffc164636861",
+          "source": "Yahoo",
+          "publishedAt": "2027-01-01T14:21:17.000Z"
+        },
+        {
+          "headline": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
+          "summary": "It's a new year and a new day for your portfolio.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=5839931618c706c1833a59277cff2e9dad46cee761363c8dc5cd869de0f2a393",
+          "source": "Yahoo",
+          "publishedAt": "2027-01-01T13:00:00.000Z"
+        },
+        {
+          "headline": "MicroStrategy's New Financial Experiment Puts MSTR Stock on the Line",
+          "summary": "MicroStrategy starts daily dividends on STRF, STRK, and STRD in 2027. New MSTR share sales are funding STRC buybacks.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=4cccf1b4a181b2b89cb2e4bf732a79e632c4f21ec9dbcbd47b18287514b83cbd",
+          "source": "Yahoo",
+          "publishedAt": "2027-01-01T01:25:52.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 2,
+      "ticker": "FANG",
+      "name": "Diamondback Energy",
+      "sectorEtf": "XLE",
+      "prevClose": 174.43,
+      "priorityGroup": 3,
+      "streakType": "down",
+      "streakDays": 2,
+      "streakReturnPct": -1.26,
+      "drawdownPct": 4.35,
+      "rsi": 48.2,
+      "volumeRatio": 1.2,
+      "signalMet": false,
+      "reasonChart": "2일 연속 하락, 20일 고점 대비 4.4% 하락, RSI 48",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "23:30~00:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.171
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.107
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.071
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.03
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.101
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.133
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.275
+        }
+      ],
+      "news": [
+        {
+          "headline": "Occidental Cut $10.4B in Debt. What Comes Next?",
+          "summary": "Occidental Petroleum shares have returned about 36% over the past year, dividends included, and you may still think of the company as a simple bet on oil prices. Yet Occidental has been paying off debt quickly, and it plans to need less money each year just to keep production from shrinking. Higher oil prices helped speed up the debt payments, management said on its November 10 call, so how far has the debt come down, and what does that save.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=12fe946f45f62b48421a109ebbd17da456270c068b8359c80d7f693c4ba3a2aa",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-30T19:29:29.000Z"
+        },
+        {
+          "headline": "Oil Could Hit $90 in 2027, per Paul Sankey. Exxon Holders Should Hope He’s Right",
+          "summary": "Key TakeawaysExxonMobil (XOM) could see stronger earnings and better buyback coverage if oil reaches $90 in 2027, as Sankey Research’s Paul Sankey suggests. ConocoPhillips (COP) more than doubled adjusted third-quarter EPS, while Diamondback Energy (FANG) expects broadly flat sequential fourth-quarter oil production.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=c655c717dc5a69beabf2f490ce8e86001fe1cba199b8775a29625959d52fc370",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-30T00:50:21.000Z"
+        },
+        {
+          "headline": "Too Late To Buy ConocoPhillips After A 55% Year?",
+          "summary": "If you own ConocoPhillips, the oil and gas producer, you may wonder whether it is too late to buy more. Most owners treat that as a question about the stock. If you will retire soon and live on this money, the bigger question is what it costs you to be wrong. A stock can be a good one and still be wrong for money you need soon.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=3106b5e5f2e056921ba071946c0368085c13e4d66279bd3246da628326b44ace",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-29T15:15:32.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 3,
+      "ticker": "DASH",
+      "name": "DoorDash",
+      "sectorEtf": "XLY",
+      "prevClose": 173.28,
+      "priorityGroup": 3,
+      "streakType": "up",
+      "streakDays": 1,
+      "streakReturnPct": 0.53,
+      "drawdownPct": 4.05,
+      "rsi": 50.3,
+      "volumeRatio": 0.97,
+      "signalMet": false,
+      "reasonChart": "1일 연속 상승, 20일 고점 대비 4% 하락, RSI 50",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "03:30~04:30",
+      "sellWindow": "01:30~02:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.051
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.005
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.097
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.037
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.06
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.018
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.039
+        }
+      ],
+      "news": [
+        {
+          "headline": "Advance Auto Parts vs. DoorDash: Which Stock Is a Better Buy for 2027?",
+          "summary": "DoorDash connects over 56 million monthly active users, while about 50% of Advance Auto Parts' sales come from professional installers.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=8af79b72d8c195294272c7b5226185db155d09bdadfda54f5eda932eac1204fa",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-31T20:44:02.000Z"
+        },
+        {
+          "headline": "The Road Ahead for Uber Stock Looks More Interesting Than Ever",
+          "summary": "Uber is heading toward its worst year since 2022 even as bookings keep growing at a 20% clip. Robotaxis threaten the core business, yet one cash flow figure suggests Wall Street may be pricing the fear far too harshly.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=67af33cf31402861a352cc9898f32d3250f36d9ddfb462e346ce9dd3ef344f13",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-31T18:04:37.000Z"
+        },
+        {
+          "headline": "Rosenblatt’s $90 Target Says Uber’s Selloff Went Too Far",
+          "summary": "Key TakeawaysRosenblatt Securities kept its Buy rating on Uber on Dec. 30 but cut its price target to $90 from $95, which is still 56% above the stock.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=55d37ee814034f0098120df1d09ef7682a7fc09bb1964e2d8684678d2304627a",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-31T15:29:07.000Z"
+        },
+        {
+          "headline": "The 3 Consumer Stocks Wall Street Expects to Grow Earnings the Fastest in 2027",
+          "summary": "Revenue growth grabs the headlines, but these three consumer companies stand out for how quickly Wall Street expects their profits to grow in 2027.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=deb1fdf03b7f8a8ee1787b8f42bc924c8bb96dfc85f49b38a116fc830fbb7c2d",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-31T14:41:02.000Z"
+        },
+        {
+          "headline": "Bitcoin Briefly Tops $51,000 as Short Sellers Get Squeezed, Zcash and Dash Rally",
+          "summary": "Bitcoin (CRYPTO: $BTC) briefly climbed above $51,000 early Thursday, wiping out nearly $350 million in bets against...",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=d23938fe65cd0b18a0fd8e0478d48ad12b3ba4f5ac64f6e57eb0ccd7db0913bb",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-31T13:43:00.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 4,
+      "ticker": "ADP",
+      "name": "Automatic Data Processing",
+      "sectorEtf": "XLI",
+      "prevClose": 317.76,
+      "priorityGroup": 3,
+      "streakType": "down",
+      "streakDays": 1,
+      "streakReturnPct": -1.17,
+      "drawdownPct": 1.28,
+      "rsi": 57.2,
+      "volumeRatio": 1.11,
+      "signalMet": false,
+      "reasonChart": "1일 연속 하락, 20일 고점 대비 1.3% 하락, RSI 57",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "23:30~00:30",
+      "sellWindow": "02:30~03:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": 0.081
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": 0.229
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": 0.221
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": 0.266
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": 0.193
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": 0.182
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": 0.197
+        }
+      ],
+      "news": [
+        {
+          "headline": "Quality Cash Flow Formula - A Promising Start",
+          "summary": "The bull case for Quality Cash Flow: backtests returned 20.3%-22.79% annualized versus 14.81% for the S&P 500, but its forward test remains early.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=2b23e563acb6be9a29f9558b702936f149a99c5dddeb6c03a780aa36f900b5f4",
+          "source": "SeekingAlpha",
+          "publishedAt": "2027-01-01T13:51:15.000Z"
+        },
+        {
+          "headline": "NSP's Per-Employee Cost Gap Tightens: Can It Break Even Going Forward?",
+          "summary": "Insperity narrows its operating loss per worksite employee by 93%. Reaching break-even may depend on pricing discipline and cost control.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=9e14065bf61de01269b1fee4538e1031e8bef22805695335515be3cc0ade99d5",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-31T12:38:00.000Z"
+        },
+        {
+          "headline": "Paychex Stock Rises 14.7% in Three Months: How Should Investors Play? (Revised)",
+          "summary": "PAYX's PEO growth and AI gains support its outlook, but hiring constraints and rising costs complicate the investment case. Is it time to buy or hold?",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=655e29dd003988089010702bc751a0de3c76476198391f885bba86723a79db4a",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-31T06:31:00.000Z"
+        },
+        {
+          "headline": "Tracking Francois Rochon's Giverny Capital 13F Portfolio - Q3 2026 Update",
+          "summary": null,
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=715574e0811d3f163e384bc97735f92f4b8b9d01b40002799f02a51c4ed09045",
+          "source": "SeekingAlpha",
+          "publishedAt": "2026-12-30T21:36:35.000Z"
+        },
+        {
+          "headline": "Intuit Boosts Buybacks to $1.5B: Will Returns Improve?",
+          "summary": "INTU pairs higher profits and dividend growth with a major buyback push, including proceeds from its Mailchimp sale.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=09ea3c4f132342b29ed7edabd75bae8a687be6e372501fb9d5c921ed88d74831",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-30T13:36:00.000Z"
+        }
+      ],
+      "result": null
+    },
+    {
+      "rank": 5,
+      "ticker": "DDOG",
+      "name": "Datadog",
+      "sectorEtf": "XLK",
+      "prevClose": 200.73,
+      "priorityGroup": 3,
+      "streakType": "down",
+      "streakDays": 1,
+      "streakReturnPct": -0.84,
+      "drawdownPct": 1.67,
+      "rsi": 55.1,
+      "volumeRatio": 1.05,
+      "signalMet": false,
+      "reasonChart": "1일 연속 하락, 20일 고점 대비 1.7% 하락, RSI 55",
+      "reasonNews": null,
+      "reasonFlow": null,
+      "summary": null,
+      "buyWindow": "05:30~06:00",
+      "sellWindow": "23:30~00:30",
+      "hourlyProfile": [
+        {
+          "slot": 0,
+          "kstHour": "23:30~00:30",
+          "avgCumReturnPct": -0.001
+        },
+        {
+          "slot": 1,
+          "kstHour": "00:30~01:30",
+          "avgCumReturnPct": -0.126
+        },
+        {
+          "slot": 2,
+          "kstHour": "01:30~02:30",
+          "avgCumReturnPct": -0.032
+        },
+        {
+          "slot": 3,
+          "kstHour": "02:30~03:30",
+          "avgCumReturnPct": -0.192
+        },
+        {
+          "slot": 4,
+          "kstHour": "03:30~04:30",
+          "avgCumReturnPct": -0.259
+        },
+        {
+          "slot": 5,
+          "kstHour": "04:30~05:30",
+          "avgCumReturnPct": -0.385
+        },
+        {
+          "slot": 6,
+          "kstHour": "05:30~06:00",
+          "avgCumReturnPct": -0.444
+        }
+      ],
+      "news": [
+        {
+          "headline": "What Makes Datadog (DDOG) a New Buy Stock",
+          "summary": "Datadog (DDOG) might move higher on growing optimism about its earnings prospects, which is reflected by its upgrade to a Zacks Rank #2 (Buy).",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=1afa715db047f3e8f68eb823f5c7e7a76f68579df834ae1e7ba293dddee76c92",
+          "source": "Yahoo",
+          "publishedAt": "2027-01-01T16:00:03.000Z"
+        },
+        {
+          "headline": "Sector Update: Tech Stocks Fall Late Afternoon",
+          "summary": "Tech stocks fell late Thursday afternoon with the State Street Technology Select Sector SPDR ETF (XL",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=f0363bb3749012f806678c7e2fcc63d5cc795d0c4f2a637c094878c346d5eb90",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-31T19:49:44.000Z"
+        },
+        {
+          "headline": "Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs",
+          "summary": "Past hacks at Okta, SolarWinds, and F5 show what can happen next.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=6baa7ca4c9acb3531245b1b4fc46e6b84eccdadefabc0d5651946a2c2cace24a",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-31T19:09:36.000Z"
+        },
+        {
+          "headline": "Sector Update: Tech Stocks Fall Thursday Afternoon",
+          "summary": "Tech stocks fell Thursday afternoon with the State Street Technology Select Sector SPDR ETF (XLK) dr",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=9538c0bc4389c6c35434dba9f1facb4174d512c4ddfa15ce511612218eea87ac",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-31T18:09:57.000Z"
+        },
+        {
+          "headline": "Datadog vs. Synopsys: Which Tech Stock Is a Better Buy for 2027?",
+          "summary": "Datadog grew revenue about 33% in the 12 months ended Sept. 30, while Synopsys generated about $3 billion in free cash flow in its latest fiscal year.",
+          "headlineKo": null,
+          "summaryKo": null,
+          "url": "https://finnhub.io/api/news?id=b500ab01990450471c8bfd5e76695a8ec94fae915eb02dac6061d49920cb943f",
+          "source": "Yahoo",
+          "publishedAt": "2026-12-31T17:45:00.000Z"
+        }
+      ],
+      "result": null
+    }
+  ],
+  "topPickReason": null,
+  "sectorBonus": {
+    "etf": "XLE",
+    "sectorName": "에너지",
+    "ret5dPct": 1.95,
+    "volumeChangePct": -36.21,
+    "inflow": false,
+    "ticker": "BKR",
+    "name": "Baker Hughes",
+    "prevClose": 47.83,
+    "streakType": "down",
+    "streakDays": 2,
+    "streakReturnPct": -2.67,
+    "rsi": 49.2,
+    "volumeRatio": 1.22,
+    "reason": "2일 연속 하락(-2.7%), RSI 49, 거래량 1.22배",
+    "summary": null,
+    "why": null,
+    "reasonChart": null,
+    "reasonNews": null,
+    "reasonFlow": null,
+    "buyWindow": "05:30~06:00",
+    "sellWindow": "23:30~00:30",
+    "news": [
+      {
+        "headline": "Will Baker Hughes (BKR) Beat Estimates Again in Its Next Earnings Report?",
+        "summary": "Baker Hughes (BKR) has an impressive earnings surprise history and currently possesses the right combination of the two key ingredients for a likely beat in its next quarterly report.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=ebc32865da23dccc339d6373e782df8aa5a20fb2f6a8334b768f2c65c44eda5c",
+        "source": "Yahoo",
+        "publishedAt": "2027-01-01T16:10:03.000Z"
+      },
+      {
+        "headline": "Baker Hughes: Divesting From Subsea, Investing In Expro",
+        "summary": "The bull case for Baker Hughes: its $3.5 billion SSPS sale sharpens focus, though only about 55% of the consideration is cash.",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=b6a04bc666def794dc7db8d76d1998b56747e2efc9b69e9edf712a51312c8a0b",
+        "source": "SeekingAlpha",
+        "publishedAt": "2026-12-30T09:43:18.000Z"
+      },
+      {
+        "headline": "New Stratus Energy Expands Venezuelan Oil and Gas Portfolio",
+        "summary": "Canada’s New Stratus Energy is expanding its presence in Venezuela, reaching an agreement to acquire majority working interests in two oil development contracts",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=59a10351060e329469d3a14bac62e12773030e6f9ce3627c804bac3cd9d700c4",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-29T19:40:00.000Z"
+      },
+      {
+        "headline": "HAL or BKR: Which Is the Better Value Stock Right Now?",
+        "summary": "HAL vs. BKR: Which Stock Is the Better Value Option?",
+        "headlineKo": null,
+        "summaryKo": null,
+        "url": "https://finnhub.io/api/news?id=390c49886c182cacaa9ee25d6c27e8deab50c3f73a390f09bd2e789de73084f8",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-29T15:40:04.000Z"
+      }
+    ]
+  }
+}

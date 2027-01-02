@@ -178,5 +178,11 @@
     "finishedAt": "2027-01-01T02:06:12.445Z",
     "status": "success",
     "message": "2027-01-01 추천 생성: FTNT, PAYX, ADP, AEP, MRNA (AI 근거 생성 실패, 규칙 기반 대체). [AI 실패: AI 추천 HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. / 번외편 근거 실패: 번외편 근거 HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. / 번역 실패: 뉴스 번역 HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.] 적중 판정 5건."
+  },
+  {
+    "startedAt": "2027-01-02T02:08:07.040Z",
+    "finishedAt": "2027-01-02T02:12:26.080Z",
+    "status": "success",
+    "message": "2027-01-02 추천 생성: MSTR, FANG, DASH, ADP, DDOG (AI 근거 생성 실패, 규칙 기반 대체). [AI 실패: AI 추천 HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. / 번외편 근거 실패: 번외편 근거 HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later. / 번역 실패: 뉴스 번역 HTTP 503 UNAVAILABLE This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.] 적중 판정 5건."
   }
 ]
